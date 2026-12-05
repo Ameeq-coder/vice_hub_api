@@ -1,0 +1,75 @@
+{
+  "dataset_title": "GTA VI Companion — V1 researched content pack",
+  "dataset_version": "1.8-vicecitydb-crosscheck",
+  "schema_version": "1.2.0",
+  "generated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
+  "app_name": "VICE HUB",
+  "split_at": "2026-12-05T08:54:21.150Z",
+  "source_file": "source/vicehub.json",
+  "modules": {
+    "meta": {
+      "file": "meta.json",
+      "size_bytes": 39791,
+      "sha256": "092055f4b35084c7574f124922032d0c655f8fffd3f5d8f47a7e3d3762a1d80d",
+      "item_count": 281,
+      "updated_on": "2026-11-30"
+    },
+    "config": {
+      "file": "config.json",
+      "size_bytes": 8044,
+      "sha256": "8b088402e3731c803d01c0bea79288e5cbccb433c1b8ce7451bf23a8c194273c",
+      "item_count": 77,
+      "updated_on": "2026-11-30"
+    },
+    "chapters": {
+      "file": "chapters.json",
+      "size_bytes": 107492,
+      "sha256": "1c1921c98883c1abfc3a844ada03165449aafcb87aa3698cced49393ea34b28a",
+      "item_count": 559,
+      "updated_on": "2026-11-30"
+    },
+    "catalogue": {
+      "file": "catalogue.json",
+      "size_bytes": 177849,
+      "sha256": "c3484d265dcae49fd4f841ae60c53a8c7dae0cb1174c865177a620841a5ae9ae",
+      "item_count": 1264,
+      "updated_on": "2026-11-30"
+    },
+    "discover": {
+      "file": "discover.json",
+      "size_bytes": 67348,
+      "sha256": "162691c148034f0ae78c763bd0c7f6e8e8e04e1d5a2924bf7f0e688275965f48",
+      "item_count": 329,
+      "updated_on": "2026-11-30"
+    },
+    "relationships": {
+      "file": "relationships.json",
+      "size_bytes": 6169,
+      "sha256": "9f5732f9530a97992b9d500a909301409c70e6824075c5f0a50babb14417ef5b",
+      "item_count": 62,
+      "updated_on": "2026-11-30"
+    },
+    "map": {
+      "file": "map.json",
+      "size_bytes": 71378,
+      "sha256": "d4eae9d8c921acdbe18b2bbe15fd7ed17697bf229063516d593177a63ee0864f",
+      "item_count": 438,
+      "updated_on": "2026-11-30"
+    },
+    "nostalgia": {
+      "file": "nostalgia.json",
+      "size_bytes": 6886,
+      "sha256": "176237ae2d02891b41a34a7cfb34173840f6392172f01c95b349ea2f2376fd5e",
+      "item_count": 52,
+      "updated_on": "2026-11-30"
+    },
+    "side_missions": {
+      "file": "side_missions.json",
+      "size_bytes": 11013,
+      "sha256": "0e0b7bb57816e1116a3da65411bd79b6155b6019e08a04564d6bbdc4b448d34f",
+      "item_count": 116,
+      "updated_on": "2026-11-30"
+    }
+  }
+}

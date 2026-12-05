@@ -1,0 +1,6095 @@
+{
+  "weapons": {
+    "screen_tab": "Weapons",
+    "catalogue_method": "Progress Database grouping as reproduced by PowerPyx: 53 guns + 9 melee + 4 explosives + 130 named unique variants = 196 entries.",
+    "provider_count_observations": [
+      {
+        "source_id": "powerpyx_all_weapons",
+        "reported_entries": 196,
+        "breakdown": {
+          "guns": 53,
+          "melee": 9,
+          "explosives": 4,
+          "unique_variants": 130
+        },
+        "as_of": "2026-11-26",
+        "method": "Progress > Weapons / checklist grouping; variants counted individually."
+      },
+      {
+        "source_id": "gtabase_weapons",
+        "reported_entries": 207,
+        "as_of": "2026-11-29",
+        "method": "GTABase database entries; inclusion/counting differs."
+      },
+      {
+        "source_id": "leonida_waypoint_weapons",
+        "reported_entries": 185,
+        "as_of": "2026-11-24",
+        "method": "Cross-referenced database index; 117 marked confirmed by its criteria, others source-specific."
+      },
+      {
+        "source_id": "vicecitydb_weapons",
+        "reported_entries": 95,
+        "as_of": "2026-11-30",
+        "method": "ViceCityDB weapons index; not a full variant list."
+      }
+    ],
+    "items": [
+      {
+        "id": "weapon_base_001",
+        "name": "Scorpio Nipper .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_002",
+        "name": "Klose K17",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_003",
+        "name": "Duke 1922",
+        "alt_names": [
+          "Duke Arms 1922",
+          "Duke 1992"
+        ],
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_missions"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_004",
+        "name": "Girardi ES9",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_005",
+        "name": "Girardi ES18",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_006",
+        "name": "Klose K17 MCD",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_007",
+        "name": "Schlamm DRX",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_008",
+        "name": "Fairview Kalinga .50",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_009",
+        "name": "Hawk & Little .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_010",
+        "name": "Duke Mustang .357",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_011",
+        "name": "Wortham WCR1",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_012",
+        "name": "Scorpio Akulus",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_base_013",
+        "name": "VOM Feuer VF5",
+        "weapon_group": "SMGs",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_base_014",
+        "name": "Wortham W-10",
+        "weapon_group": "SMGs",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_base_015",
+        "name": "Zhang Wu Type 9",
+        "weapon_group": "SMGs",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_base_016",
+        "name": "Deever Tech DSG",
+        "weapon_group": "SMGs",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_base_017",
+        "name": "VOM Feuer VF5C",
+        "weapon_group": "SMGs",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_base_018",
+        "name": "Schlamm DW-9",
+        "weapon_group": "SMGs",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_base_019",
+        "name": "BZI Vatra",
+        "alt_names": [
+          "DZI Vatra"
+        ],
+        "weapon_group": "SMGs",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_base_020",
+        "name": "ADB PD-90",
+        "weapon_group": "SMGs",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_base_021",
+        "name": "Mason & Keen Longshot",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_022",
+        "name": "Fortune & Son Moreland 850",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_023",
+        "name": "Girardi Verro",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_024",
+        "name": "Girardi AZ1200",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_025",
+        "name": "Fortune & Son Gorse 425",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_026",
+        "name": "Shrewsbury Drifter",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_027",
+        "name": "Shrewsbury Hobo",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_028",
+        "name": "Mason & Keen Shortstraw",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_029",
+        "name": "Goodwin Comshot 12",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_030",
+        "name": "Girardi Super400",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_031",
+        "name": "Kozlov KVGA-12",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_base_032",
+        "name": "Kozlov KZ-59",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_base_033",
+        "name": "Hillinger Heathen",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_base_034",
+        "name": "Duke 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_base_035",
+        "name": "Kozlov Hind",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_base_036",
+        "name": "VOM Feuer VF-G1",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_base_037",
+        "name": "ADB FRA",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_base_038",
+        "name": "Wortham W-22",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_base_039",
+        "name": "Hillinger M306",
+        "weapon_group": "Tactical Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Tactical Rifles"
+      },
+      {
+        "id": "weapon_base_040",
+        "name": "Hawk & Little Mediator",
+        "weapon_group": "Tactical Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Tactical Rifles"
+      },
+      {
+        "id": "weapon_base_041",
+        "name": "Wortham W-14",
+        "weapon_group": "Tactical Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Tactical Rifles"
+      },
+      {
+        "id": "weapon_base_042",
+        "name": "Hillinger M306 TMR",
+        "weapon_group": "Tactical Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Tactical Rifles"
+      },
+      {
+        "id": "weapon_base_043",
+        "name": "Fairview FF-SR",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_base_044",
+        "name": "Shrewsbury SM-69",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_base_045",
+        "name": "Shrewsbury SMS-01",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_base_046",
+        "name": "Fortune & Son Laird 350",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_base_047",
+        "name": "Fairview FF-50",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_base_048",
+        "name": "Goodwin LMG 6",
+        "weapon_group": "Machine Guns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Machine Guns"
+      },
+      {
+        "id": "weapon_base_049",
+        "name": "ADB M350",
+        "weapon_group": "Machine Guns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Machine Guns"
+      },
+      {
+        "id": "weapon_base_050",
+        "name": "Hillinger Boomer",
+        "weapon_group": "Heavy Weapons",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Heavy Weapons"
+      },
+      {
+        "id": "weapon_base_051",
+        "name": "Deever Tech GLR40",
+        "weapon_group": "Heavy Weapons",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Heavy Weapons"
+      },
+      {
+        "id": "weapon_base_052",
+        "name": "Hauners H-AT",
+        "alt_names": [
+          "Haunser H-AT"
+        ],
+        "weapon_group": "Heavy Weapons",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Heavy Weapons"
+      },
+      {
+        "id": "weapon_base_053",
+        "name": "Hawk & Little Morgan",
+        "weapon_group": "Handguns",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "wikigtavi_weapon_categories",
+          "keengamer_eggs"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Handguns",
+        "edition_note": "KeenGamer reports Ultimate Edition revolvers styled after the Vercetti Estate.",
+        "related_refs": [
+          "egg_vercetti_revolvers"
+        ]
+      },
+      {
+        "id": "weapon_base_054",
+        "name": "Baseball Bat",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_055",
+        "name": "Brass Knuckles",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_056",
+        "name": "Hammer",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_057",
+        "name": "Golf Club",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_058",
+        "name": "Knife",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_059",
+        "name": "Heavy-Duty Blade",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_060",
+        "name": "Wrench",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_061",
+        "name": "Pool Cue",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_062",
+        "name": "Switchblade",
+        "weapon_group": "Melee",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_base_063",
+        "name": "Flash Grenade",
+        "weapon_group": "Explosives",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Explosives"
+      },
+      {
+        "id": "weapon_base_064",
+        "name": "Frag Grenade",
+        "weapon_group": "Explosives",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Explosives"
+      },
+      {
+        "id": "weapon_base_065",
+        "name": "Molotov",
+        "weapon_group": "Explosives",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Explosives"
+      },
+      {
+        "id": "weapon_base_066",
+        "name": "Sticky Bomb",
+        "weapon_group": "Explosives",
+        "is_unique_variant": false,
+        "variant_of": null,
+        "chapter_hint": null,
+        "source_ids": [
+          "powerpyx_all_weapons"
+        ],
+        "verification_status": "source_listed_progress_database",
+        "vice_hub_tested": false,
+        "category": "Explosives"
+      },
+      {
+        "id": "weapon_variant_001",
+        "name": "Schlamm Dazzler DW-9",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Schlamm DW-9",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_002",
+        "name": "Kozlov Little Cuba Hind",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Kozlov Hind",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_003",
+        "name": "Scorpio Assassin Nipper .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Scorpio Nipper .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_004",
+        "name": "Scorpio Low Point Nipper .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Scorpio Nipper .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_005",
+        "name": "Scorpio Mahi Nipper .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Scorpio Nipper .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_006",
+        "name": "Scorpio Turnt Nipper .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Scorpio Nipper .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_007",
+        "name": "Scorpio Zodiac Nipper .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Scorpio Nipper .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_008",
+        "name": "Shrewsbury Backdoor Hobo",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury Hobo",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_009",
+        "name": "Shrewsbury Marabunta Grande Hobo",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury Hobo",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_010",
+        "name": "Wortham Bae-Luxe’s W-10",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-10",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_011",
+        "name": "Wortham Chromium W-10",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-10",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_012",
+        "name": "Wortham Little Friend W-10",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-10",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_eggs"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs",
+        "location_hint": "Ocean Beach beachfront motel after the Scarface-style scene (around midday).",
+        "related_refs": [
+          "egg_scarface_motel"
+        ]
+      },
+      {
+        "id": "weapon_variant_013",
+        "name": "Wortham Moneymaker W-10",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-10",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_014",
+        "name": "Wortham Roxy’s W-10",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-10",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_015",
+        "name": "Wortham Tyrone’s W-10",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-10",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_016",
+        "name": "Fortune & Son Basher Gorse 425",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Gorse 425",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_017",
+        "name": "Fortune & Son San4San Gorse 425",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Gorse 425",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_018",
+        "name": "Fortune & Son Smuggler Gorse 425",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Gorse 425",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_019",
+        "name": "Fairview Black Eagle Import Kalinga",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Fairview Kalinga .50",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_020",
+        "name": "Fairview Convict Kalinga .50",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Fairview Kalinga .50",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_021",
+        "name": "Fairview Gil’s Kalinga .50",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Fairview Kalinga .50",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_022",
+        "name": "Hillinger Black Eagle Import M306 TMR",
+        "weapon_group": "Tactical Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Hillinger M306 TMR",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Tactical Rifles"
+      },
+      {
+        "id": "weapon_variant_023",
+        "name": "Duke Arms Brainwasher 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_secrets"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns",
+        "location_hint": "Left beside the TV after finishing the brainwashing program in the President's bunker.",
+        "related_refs": [
+          "egg_presidents_bunker_brainwashing"
+        ]
+      },
+      {
+        "id": "weapon_variant_024",
+        "name": "Duke Arms Brian’s 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_025",
+        "name": "Duke Arms Deadringer 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_026",
+        "name": "Duke Arms Martha’s 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_eggs"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns",
+        "location_hint": "Hidden inside the Outlaw's Cabin in the woods near Moreau.",
+        "related_refs": [
+          "egg_martha_lyle_cabin"
+        ]
+      },
+      {
+        "id": "weapon_variant_027",
+        "name": "Duke Arms Money Bag 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_028",
+        "name": "Duke Arms Monty’s 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": 3,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_missions"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns",
+        "location_hint": "Photo room during the Chapter 3 mission The Missing Link; missable."
+      },
+      {
+        "id": "weapon_variant_029",
+        "name": "Duke Arms Raul’s 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_030",
+        "name": "Duke Arms Russo’s 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_031",
+        "name": "Duke Arms The Silver 1922",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke 1922",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_032",
+        "name": "Girardi Bruiser Super400",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Girardi Super400",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_033",
+        "name": "Girardi Hostile Super400",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Girardi Super400",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_034",
+        "name": "Klose Caminos Signature K17",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Klose K17",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_035",
+        "name": "Klose DWNPLY’s K17",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Klose K17",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_036",
+        "name": "Klose EJ’s K17",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Klose K17",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_037",
+        "name": "Klose Nite Raptor K17",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Klose K17",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_038",
+        "name": "Klose PTT Youngin$ K17",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Klose K17",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_039",
+        "name": "Klose San4San K17",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Klose K17",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_040",
+        "name": "Hawk & Little Cargo H&L .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Hawk & Little .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_041",
+        "name": "Hawk & Little Donnie’s H&L .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Hawk & Little .38",
+        "chapter_hint": 1,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_missions"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns",
+        "location_hint": "Trunk of Donnie's car during a late Chapter 1 mission; take it before the car is destroyed. Missable."
+      },
+      {
+        "id": "weapon_variant_042",
+        "name": "Hawk & Little Jack Sheepe H&L .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Hawk & Little .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_043",
+        "name": "Hawk & Little Lyle’s H&L .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Hawk & Little .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_044",
+        "name": "Hawk & Little Ride Free H&L .38",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Hawk & Little .38",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_045",
+        "name": "BZI Chronic Vatra",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "BZI Vatra",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_046",
+        "name": "BZI Double Cross Vatra",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "BZI Vatra",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_047",
+        "name": "BZI Kolt & Associates Vatra",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "BZI Vatra",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_048",
+        "name": "BZI Spangled Vatra",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "BZI Vatra",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_049",
+        "name": "Duke Arms Clunker 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Duke 556",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_050",
+        "name": "Duke Arms Cockroach Xtreme 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Duke 556",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_051",
+        "name": "Duke Arms Cold War 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Duke 556",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_secrets"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles",
+        "location_hint": "IAA black site in North Mariana County, at the end of the President's bunker trail.",
+        "related_refs": [
+          "egg_presidents_bunker_alien_photo"
+        ]
+      },
+      {
+        "id": "weapon_variant_052",
+        "name": "Duke Arms GRX 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Duke 556",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_053",
+        "name": "Duke Arms Kolt & Associates 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Duke 556",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_054",
+        "name": "Duke Arms Raul’s CQB 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Duke 556",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_055",
+        "name": "Duke Arms Raul’s Heist 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Duke 556",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_056",
+        "name": "Duke Arms Star Spangled 556",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Duke 556",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_057",
+        "name": "Zhang Wu Conspiracist Type 9",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Zhang Wu Type 9",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_058",
+        "name": "Zhang Wu Marabunta Grande Type 9",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Zhang Wu Type 9",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_059",
+        "name": "Zhang Wu Neon Sunset Type 9",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Zhang Wu Type 9",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_060",
+        "name": "Wortham Copperheads W-14",
+        "weapon_group": "Tactical Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-14",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Tactical Rifles"
+      },
+      {
+        "id": "weapon_variant_061",
+        "name": "Duke Arms Couch Potato Mustang .357",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke Mustang .357",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_062",
+        "name": "Duke Arms Honky Tonk Mustang .357",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Duke Mustang .357",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_063",
+        "name": "Fortune & Son CPD Moreland 850",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Moreland 850",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_secrets"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns",
+        "location_hint": "Police car trunk during the Capri police-cage breakout.",
+        "related_refs": [
+          "egg_capri_police_cage"
+        ]
+      },
+      {
+        "id": "weapon_variant_064",
+        "name": "Fortune & Son Gutterball Moreland 850",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Moreland 850",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_065",
+        "name": "Fortune & Son Watcher Pro Moreland 850",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Moreland 850",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_066",
+        "name": "Vom Feuer Crabshack VF5",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "VOM Feuer VF5",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_067",
+        "name": "Vom Feuer Guardia Brothers VF5",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "VOM Feuer VF5",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_068",
+        "name": "Vom Feuer Midlife Crisis VF5",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "VOM Feuer VF5",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_069",
+        "name": "Shrewsbury Cruel Huntsman’s SM-69",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury SM-69",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_070",
+        "name": "Shrewsbury FIB SM-69",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury SM-69",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_071",
+        "name": "Shrewsbury Firebreak SM-69",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury SM-69",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_072",
+        "name": "Shrewsbury Killtelligence SM-69",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury SM-69",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_073",
+        "name": "Shrewsbury Darknite Drifter",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury Drifter",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_074",
+        "name": "Shrewsbury Dirty Drifter",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury Drifter",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_075",
+        "name": "Kozlov Drug Mule KZ-59",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Kozlov KZ-59",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_076",
+        "name": "Kozlov La Polilla Negra KZ-59",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Kozlov KZ-59",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_077",
+        "name": "Kozlov Marabunta Grande KZ-59",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Kozlov KZ-59",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_078",
+        "name": "Kozlov Pete’s KZ-59",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Kozlov KZ-59",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_079",
+        "name": "Kozlov San4San KZ-59",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Kozlov KZ-59",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_080",
+        "name": "Klose Dumpster K17 MCD",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Klose K17 MCD",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_081",
+        "name": "Klose Stoner K17 MCD",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Klose K17 MCD",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_082",
+        "name": "Girardi Duval Signature ES9",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Girardi ES9",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_083",
+        "name": "Girardi Quarter Mile ES9",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Girardi ES9",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_084",
+        "name": "Girardi Sand Storm ES9",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Girardi ES9",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_085",
+        "name": "Deever Tech Eris Fresh DSG",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Deever Tech DSG",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_086",
+        "name": "Kozlov Final Chapter KVGA-12",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Kozlov KVGA-12",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_087",
+        "name": "Mason & Keen Final Chapter Shortstraw",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Mason & Keen Shortstraw",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_088",
+        "name": "Fortune & Son Fincredible Laird 350",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Laird 350",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_089",
+        "name": "Fortune & Son Hunter’s Laird 350",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Laird 350",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_090",
+        "name": "Fortune & Son Kingfishers Laird 350",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Laird 350",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_091",
+        "name": "Fortune & Son Mister Mangrove Laird 350",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Laird 350",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_092",
+        "name": "Fortune & Son Twin’s Laird 350",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Fortune & Son Laird 350",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_093",
+        "name": "Goodwin Francisco’s LMG 6",
+        "weapon_group": "Machine Guns",
+        "is_unique_variant": true,
+        "variant_of": "Goodwin LMG 6",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Machine Guns"
+      },
+      {
+        "id": "weapon_variant_094",
+        "name": "Goodwin Mercenary LMG 6",
+        "weapon_group": "Machine Guns",
+        "is_unique_variant": true,
+        "variant_of": "Goodwin LMG 6",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Machine Guns"
+      },
+      {
+        "id": "weapon_variant_095",
+        "name": "Schlamm Furry DW-9",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Schlamm DW-9",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_096",
+        "name": "ADB Guardia Brothers FRA",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "ADB FRA",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_097",
+        "name": "Shrewsbury Gun Nut SMS-01",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury SMS-01",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_098",
+        "name": "Shrewsbury IAA SMS-01",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Shrewsbury SMS-01",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_099",
+        "name": "Goodwin Hellspawn Comshot 12",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Goodwin Comshot 12",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories",
+          "vicecitydb_eggs"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns",
+        "location_hint": "Left by the throne after the night-time Satan hellscape encounter in Port Gellhorn.",
+        "related_refs": [
+          "egg_satan_hellscape"
+        ]
+      },
+      {
+        "id": "weapon_variant_100",
+        "name": "Goodwin Unpacked Comshot 12",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Goodwin Comshot 12",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_101",
+        "name": "Fairview Internal Affairs FF-SR",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Fairview FF-SR",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_102",
+        "name": "Wortham Iron & Oak WCR-1",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Wortham WCR1",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_103",
+        "name": "Fairview Island Poacher FF-50",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Fairview FF-50",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_104",
+        "name": "Scorpio Kingfishers Akulus",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Scorpio Akulus",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_105",
+        "name": "Scorpio Swamp Bait Akulus",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Scorpio Akulus",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_106",
+        "name": "Wortham Kingfishers W-22",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-22",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_107",
+        "name": "Wortham Redneck W-22",
+        "weapon_group": "Sniper Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-22",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Sniper Rifles"
+      },
+      {
+        "id": "weapon_variant_108",
+        "name": "Hillinger Kingpin Heathen",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Hillinger Heathen",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_109",
+        "name": "Hillinger Vice City Heathen",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Hillinger Heathen",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_110",
+        "name": "Vom Feuer La Polilla Negra VF-G1",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "VOM Feuer VF-G1",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_111",
+        "name": "Wortham Mossy Mediator",
+        "weapon_group": "Tactical Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Hawk & Little Mediator",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Tactical Rifles",
+        "name_note": "The Wortham prefix conflicts with the Hawk & Little parent weapon. Confirm the in-game name before display."
+      },
+      {
+        "id": "weapon_variant_112",
+        "name": "Girardi Nitepower AZ1200",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Girardi AZ1200",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_113",
+        "name": "Schlamm Rogue Alpha DRX",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Schlamm DRX",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_114",
+        "name": "Schlamm The Patriarch DRX",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Schlamm DRX",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_115",
+        "name": "Vom Feuer Scrapper VF5C",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "VOM Feuer VF5C",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_116",
+        "name": "Girardi The Guardian ES18",
+        "weapon_group": "Handguns",
+        "is_unique_variant": true,
+        "variant_of": "Girardi ES18",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Handguns"
+      },
+      {
+        "id": "weapon_variant_117",
+        "name": "Girardi Throttler Verro",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Girardi Verro",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_118",
+        "name": "Mason & Keen Woodhatch Longshot",
+        "weapon_group": "Shotguns",
+        "is_unique_variant": true,
+        "variant_of": "Mason & Keen Longshot",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Shotguns"
+      },
+      {
+        "id": "weapon_variant_119",
+        "name": "Buntosaurus Bat",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Baseball Bat",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_variant_120",
+        "name": "Tallaloko Knife",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Knife",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "vicecitydb_secrets"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee",
+        "location_hint": "Locked upstairs room of a cabin on the west shore of Lake Tallaloko (code 7304 from the Monument of Leonidan Supremacy puzzle).",
+        "related_refs": [
+          "egg_monument_leonidan_supremacy"
+        ]
+      },
+      {
+        "id": "weapon_variant_121",
+        "name": "Shark Knife",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Knife",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_variant_122",
+        "name": "Explorer’s Knife",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Knife",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_variant_123",
+        "name": "Soldier’s Combat Knife",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Knife",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_variant_124",
+        "name": "Cursed Knife",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Knife",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "vgc_ghost_ship",
+          "vicecitydb_secrets"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee",
+        "location_hint": "Sunken wreck reached by following the St. Lucia Lighthouse ghost-ship trail at 1:30 AM, Little Hardin Island.",
+        "related_refs": [
+          "egg_ghost_ship_cursed_knife"
+        ]
+      },
+      {
+        "id": "weapon_variant_125",
+        "name": "Donnie’s Knife",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Knife",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      },
+      {
+        "id": "weapon_variant_126",
+        "name": "Kozlov Nightmare KZ-59",
+        "weapon_group": "Assault Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Kozlov KZ-59",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Assault Rifles"
+      },
+      {
+        "id": "weapon_variant_127",
+        "name": "Deever Tech Pocketblast DSG",
+        "weapon_group": "SMGs",
+        "is_unique_variant": true,
+        "variant_of": "Deever Tech DSG",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "SMGs"
+      },
+      {
+        "id": "weapon_variant_128",
+        "name": "Wortham Shack Attack W-14",
+        "weapon_group": "Tactical Rifles",
+        "is_unique_variant": true,
+        "variant_of": "Wortham W-14",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "wikigtavi_weapon_categories"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Tactical Rifles"
+      },
+      {
+        "id": "weapon_variant_129",
+        "name": "Bae-Luxe’s Bat",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Baseball Bat",
+        "chapter_hint": 3,
+        "source_ids": [
+          "wikigtavi_unique_variants",
+          "vicecitydb_missions"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee",
+        "location_hint": "Linked to the Chapter 3 mission Cooties."
+      },
+      {
+        "id": "weapon_variant_130",
+        "name": "Candy Suxxx Bat",
+        "weapon_group": "Melee",
+        "is_unique_variant": true,
+        "variant_of": "Baseball Bat",
+        "chapter_hint": null,
+        "source_ids": [
+          "wikigtavi_unique_variants"
+        ],
+        "verification_status": "source_listed_unique_variant",
+        "vice_hub_tested": false,
+        "category": "Melee"
+      }
+    ],
+    "included_record_count": 196,
+    "coverage": "complete_for_powerpyx_196_progress_database_grouping; other databases report different counts and may include differently classified equipment/variants.",
+    "source_ids": [
+      "powerpyx_all_weapons",
+      "wikigtavi_unique_variants",
+      "gtabase_weapons",
+      "leonida_waypoint_weapons",
+      "vicecitydb_weapons"
+    ],
+    "editor_note": "Do not present 196 as an uncontested official total. This is one explicit progress-database counting method. Records are source-listed, not independently playtested by VICE HUB.",
+    "name_discrepancies": [
+      {
+        "item_id": "weapon_base_019",
+        "display": "BZI Vatra",
+        "also_seen": "DZI Vatra (PowerPyx)",
+        "basis": "BZI used by ViceCityDB, GTABase and WikiGTAVI variant names"
+      },
+      {
+        "item_id": "weapon_base_052",
+        "display": "Hauners H-AT",
+        "also_seen": "Haunser H-AT (PowerPyx)",
+        "basis": "Hauners used by ViceCityDB and matches Hauners vehicle names"
+      },
+      {
+        "item_id": "weapon_base_003",
+        "display": "Duke 1922",
+        "also_seen": "Duke 1992 (ViceCityDB mission notes)"
+      },
+      {
+        "item_id": "weapon_variant_111",
+        "display": "Wortham Mossy Mediator",
+        "issue": "Maker prefix conflicts with Hawk & Little parent"
+      }
+    ],
+    "melee_naming_note": "PowerPyx's 9 melee weapons differ from GTABase/ViceCityDB, which list Baton, Bushcraft Knife, Combat Knife, Diving Knife, EDC Knife, Hunting Knife and Survival Knife. Unresolved; check in game.",
+    "variant_coverage_note": "Variant display names come from WikiGTAVI.",
+    "unlisted_unique_items_note": "ViceCityDB reports a unique heavy sniper rifle as the reward for surviving the Hyde Island hunt, without naming it. It is not added as a record.",
+    "unlisted_unique_items_refs": [
+      "egg_hyde_island_hunt"
+    ]
+  },
+  "vehicles": {
+    "screen_tab": "Vehicles",
+    "items": [
+      {
+        "id": "vehicle_muscle_01",
+        "name": "’65 Albany Buccaneer",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_02",
+        "name": "’55 Declasse Bobcat 500",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_03",
+        "name": "’72 Declasse Tulip",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_04",
+        "name": "’65 Dundreary Chino",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_05",
+        "name": "’64 Invetero Coquette",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_06",
+        "name": "Vapid Dominator",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_07",
+        "name": "Vapid Dominator ASP",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_08",
+        "name": "Vapid Dominator GT",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_09",
+        "name": "’65 Vapid Dominator",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_10",
+        "name": "’59 Albany Devanity",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_11",
+        "name": "’70 Vapid Ganado",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_12",
+        "name": "Bravado Gauntlet Hellfire",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_13",
+        "name": "’69 Bravado Gauntlet Custom",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_14",
+        "name": "’50 Albany Hermes",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_15",
+        "name": "’77 Albany Manana",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_16",
+        "name": "’77 Imponte Phoenix",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_17",
+        "name": "’72 Declasse Picador",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_18",
+        "name": "’56 Vapid Slamvan",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_19",
+        "name": "’68 Classique Stallion",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_20",
+        "name": "’78 Declasse Tulip M-100",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_21",
+        "name": "’74 Declasse Vamos",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_22",
+        "name": "Declasse Vigero ZX Convertible",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_23",
+        "name": "’67 Declasse Yosemite",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_24",
+        "name": "’55 Vapid Stanier",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_25",
+        "name": "’72 Schyster Deviant",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_muscle_26",
+        "name": "’67 Sirius Transgressor",
+        "class": "Muscle",
+        "source_ids": [
+          "powerpyx_vehicles_muscle"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_01",
+        "name": "Bravado Bison",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_02",
+        "name": "Bravado Bison 1800",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_03",
+        "name": "Bravado Bison 3800",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_04",
+        "name": "’95 Bravado Bison 900",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_05",
+        "name": "’84 Declasse Bobcat XL",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_06",
+        "name": "Vapid Caracara 4×4",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_07",
+        "name": "Karin Contender",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_08",
+        "name": "Vapid Montagne Pickup",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_09",
+        "name": "’86 Declasse Rancher",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_10",
+        "name": "’84 Karin Rebel",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_11",
+        "name": "Vapid Reclaimer",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_12",
+        "name": "’70 Vapid Reclaimer",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_13",
+        "name": "Vapid Riata",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_14",
+        "name": "Vapid Sandking XL",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_15",
+        "name": "Vapid Sandking XT",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_16",
+        "name": "’81 Declasse Walton",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_pickups_17",
+        "name": "Declasse Yosemite 1500",
+        "class": "Pickups",
+        "source_ids": [
+          "powerpyx_vehicles_pickups"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_01",
+        "name": "Grotti Cheetah",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_02",
+        "name": "Progen Emerus",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_03",
+        "name": "Piccia Furia",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_04",
+        "name": "Pegassi Infernus",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_05",
+        "name": "Grotti Itali RSX",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_06",
+        "name": "Pegassi Tempesta",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_07",
+        "name": "Truffade Thrax",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_08",
+        "name": "Pegassi Vitello",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_supercars_09",
+        "name": "Granforma Zorrusso",
+        "class": "Supercars",
+        "source_ids": [
+          "powerpyx_vehicles_supercars"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_01",
+        "name": "Bottcher 015A",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_02",
+        "name": "Bottcher 020",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_03",
+        "name": "Lapwing 300-H",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_04",
+        "name": "Decker Crake",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_05",
+        "name": "Mammoth Dodo",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_06",
+        "name": "Bottcher Duster",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_07",
+        "name": "Lapwing Mallard",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_08",
+        "name": "Lapwing Mammatus",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_09",
+        "name": "Buckingham Maverick",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_10",
+        "name": "Lapwing Nimbus",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_11",
+        "name": "Nagasaki Sea Sparrow",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_12",
+        "name": "Buckingham Shamal",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_13",
+        "name": "Lapwing Streamer 216-C",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_14",
+        "name": "Buckingham Supervolito",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_15",
+        "name": "Buckingham Swift",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_aircraft_16",
+        "name": "Buckingham Volatus",
+        "class": "Aircraft",
+        "source_ids": [
+          "powerpyx_vehicles_aircraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_01",
+        "name": "’95 Interstate Benson",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_02",
+        "name": "Cartright Biff",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_03",
+        "name": "Declasse D7700",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_04",
+        "name": "Vapid Guardian TX2",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_05",
+        "name": "Cartright Hauler",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_06",
+        "name": "Maibatsu Iota",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_07",
+        "name": "Jobuilt MB2-10",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_08",
+        "name": "Maibatsu Mule",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_09",
+        "name": "MTL Packer",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_10",
+        "name": "’81 Jobuilt Phantom Custom",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_trucks_11",
+        "name": "Jobuilt Rubble",
+        "class": "Trucks",
+        "source_ids": [
+          "powerpyx_vehicles_trucks"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_industrial_01",
+        "name": "HVY Bulldozer",
+        "class": "Industrial",
+        "source_ids": [
+          "powerpyx_vehicles_industrial"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_industrial_02",
+        "name": "MTL CR5013",
+        "class": "Industrial",
+        "source_ids": [
+          "powerpyx_vehicles_industrial"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_industrial_03",
+        "name": "Dump",
+        "class": "Industrial",
+        "source_ids": [
+          "powerpyx_vehicles_industrial"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_industrial_04",
+        "name": "B3000 Excavator",
+        "class": "Industrial",
+        "source_ids": [
+          "powerpyx_vehicles_industrial"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_industrial_05",
+        "name": "Stanley Furrow TC 2350",
+        "class": "Industrial",
+        "source_ids": [
+          "powerpyx_vehicles_industrial"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_industrial_06",
+        "name": "'99 Jack Sheepe Fieldmaster",
+        "class": "Industrial",
+        "source_ids": [
+          "powerpyx_vehicles_industrial"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_01",
+        "name": "Declasse Akane",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_02",
+        "name": "Übermacht Apoc",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_03",
+        "name": "’93 Dundreary Arcturus",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_04",
+        "name": "’85 Dinka Blista",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_05",
+        "name": "Übermacht Cypher",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_06",
+        "name": "Obey 8F Drafter",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_07",
+        "name": "’90 Annis Elegy",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_08",
+        "name": "Fathom FR36",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_09",
+        "name": "’85 Karin Futo",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_10",
+        "name": "’32 Vapid Hustler",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_11",
+        "name": "’90 Willard Lasso",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_12",
+        "name": "Ascot Paragon",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_13",
+        "name": "Maibatsu Penumbra",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_14",
+        "name": "’97 Maibatsu Penumbra FF",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_15",
+        "name": "’82 Imponte Ruiner",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_16",
+        "name": "Benefactor Schutzen",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_17",
+        "name": "Emperor Vectre",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_coupes_18",
+        "name": "Buckingham Windsor Drop",
+        "class": "Coupes",
+        "source_ids": [
+          "powerpyx_vehicles_coupes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_offroad_01",
+        "name": "'77 BF Bandito",
+        "class": "Off-Road",
+        "source_ids": [
+          "powerpyx_vehicles_offroad"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_offroad_02",
+        "name": "'67 Vapid Dominator Buggy",
+        "class": "Off-Road",
+        "source_ids": [
+          "powerpyx_vehicles_offroad"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_offroad_03",
+        "name": "MER-CAN Blast",
+        "class": "Off-Road",
+        "source_ids": [
+          "powerpyx_vehicles_offroad"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_offroad_04",
+        "name": "'73 BF Injection",
+        "class": "Off-Road",
+        "source_ids": [
+          "powerpyx_vehicles_offroad"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_offroad_05",
+        "name": "Vapid Marshall",
+        "class": "Off-Road",
+        "source_ids": [
+          "powerpyx_vehicles_offroad"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_offroad_06",
+        "name": "Mer-CAN Outlaw",
+        "class": "Off-Road",
+        "source_ids": [
+          "powerpyx_vehicles_offroad"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_offroad_07",
+        "name": "Bravado Swamp Blaster",
+        "class": "Off-Road",
+        "source_ids": [
+          "powerpyx_vehicles_offroad"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_offroad_08",
+        "name": "HVY Wastelander",
+        "class": "Off-Road",
+        "source_ids": [
+          "powerpyx_vehicles_offroad"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_01",
+        "name": "Obey Animus",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_02",
+        "name": "Karin Asterope GZ",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_03",
+        "name": "Bravado Bogan",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_04",
+        "name": "'07 Bravado Buffalo",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_05",
+        "name": "'19 Bravado Buffalo",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_06",
+        "name": "Dinka Chavos XS",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_07",
+        "name": "'85 Albany Emperor",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_08",
+        "name": "'98 Karin Feroci",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_09",
+        "name": "BF Greta",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_10",
+        "name": "'92 Willard Grouse",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_11",
+        "name": "'80 Declasse Impaler",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_12",
+        "name": "'29 Declasse Impaler",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_13",
+        "name": "'95 Declasse Impaler SZ",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_14",
+        "name": "Karin Intruder",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_15",
+        "name": "Ocelot Jugular",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_16",
+        "name": "Vapid Lowline",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_17",
+        "name": "'71 Declasse Parkland",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_18",
+        "name": "Schyster PMP 700",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_19",
+        "name": "Albany Primo",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_20",
+        "name": "Coil Raiden",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_21",
+        "name": "Benefactor Schafter S",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_22",
+        "name": "'98 Vapid Stanier",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_23",
+        "name": "Vapid Stanier G2",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_24",
+        "name": "Dinka Sugoi",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_25",
+        "name": "'61 Sirius Sungrazer",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_26",
+        "name": "Obey Tailgater S",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_27",
+        "name": "Willard Transient",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_28",
+        "name": "Albany V-STR",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sedans_29",
+        "name": "'85 Schyster Woodland",
+        "class": "Sedans",
+        "source_ids": [
+          "powerpyx_vehicles_sedans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_01",
+        "name": "Bravado Banshee",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_02",
+        "name": "Grotti Carbonizzare",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_03",
+        "name": "Pfister Comet S2",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_04",
+        "name": "’88 Pfister Comet",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_05",
+        "name": "Invetero Coquette",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_06",
+        "name": "Invetero Coquette D10",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_07",
+        "name": "Pfister Growler",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_08",
+        "name": "’64 Declasse Mamba GT",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_09",
+        "name": "Pfister Neon",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_10",
+        "name": "Benefactor Schafter V12",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_11",
+        "name": "’85 Übermacht Sentinel",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_12",
+        "name": "Emperor Sultan",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_sports_unknown_13",
+        "name": "Unknown (Progress slot 13)",
+        "class": "Sports",
+        "source_ids": [
+          "powerpyx_vehicles_sports"
+        ],
+        "vice_hub_tested": false,
+        "identified": false,
+        "progress_slot": 13
+      },
+      {
+        "id": "vehicle_suvs_01",
+        "name": "Vapid Aleutian",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_02",
+        "name": "Karin Allander",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_03",
+        "name": "Pfister Astron",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_04",
+        "name": "Gallivanter Baller",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_05",
+        "name": "Gallivanter Baller ST-D",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_06",
+        "name": "Albany Cavalcade XL",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_07",
+        "name": "’82 Canis Crawler",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_08",
+        "name": "Bravado Dorado",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_09",
+        "name": "Benefactor Dubsta",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_10",
+        "name": "Declasse Granger",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_11",
+        "name": "Declasse Granger 3600LX",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_12",
+        "name": "Bravado Gresley XT",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_13",
+        "name": "’95 Annis Hellion",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_14",
+        "name": "Buckingham Jubilee",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_15",
+        "name": "Canis Kamacho",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_16",
+        "name": "Dundreary Landstalker XL",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_17",
+        "name": "Canis Mesa",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_18",
+        "name": "Vapid Montagne",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_19",
+        "name": "Vapid Montagne XL",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_20",
+        "name": "Übermacht Rebla GTS",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_21",
+        "name": "Pegassi Toros",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_22",
+        "name": "Benefactor XLS",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_suvs_unknown_23",
+        "name": "Unknown (Progress slot 23)",
+        "class": "SUVs",
+        "source_ids": [
+          "powerpyx_vehicles_suvs"
+        ],
+        "vice_hub_tested": false,
+        "identified": false,
+        "progress_slot": 23
+      },
+      {
+        "id": "vehicle_vans_01",
+        "name": "Brute Boxville",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_02",
+        "name": "’98 Declasse Burrito",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_03",
+        "name": "’78 Osprey Journey",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_04",
+        "name": "’83 Willard Moocher",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_05",
+        "name": "Vapid Rumpo",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_06",
+        "name": "Vapid Shifter",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_07",
+        "name": "Vapid Shuttle",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_08",
+        "name": "Bravado Sojourn",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_09",
+        "name": "Vapid Speedo",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_10",
+        "name": "Benefactor Spritz",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_11",
+        "name": "’95 Willard Trotter",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_12",
+        "name": "Karin Vivanite",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_13",
+        "name": "’74 Bravado Youga",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_vans_14",
+        "name": "’79 Bravado Youga XL",
+        "class": "Vans",
+        "source_ids": [
+          "powerpyx_vehicles_vans"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_01",
+        "name": "Endurex Aerobike",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_02",
+        "name": "Principe Alvino V1",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_03",
+        "name": "Western Zombie Bobber",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_04",
+        "name": "Maibatsu Boomazoom",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_05",
+        "name": "Bravado Aphid",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_06",
+        "name": "LCC Avarus",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_07",
+        "name": "Tuff BMX",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_08",
+        "name": "Nagasaki Carbon RS",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_09",
+        "name": "'72 Western Cliffhanger",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_10",
+        "name": "Walter Cruiser",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_11",
+        "name": "Walter Crusher",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_12",
+        "name": "Dinka Double-T",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_13",
+        "name": "Shift-E Fan-E",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_14",
+        "name": "'72 Dinka Enduro",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_15",
+        "name": "Del Perro Erode",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_16",
+        "name": "Principe Esskey",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_17",
+        "name": "Übermacht FCR 1000",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_18",
+        "name": "Principe Lectro",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_19",
+        "name": "Walter Lombike",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_20",
+        "name": "Maibatsu Manchez",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_21",
+        "name": "Western Nightblade",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_22",
+        "name": "Nagasaki Nimbe",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_23",
+        "name": "Taci Ragno",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_24",
+        "name": "Maibatsu Sanchez",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_25",
+        "name": "Del Perro Scorcher",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_26",
+        "name": "Nagasaki SFB 1000",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_27",
+        "name": "Western Sovereign 107",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_28",
+        "name": "Nagasaki Street Blazer",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_bikes_29",
+        "name": "Dinka Versus",
+        "class": "Bikes",
+        "source_ids": [
+          "powerpyx_vehicles_bikes"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_01",
+        "name": "Airgator Airboat 09",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_02",
+        "name": "Seashark Azure",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_03",
+        "name": "Blade 500",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_04",
+        "name": "Calder CB69",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_05",
+        "name": "Clario",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_06",
+        "name": "Dingus Como",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_unknown_07",
+        "name": "Unknown (Progress slot 7)",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false,
+        "identified": false,
+        "progress_slot": 7
+      },
+      {
+        "id": "vehicle_watercraft_07",
+        "name": "Calder Dibnah",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_08",
+        "name": "Hulls Flatdeck",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_09",
+        "name": "Rugger Fortune",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_10",
+        "name": "Rugger Hemming",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_11",
+        "name": "Seashark Hydroblast",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_12",
+        "name": "Crest Kayak",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_13",
+        "name": "Calder Marquis",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_14",
+        "name": "Dingus Nepa",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_15",
+        "name": "Hulls Pontoon",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_16",
+        "name": "Lure Predator L20S",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_17",
+        "name": "Lure Predator L35P",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_18",
+        "name": "Rugger Rhode",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_19",
+        "name": "Bombora S23 CSS",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_20",
+        "name": "Hulls Sea Enchantress",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_21",
+        "name": "Seashark Sedna",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_22",
+        "name": "Calder Shasa",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_23",
+        "name": "Speeder 700 GT",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_24",
+        "name": "Shitzu Squalo",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_25",
+        "name": "Nagasaki Tao",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_26",
+        "name": "Calder Torlan",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_watercraft_27",
+        "name": "Calder Yakuruna",
+        "class": "Watercraft",
+        "source_ids": [
+          "powerpyx_vehicles_watercraft"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_utility_01",
+        "name": "HVY Airtug",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_utility_02",
+        "name": "Maibatsu Caddy",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_utility_03",
+        "name": "'82 Maibatsu Caddy",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_utility_unknown_04",
+        "name": "Unknown (Progress slot 4)",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false,
+        "identified": false,
+        "progress_slot": 4
+      },
+      {
+        "id": "vehicle_utility_04",
+        "name": "Lifta",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_utility_05",
+        "name": "Brute Ripley",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_utility_06",
+        "name": "Brute Taco Van",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_utility_07",
+        "name": "TH42 Telehandler",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_utility_08",
+        "name": "'80 Interstate Yankee",
+        "class": "Utility",
+        "source_ids": [
+          "powerpyx_vehicles_utility"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_emergency_01",
+        "name": "Declasse Ambulance",
+        "class": "Emergency",
+        "source_ids": [
+          "powerpyx_vehicles_emergency"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_emergency_unknown_02",
+        "name": "Unknown (Progress slot 2)",
+        "class": "Emergency",
+        "source_ids": [
+          "powerpyx_vehicles_emergency"
+        ],
+        "vice_hub_tested": false,
+        "identified": false,
+        "progress_slot": 2
+      },
+      {
+        "id": "vehicle_emergency_02",
+        "name": "Hauners Brigade",
+        "class": "Emergency",
+        "source_ids": [
+          "powerpyx_vehicles_emergency"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_emergency_03",
+        "name": "MTL Pumper",
+        "class": "Emergency",
+        "source_ids": [
+          "powerpyx_vehicles_emergency"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_emergency_04",
+        "name": "Dingus Garda",
+        "class": "Emergency",
+        "source_ids": [
+          "powerpyx_vehicles_emergency"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_emergency_05",
+        "name": "Brute Police Riot",
+        "class": "Emergency",
+        "source_ids": [
+          "powerpyx_vehicles_emergency"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_emergency_06",
+        "name": "'99 Interstate Stockade",
+        "class": "Emergency",
+        "source_ids": [
+          "powerpyx_vehicles_emergency"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_military_01",
+        "name": "Hauners APC",
+        "class": "Military",
+        "source_ids": [
+          "powerpyx_vehicles_military"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_military_02",
+        "name": "Bottcher Buzzard",
+        "class": "Military",
+        "source_ids": [
+          "powerpyx_vehicles_military"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_military_03",
+        "name": "Hauners Cargobob",
+        "class": "Military",
+        "source_ids": [
+          "powerpyx_vehicles_military"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_military_04",
+        "name": "Hauners P-996 Lazer",
+        "class": "Military",
+        "source_ids": [
+          "powerpyx_vehicles_military"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_military_05",
+        "name": "'92 Mammoth Patriot",
+        "class": "Military",
+        "source_ids": [
+          "powerpyx_vehicles_military"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_military_06",
+        "name": "Hauners Rhino Tank",
+        "class": "Military",
+        "source_ids": [
+          "powerpyx_vehicles_military"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_military_unknown_07",
+        "name": "Unknown (Progress slot 7)",
+        "class": "Military",
+        "source_ids": [
+          "powerpyx_vehicles_military"
+        ],
+        "vice_hub_tested": false,
+        "identified": false,
+        "progress_slot": 7
+      },
+      {
+        "id": "vehicle_military_unknown_08",
+        "name": "Unknown (Progress slot 8)",
+        "class": "Military",
+        "source_ids": [
+          "powerpyx_vehicles_military"
+        ],
+        "vice_hub_tested": false,
+        "identified": false,
+        "progress_slot": 8
+      },
+      {
+        "id": "vehicle_transport_unknown_01",
+        "name": "Unknown (Progress slot 1)",
+        "class": "Transport",
+        "source_ids": [
+          "powerpyx_vehicles_transport"
+        ],
+        "vice_hub_tested": false,
+        "identified": false,
+        "progress_slot": 1
+      },
+      {
+        "id": "vehicle_transport_01",
+        "name": "Whiffler Bus",
+        "class": "Transport",
+        "source_ids": [
+          "powerpyx_vehicles_transport"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_transport_02",
+        "name": "Whiffler Dashound",
+        "class": "Transport",
+        "source_ids": [
+          "powerpyx_vehicles_transport"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_transport_03",
+        "name": "Brute Rental Bus",
+        "class": "Transport",
+        "source_ids": [
+          "powerpyx_vehicles_transport"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_transport_04",
+        "name": "Hulls Seacab",
+        "class": "Transport",
+        "source_ids": [
+          "powerpyx_vehicles_transport"
+        ],
+        "vice_hub_tested": false
+      },
+      {
+        "id": "vehicle_transport_05",
+        "name": "Taxi",
+        "class": "Transport",
+        "source_ids": [
+          "powerpyx_vehicles_transport"
+        ],
+        "vice_hub_tested": false
+      }
+    ],
+    "included_record_count": 277,
+    "named_record_count": 269,
+    "unidentified_slot_count": 8,
+    "coverage": "All 277 base-model Progress-menu slots across 18 classes: 269 named plus 8 slots PowerPyx shows as unknown. 280 standout vehicles not included.",
+    "provider_count_observations": [
+      {
+        "source_id": "gtabase_vehicles",
+        "reported_entries": 599,
+        "as_of": "2026-11-29",
+        "method": "GTABase catalogue count including standout variants; bulk republication restricted by the source."
+      },
+      {
+        "source_id": "gtascoop_vehicles",
+        "reported_entries": 368,
+        "confirmed_in_game_reported": 349,
+        "leak_entries_reported": 19,
+        "standout_entries_reported": 271,
+        "as_of": "2026-11-29",
+        "method": "GTA Scoop named vehicle index plus separately indexed standout list; not equivalent to the in-game Progress Database total."
+      },
+      {
+        "source_id": "gtarookie_vehicles",
+        "reported_entries": 218,
+        "as_of": "2026-11-28",
+        "method": "In-game WAiNK scans transcribed by the site; coverage statement says 218 of 476 slots logged, so this is not complete."
+      },
+      {
+        "source_id": "gta6bible_vehicles",
+        "reported_entries": 576,
+        "standout_entries_reported": 281,
+        "base_vehicle_scan_target": 277,
+        "as_of": "2026-11-26",
+        "method": "GTA6Bible page count/filter totals; differs from other providers."
+      }
+    ],
+    "source_ids": [
+      "powerpyx_vehicles_muscle",
+      "powerpyx_vehicles_pickups",
+      "powerpyx_vehicles_supercars",
+      "powerpyx_vehicles_aircraft",
+      "powerpyx_vehicles_trucks",
+      "powerpyx_vehicles_industrial",
+      "powerpyx_vehicles_coupes",
+      "powerpyx_vehicles_offroad",
+      "powerpyx_vehicles_sedans",
+      "powerpyx_vehicles_sports",
+      "powerpyx_vehicles_suvs",
+      "powerpyx_vehicles_vans",
+      "powerpyx_vehicles_bikes",
+      "powerpyx_vehicles_watercraft",
+      "powerpyx_vehicles_utility",
+      "powerpyx_vehicles_emergency",
+      "powerpyx_vehicles_military",
+      "powerpyx_vehicles_transport"
+    ],
+    "editor_note": "Base models only, listed per class in Progress-menu order. Records with identified:false are slots PowerPyx shows as '? (unknown)'; do not invent names for them. Model years distinguish same-name models (e.g. Invetero Coquette vs ’64 Invetero Coquette).",
+    "class_totals": {
+      "Muscle": 26,
+      "Pickups": 17,
+      "Supercars": 9,
+      "Aircraft": 16,
+      "Trucks": 11,
+      "Industrial": 6,
+      "Coupes": 18,
+      "Off-Road": 8,
+      "Sedans": 29,
+      "Sports": 13,
+      "SUVs": 23,
+      "Vans": 14,
+      "Bikes": 29,
+      "Watercraft": 28,
+      "Utility": 9,
+      "Emergency": 7,
+      "Military": 8,
+      "Transport": 6
+    }
+  },
+  "collectibles": {
+    "screen_tab": "Collectibles",
+    "completion_requirements": {
+      "screen_title": "100% Completion Tracker",
+      "availability_note": "PowerPyx reports the in-game checklist becomes viewable after completing the story, although progress made during the story already counts. The companion app can track it from the start.",
+      "groups": [
+        "Story & Tasks",
+        "Exploration & Activities",
+        "Discovery"
+      ],
+      "requirements": [
+        {
+          "id": "optional_tasks",
+          "name": "Optional Tasks",
+          "required_value": 100,
+          "unit_or_total": "tasks",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "gang_operations",
+          "name": "Gang Operations",
+          "required_value": 39,
+          "unit_or_total": "operations",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "bank_jobs",
+          "name": "Bank Jobs",
+          "required_value": 22,
+          "unit_or_total": "jobs",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "payday_loan_jobs",
+          "name": "Payday Loan Jobs",
+          "required_value": 7,
+          "unit_or_total": "jobs",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "smash_n_grabs",
+          "name": "Smash 'N' Grabs",
+          "required_value": 34,
+          "unit_or_total": "of 35",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "stick_ups",
+          "name": "Stick Ups",
+          "required_value": 50,
+          "unit_or_total": "of 91",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "narcotics_fenced",
+          "name": "Narcotics fenced",
+          "required_value": 100000,
+          "unit_or_total": "USD",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "jewelry_fenced",
+          "name": "Jewelry fenced",
+          "required_value": 100000,
+          "unit_or_total": "USD",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "marked_bills_fenced",
+          "name": "Marked bills fenced",
+          "required_value": 250000,
+          "unit_or_total": "USD",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "vaults_hit",
+          "name": "Vaults hit",
+          "required_value": 8,
+          "unit_or_total": "of 8",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "vehicles_fenced",
+          "name": "Vehicles fenced",
+          "required_value": 200000,
+          "unit_or_total": "USD",
+          "group": "Story & Tasks",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "kenton_sets",
+          "name": "Kenton Sets",
+          "required_value": 5,
+          "unit_or_total": "of 7",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "collectible_card_sets",
+          "name": "Collectible Card Sets",
+          "required_value": 15,
+          "unit_or_total": "of 18 sets (480 individual cards reported)",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "waink_locations",
+          "name": "WAiNK locations scanned",
+          "required_value": 100,
+          "unit_or_total": "locations",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "underwater_discoveries",
+          "name": "Underwater Discoveries",
+          "required_value": 33,
+          "unit_or_total": "of 33",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "magazines_books_comics",
+          "name": "Magazines, Books & Comics",
+          "required_value": 30,
+          "unit_or_total": "of 34 (includes 27 magazines/books/comics + 7 book swaps)",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "meditation_spots",
+          "name": "Meditation Spots",
+          "required_value": 15,
+          "unit_or_total": "of 18 sessions across 10 locations (guide distinction)",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "cocaine_flamingos",
+          "name": "Cocaine Flamingos",
+          "required_value": 100,
+          "unit_or_total": "of 125",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "unique_playlists",
+          "name": "Unique Playlists",
+          "required_value": 2,
+          "unit_or_total": "of 2 playlists unlocked by 5 poster scans",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "discovered_styles",
+          "name": "Discovered Styles",
+          "required_value": 70,
+          "unit_or_total": "of 79",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "unique_races",
+          "name": "Unique Races",
+          "required_value": 30,
+          "unit_or_total": "of 40",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "race_challenge_gold",
+          "name": "Race Challenge Gold Medals",
+          "required_value": 10,
+          "unit_or_total": "of 13",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "shooting_range_gold",
+          "name": "Shooting Range Gold Medals",
+          "required_value": 42,
+          "unit_or_total": "of 42",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "video_games",
+          "name": "Video Games Played",
+          "required_value": 4,
+          "unit_or_total": "of 4",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "pool_opponents",
+          "name": "Pool Opponents Defeated",
+          "required_value": 5,
+          "unit_or_total": "of 7",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "mini_golf",
+          "name": "Mini Golf Locations Played",
+          "required_value": 2,
+          "unit_or_total": "of 3",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "basketball_hoops",
+          "name": "Basketball Hoops",
+          "required_value": 90,
+          "unit_or_total": "of 100",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "drone_time_trials",
+          "name": "Drone Time Trials",
+          "required_value": 42,
+          "unit_or_total": "of 42",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "stunts",
+          "name": "Stunts Completed",
+          "required_value": 300,
+          "unit_or_total": "of 397 (130 jumps, 202 under-bridges, 40 knife flights, 25 base jumps)",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "challenges",
+          "name": "Challenges Completed",
+          "required_value": 70,
+          "unit_or_total": "of 80",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "bret_target_decks",
+          "name": "Bret's Target Decks",
+          "required_value": 15,
+          "unit_or_total": "of 15",
+          "group": "Exploration & Activities",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "base_vehicles_scanned",
+          "name": "Base-model vehicles scanned",
+          "required_value": 200,
+          "unit_or_total": "of 277",
+          "group": "Discovery",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "standard_issue_weapons_found",
+          "name": "Standard-issue weapons found",
+          "required_value": 50,
+          "unit_or_total": "of 66 (53 guns, 9 melee, 4 explosives)",
+          "group": "Discovery",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        },
+        {
+          "id": "animals_studied",
+          "name": "Animals studied",
+          "required_value": 100,
+          "unit_or_total": "of 255",
+          "group": "Discovery",
+          "source_ids": [
+            "powerpyx_100"
+          ],
+          "requirement_status": "guide_reported_100_percent_target",
+          "user_progress_default": 0
+        }
+      ],
+      "source_count_conflict_note": "The checklist values are taken from the selected PowerPyx guide. Counts in catalogues such as weapons, vehicles and collectible databases can use different inclusion rules; do not combine provider totals with required completion thresholds.",
+      "source_ids": [
+        "powerpyx_100"
+      ]
+    },
+    "special_sets": {
+      "underwater_discoveries_ref": "map.underwater_discoveries.items",
+      "1010_murals_ref": "map.1010_murals.items"
+    },
+    "unit_warnings": [
+      "10 mapped Meditation locations are not the same thing as 18 partner sessions; 15 of 18 sessions count toward the completion target.",
+      "Five 1010 mural scans are separate from the Ahol street-art list and are reported as not required for 100% completion.",
+      "Five poster scans unlock two unique music playlists; do not label five posters as five playlists.",
+      "A completion threshold such as 15 of 18 sets is not the same as the full database total."
+    ],
+    "source_ids": [
+      "powerpyx_100",
+      "powerpyx_underwater",
+      "powerpyx_murals"
+    ]
+  }
+}

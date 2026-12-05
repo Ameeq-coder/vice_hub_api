@@ -1,0 +1,517 @@
+{
+  "strands": [
+    {
+      "id": "side_dr_merle",
+      "character": "Dr. Merle",
+      "chapter": null,
+      "missions": [
+        {
+          "id": "side_dr_merle_01",
+          "title": "The Final Flush"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_freddie",
+      "character": "Freddie",
+      "chapter": null,
+      "missions": [
+        {
+          "id": "side_freddie_01",
+          "title": "Retest Freddie's Defenses"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_dodos_rising",
+      "character": "Dodos Rising",
+      "chapter": null,
+      "missions": [
+        {
+          "id": "side_dodos_rising_01",
+          "title": "Bring Out the Chimp"
+        },
+        {
+          "id": "side_dodos_rising_02",
+          "title": "Sisters of the Sea"
+        },
+        {
+          "id": "side_dodos_rising_03",
+          "title": "Twin Flames"
+        },
+        {
+          "id": "side_dodos_rising_04",
+          "title": "Dodo Rise"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_scarlet",
+      "character": "Scarlet",
+      "chapter": null,
+      "missions": [
+        {
+          "id": "side_scarlet_01",
+          "title": "Scarlet Sun"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_shirley",
+      "character": "Shirley",
+      "chapter": 1,
+      "missions": [
+        {
+          "id": "side_shirley_01",
+          "title": "Get Shirley's Rum"
+        },
+        {
+          "id": "side_shirley_02",
+          "title": "Steal the Scooter"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_kenton",
+      "character": "Kenton",
+      "chapter": 1,
+      "missions": [
+        {
+          "id": "side_kenton_01",
+          "title": "Search the Dive Sites"
+        },
+        {
+          "id": "side_kenton_02",
+          "title": "Check in with Kenton"
+        },
+        {
+          "id": "side_kenton_03",
+          "title": "Maritime Dispute"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_cal",
+      "character": "Cal",
+      "chapter": 1,
+      "missions": [
+        {
+          "id": "side_cal_01",
+          "title": "Catch A Bigger Fish"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_kirk",
+      "character": "Kirk",
+      "chapter": 1,
+      "missions": [
+        {
+          "id": "side_kirk_01",
+          "title": "Search for the Skunk Ape"
+        },
+        {
+          "id": "side_kirk_02",
+          "title": "Search for Tree Effigies"
+        },
+        {
+          "id": "side_kirk_03",
+          "title": "Help Kirk Find Mr. Mangrove"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_kyle",
+      "character": "Kyle",
+      "chapter": 2,
+      "missions": [
+        {
+          "id": "side_kyle_01",
+          "title": "Check Out McKittrick Farm"
+        },
+        {
+          "id": "side_kyle_02",
+          "title": "Collect Chemicals for Kyle"
+        },
+        {
+          "id": "side_kyle_03",
+          "title": "Buddy?"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_alvan",
+      "character": "Alvan",
+      "chapter": 2,
+      "missions": [
+        {
+          "id": "side_alvan_01",
+          "title": "Gellhorn's Missing Tourists"
+        },
+        {
+          "id": "side_alvan_02",
+          "title": "Missing Person"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_moses",
+      "character": "Moses",
+      "chapter": 2,
+      "missions": [
+        {
+          "id": "side_moses_01",
+          "title": "Steal Vehicles for Moses"
+        },
+        {
+          "id": "side_moses_02",
+          "title": "Collect Moses' Gift"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_bret",
+      "character": "Bret",
+      "chapter": 2,
+      "missions": [
+        {
+          "id": "side_bret_01",
+          "title": "Veteran Hunted"
+        },
+        {
+          "id": "side_bret_02",
+          "title": "Bret's Target Decks"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_billy",
+      "character": "Billy",
+      "chapter": 2,
+      "missions": [
+        {
+          "id": "side_billy_01",
+          "title": "Thrillbillies"
+        },
+        {
+          "id": "side_billy_02",
+          "title": "Twist Wrist, Smash, Grab"
+        },
+        {
+          "id": "side_billy_03",
+          "title": "Mall Rats"
+        },
+        {
+          "id": "side_billy_04",
+          "title": "The Impaler"
+        },
+        {
+          "id": "side_billy_05",
+          "title": "Hometown Heroes"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_wyman",
+      "character": "Wyman",
+      "chapter": null,
+      "missions": [
+        {
+          "id": "side_wyman_01",
+          "title": "Find Cars for Wyman"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_yago",
+      "character": "Yago",
+      "chapter": 3,
+      "missions": [
+        {
+          "id": "side_yago_01",
+          "title": "Join a Street Race"
+        },
+        {
+          "id": "side_yago_02",
+          "title": "Bumper to Bumper"
+        },
+        {
+          "id": "side_yago_03",
+          "title": "Race Against Yago"
+        },
+        {
+          "id": "side_yago_04",
+          "title": "Brother to Brother"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_andy",
+      "character": "Andy",
+      "chapter": 3,
+      "missions": [
+        {
+          "id": "side_andy_01",
+          "title": "Climbing the Cellerichain"
+        },
+        {
+          "id": "side_andy_02",
+          "title": "Pay the Cellerica Fee"
+        },
+        {
+          "id": "side_andy_03",
+          "title": "Peach!"
+        },
+        {
+          "id": "side_andy_04",
+          "title": "Read the Label"
+        },
+        {
+          "id": "side_andy_05",
+          "title": "Puff Puff Pass"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_randy",
+      "character": "Randy",
+      "chapter": 3,
+      "missions": [
+        {
+          "id": "side_randy_01",
+          "title": "Randy's Wish List"
+        },
+        {
+          "id": "side_randy_02",
+          "title": "Dale Mamba"
+        },
+        {
+          "id": "side_randy_03",
+          "title": "Mansion Thrax"
+        },
+        {
+          "id": "side_randy_04",
+          "title": "Delivery Day"
+        },
+        {
+          "id": "side_randy_05",
+          "title": "Collect the Tempesta"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_tyrone",
+      "character": "Tyrone",
+      "chapter": 3,
+      "missions": [
+        {
+          "id": "side_tyrone_01",
+          "title": "Take Out Kitty Litter"
+        },
+        {
+          "id": "side_tyrone_02",
+          "title": "Spin On This"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_papa_audacity",
+      "character": "Papa Audacity",
+      "chapter": 3,
+      "missions": [
+        {
+          "id": "side_papa_audacity_01",
+          "title": "The Unknown Stuntman"
+        },
+        {
+          "id": "side_papa_audacity_02",
+          "title": "Trial by Tire"
+        },
+        {
+          "id": "side_papa_audacity_03",
+          "title": "Quit Your Job, Sell Your House"
+        },
+        {
+          "id": "side_papa_audacity_04",
+          "title": "AudaCity Stunts"
+        },
+        {
+          "id": "side_papa_audacity_05",
+          "title": "Catching a Whale"
+        },
+        {
+          "id": "side_papa_audacity_06",
+          "title": "The Audacity"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_eddie_acosta",
+      "character": "Eddie Acosta",
+      "chapter": 4,
+      "missions": [
+        {
+          "id": "side_eddie_acosta_01",
+          "title": "Attend Eddie Acosta's Party"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_pilot_pete",
+      "character": "Pilot Pete",
+      "chapter": 4,
+      "missions": [
+        {
+          "id": "side_pilot_pete_01",
+          "title": "Passing the Torch"
+        },
+        {
+          "id": "side_pilot_pete_02",
+          "title": "Backseat Pilot"
+        },
+        {
+          "id": "side_pilot_pete_03",
+          "title": "Pete's Deliveries: Southpoint Airfield"
+        },
+        {
+          "id": "side_pilot_pete_04",
+          "title": "Pete's Deliveries: Avery Allen & Co."
+        },
+        {
+          "id": "side_pilot_pete_05",
+          "title": "Deliver Packages"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_shayna",
+      "character": "Shayna",
+      "chapter": 4,
+      "missions": [
+        {
+          "id": "side_shayna_01",
+          "title": "Pick Up Shayna"
+        }
+      ],
+      "source_ids": [
+        "powerpyx_side_missions"
+      ]
+    },
+    {
+      "id": "side_yasmani",
+      "character": "Yasmani",
+      "chapter": 3,
+      "source_ids": [
+        "powerpyx_side_missions"
+      ],
+      "missions": [
+        {
+          "id": "side_yasmani_01",
+          "title": "Yasmani's Jewelry Jobs"
+        },
+        {
+          "id": "side_yasmani_02",
+          "title": "Yasmani's ATM Jobs"
+        },
+        {
+          "id": "side_yasmani_03",
+          "title": "Yasmani's Payday Loan Jobs"
+        },
+        {
+          "id": "side_yasmani_04",
+          "title": "Steal the Gold Blammer"
+        },
+        {
+          "id": "side_yasmani_05",
+          "title": "Yasmani's Bank Jobs"
+        },
+        {
+          "id": "side_yasmani_06",
+          "title": "That's Where the Money Is…"
+        },
+        {
+          "id": "side_yasmani_07",
+          "title": "Tail the Security Van"
+        }
+      ]
+    },
+    {
+      "id": "side_dunk",
+      "character": "Dunk",
+      "chapter": 3,
+      "source_ids": [
+        "powerpyx_side_missions"
+      ],
+      "missions": [
+        {
+          "id": "side_dunk_01",
+          "title": "Dunk's Robbery Tips"
+        }
+      ]
+    }
+  ],
+  "coverage": "24 strands, 68 missions as listed by PowerPyx (Wyman strand added 2026-11-30)"
+}

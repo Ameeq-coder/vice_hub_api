@@ -1,0 +1,245 @@
+{
+  "app_config": {
+    "tagline": "Explore Leonida. Relive Vice City. Discover Every Secret.",
+    "navigation": [
+      {
+        "id": "home",
+        "label": "Home"
+      },
+      {
+        "id": "explore",
+        "label": "Explore",
+        "routes_to": "chapters"
+      },
+      {
+        "id": "discover",
+        "label": "Discover"
+      },
+      {
+        "id": "nostalgia",
+        "label": "Nostalgia"
+      },
+      {
+        "id": "profile",
+        "label": "Profile"
+      }
+    ],
+    "platform_selector": [
+      "PS5",
+      "Xbox",
+      "PC"
+    ],
+    "platform_notes": {
+      "PS5": "Available platform listed by Rockstar.",
+      "Xbox": "Xbox Series X|S listed by Rockstar.",
+      "PC": "Future UI option only; not listed on Rockstar's official GTA VI page as of 2026-11-29."
+    },
+    "spoiler_protection_default": true,
+    "progress_storage_default": "local_user_profile_then_optional_cloud_sync"
+  },
+  "onboarding": [
+    {
+      "step": 1,
+      "title": "Your guide to Leonida",
+      "body": "Chapter-by-chapter missions, locations and collectibles, organised around your progress."
+    },
+    {
+      "step": 2,
+      "title": "Spoiler-safe by default",
+      "body": "Future chapters are blurred until you reach them or choose to reveal them."
+    },
+    {
+      "step": 3,
+      "title": "Track every discovery",
+      "body": "Mark Easter eggs and locations as found, with a visible source and confidence label."
+    },
+    {
+      "step": 4,
+      "title": "Choose your platform",
+      "body": "Choose PS5 or Xbox now. PC is shown as a future option only."
+    }
+  ],
+  "home": {
+    "screen_id": "home",
+    "welcome_text": "Welcome back, explorer",
+    "components": [
+      "current_chapter_card",
+      "chapter_progress_bar",
+      "mystery_of_the_day",
+      "daily_tip",
+      "quick_access_cards",
+      "recent_discoveries"
+    ],
+    "mystery_of_the_day": {
+      "content_mode": "select_one_record_from_discover.easter_eggs",
+      "must_show_verification_label": true,
+      "no_fabricated_daily_mysteries": true
+    },
+    "daily_tip": {
+      "content_mode": "editorial_tip_from_verified_or_guide_reported_records",
+      "source_required": true
+    },
+    "quick_access": [
+      "chapters",
+      "discover",
+      "nostalgia",
+      "favourites"
+    ],
+    "no_default_user_progress": true
+  },
+  "search": {
+    "screen_id": "search",
+    "placeholder": "Search chapters, missions, locations and Easter eggs",
+    "searchable_collections": [
+      "chapters.chapter_list.title",
+      "chapters.chapter_list.missions.title",
+      "side_missions.strands.missions.title",
+      "catalogues.weapons.items.name",
+      "catalogues.vehicles.items.name",
+      "catalogues.collectibles.completion_requirements.requirements.name",
+      "discover.easter_eggs.title",
+      "map.places.name",
+      "map.underwater_discoveries.items.name",
+      "map.1010_murals.items.name",
+      "nostalgia.locations.name",
+      "nostalgia.memories_timeline.title"
+    ],
+    "result_fields": [
+      "content_type",
+      "title",
+      "subtitle",
+      "chapter_hint",
+      "region",
+      "status",
+      "source_ids"
+    ],
+    "spoiler_policy": "Search results from future chapters must respect the user's current chapter and spoiler settings."
+  },
+  "profile": {
+    "screen_id": "profile",
+    "default_display_name": "Explorer",
+    "preferences": [
+      {
+        "id": "spoiler_protection",
+        "default": true
+      },
+      {
+        "id": "notifications",
+        "default": true
+      },
+      {
+        "id": "theme",
+        "default": "dark",
+        "options": [
+          "dark",
+          "light"
+        ]
+      }
+    ],
+    "platform_options": [
+      {
+        "id": "ps5",
+        "label": "PS5",
+        "availability": "listed_by_rockstar"
+      },
+      {
+        "id": "xbox",
+        "label": "Xbox Series X|S",
+        "availability": "listed_by_rockstar"
+      },
+      {
+        "id": "pc",
+        "label": "PC",
+        "availability": "future_option_not_listed_by_rockstar_as_of_2026-11-29"
+      }
+    ],
+    "favourites_storage": "user_specific",
+    "progress_storage": "user_specific",
+    "premium_ui": "design placeholder only; do not hard-code pricing or entitlement terms before publishing"
+  },
+  "design_binding": {
+    "uploaded_design_file": "vice-hub-v2.html",
+    "implemented_prototype_screens": [
+      "splash",
+      "onb",
+      "home",
+      "chapters",
+      "chDetail",
+      "search",
+      "discover",
+      "nostalgia",
+      "profile"
+    ],
+    "html_data_arrays_to_replace": {
+      "CH": "chapters.chapter_list",
+      "CD": "chapters.chapter_detail_tabs plus chapter-linked catalogue refs",
+      "EGGS": "discover.easter_eggs",
+      "LOCS": "nostalgia.locations"
+    },
+    "prototype_screens_requiring_data_binding": [
+      {
+        "screen": "home",
+        "data": "home"
+      },
+      {
+        "screen": "chapters",
+        "data": "chapters.chapter_list"
+      },
+      {
+        "screen": "chDetail",
+        "data": "chapter selected record and chapter-specific content refs"
+      },
+      {
+        "screen": "discover",
+        "data": "discover.easter_eggs"
+      },
+      {
+        "screen": "nostalgia",
+        "data": "nostalgia.tabs, nostalgia.locations, nostalgia.memories_timeline, nostalgia.return_experiences"
+      },
+      {
+        "screen": "search",
+        "data": "search.searchable_collections"
+      },
+      {
+        "screen": "profile",
+        "data": "profile"
+      }
+    ],
+    "additional_screens_recommended_for_full_V1": [
+      {
+        "screen": "relationship_guide",
+        "reason": "V1 feature from product scope; not represented as a dedicated screen in the uploaded HTML."
+      },
+      {
+        "screen": "interactive_map",
+        "reason": "V1 feature from product scope; current HTML has no interactive map view."
+      },
+      {
+        "screen": "completion_tracker",
+        "reason": "100% and chapter progress tracking need a detailed tracker view."
+      }
+    ],
+    "developer_notes": [
+      "This JSON is a content model; the uploaded HTML is a clickable visual prototype, not production integration.",
+      "Do not seed the fictional sample chapter names or fake Easter eggs currently hard-coded in the HTML.",
+      "Do not initialize a user's current chapter as Chapter 4; ask the user during onboarding or let them choose in Profile/Explore.",
+      "The map has poster-grid references only, not GPS coordinates or vector tiles.",
+      "Do not assign every catalogue item to a chapter; null means no reliable chapter unlock point was found.",
+      "Use story_order_91 for the 91-mission view; story_task entries are PowerPyx walkthrough steps outside that list.",
+      "Hide titles marked title_spoiler_sensitive until the user reaches that mission.",
+      "Vehicle records with identified:false are placeholders for unknown Progress slots; show them as '?' and keep their ids stable.",
+      "Optional missions with duplicate_of share progress with the linked side-mission record."
+    ],
+    "chapter_detail_states": {
+      "missions": "Render sourced mission items and progress states.",
+      "easter_eggs": "Render only eggs whose chapter_hint matches the selected chapter; otherwise show No data yet.",
+      "weapons": "Render weapons whose chapter_hint matches the selected chapter (currently Chapters 1 and 3); otherwise show No data yet.",
+      "vehicles": "Show No data yet until explicit chapter unlock/access data is sourced.",
+      "collectibles": "Show No data yet until explicit chapter unlock/access data is sourced.",
+      "locations": "Show No data yet until explicit chapter access data is sourced."
+    },
+    "map_coordinate_display": "Use grid_square values such as F7 as map-poster references. GPS coordinates are unavailable and must not be fabricated.",
+    "global_vehicle_catalogue_state": "277 base-model Progress slots imported: 269 named and 8 unidentified placeholders. Standout vehicles are not imported."
+  }
+}

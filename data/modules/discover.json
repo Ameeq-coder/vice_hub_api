@@ -1,0 +1,1619 @@
+{
+  "screen_id": "discover",
+  "screen_title": "Discover",
+  "screen_subtitle": "Easter eggs & secrets",
+  "filters": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "found",
+      "label": "Found"
+    },
+    {
+      "id": "not_found",
+      "label": "Not Found"
+    }
+  ],
+  "user_state_default": {
+    "found": false,
+    "bookmarked": false
+  },
+  "easter_eggs": [
+    {
+      "id": "egg_tommy_malibu_portal",
+      "title": "Tommy Vercetti's Malibu Club Portal",
+      "category": "Vice City Legacy / Secret Area",
+      "summary": "A puzzle built on the 2002 cheat LIFEISPASSINGMEBY. Working the 12 Leonida Power & Light substations in order triggers a text that sends you to a power-station reactor at night, where a portal drops you into a PS2-style Club Malibu with Kent Paul. You keep Tommy Vercetti's shirt and a classic motorcycle.",
+      "status": "confirmed_in_game_community",
+      "verification_scope": "ViceCityDB records 4 player confirmations and several guides cover it. No Rockstar statement.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "chapter_hint_note": "Earlier value 3 removed: no source states an unlock chapter.",
+      "regions": [
+        "Key Lento",
+        "12 LPL substations across Leonida",
+        "T.H. Power Station"
+      ],
+      "steps_summary": [
+        "Start at the Badger R&D Radio Tower in Key Lento and use its controls to reveal the clue.",
+        "Activate the 12 LPL substations in the order that spells LIFEISPASSINGMEBY. GTA BOOM reports that fast travel or switching character resets the sequence.",
+        "When the text U-235 REACTOR2 19-06 arrives, go to Reactor 2 at the T.H. Power Station between 19:00 and 06:00.",
+        "Enter the portal and finish the retro Club Malibu scene."
+      ],
+      "reward_reported": [
+        "Tommy Vercetti's Hawaiian shirt",
+        "Tommy-style motorcycle; GTA BOOM calls it the Angel. Confirm the in-game name before displaying it as fact."
+      ],
+      "source_ids": [
+        "gtaboom_tommy",
+        "vice_tommy",
+        "vgc_tommy",
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_ocean_view_trophy",
+      "title": "Ocean View Hotel — In The Beginning…",
+      "category": "Vice City Legacy / Trophy Activity",
+      "summary": "At the Ocean View Hotel rooftop bar on Ocean Beach, order a cocktail and drink it with an ocean view to unlock the In The Beginning… trophy/achievement.",
+      "status": "multi_guide_reported",
+      "verification_scope": "Location and trophy steps are described by VICE CITY TRACKER, Mobalytics and trophy guides; not independently playtested by VICE HUB.",
+      "chapter_hint": null,
+      "region": "Ocean Beach, Vice Beach",
+      "steps_summary": [
+        "Reach the Ocean View Hotel on Ocean Beach.",
+        "Use the side entrance and reach the rooftop bar; one guide recommends using Lucia and stealth for the route.",
+        "Order a cocktail and drink it while enjoying the ocean view."
+      ],
+      "source_ids": [
+        "vct_ocean_view",
+        "mobalytics_ocean_view"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_domestobot_vcs",
+      "title": "Domestobot from Vice City Stories",
+      "category": "Classic GTA Reference",
+      "summary": "The household robot from Vice City Stories sits forgotten in a back storeroom in Salton, missing a claw. Flipping it off while locked on opens a hidden compartment with $1,400 and a Crowex Submerge luxury watch.",
+      "status": "community_reproduced_report",
+      "verification_scope": "ViceCityDB lists five player confirmations; this is community reproduction, not Rockstar confirmation.",
+      "confirmations": 5,
+      "chapter_hint": null,
+      "region": "Salton",
+      "steps_summary": [
+        "Find the Salton storeroom with the old household robot.",
+        "Lock on and use the rude hand signal to open its compartment."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_dolores_snake",
+      "title": "Dolores the Snake Survives the House Fire",
+      "category": "Character / Environmental Secret",
+      "summary": "Jason's pet snake Dolores can be found alive under the stairs near the workout area after the Chapter 1 house fire, curled in a nest of eggs.",
+      "status": "community_reproduced_report",
+      "verification_scope": "ViceCityDB records two confirmations and cites an initial IGN Brasil report. VICE HUB has not independently tested it.",
+      "confirmations": 2,
+      "chapter_hint": 1,
+      "region": "Leonida Keys",
+      "steps_summary": [
+        "After the Chapter 1 house fire, return to Jason's former home later in the story.",
+        "Check beneath the stairs near the workout area."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "story",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_fatal_incursion_plaque",
+      "title": "Fatal Incursion Memorial Plaque",
+      "category": "GTA Online Legacy Reference",
+      "summary": "A memorial on the southwest tip of Key Lento honours Fatal Incursion, the clown-themed band from GTA Online's Los Santos Drug Wars. Candles are lit at night, and the plaque is one of the 23 WAiNK sculpture scans.",
+      "status": "community_reproduced_report",
+      "verification_scope": "ViceCityDB records three confirmations. The connection is a community-curated interpretation of an in-game plaque.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Key Lento / Leonida Keys",
+      "steps_summary": [
+        "Visit the southwest tip of Key Lento.",
+        "Inspect the memorial plaque and scan it with WAiNK if completing the sculpture scans."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_vercetti_estate",
+      "title": "Vercetti Estate Exterior — Starfish Island",
+      "category": "Vice City Legacy Landmark",
+      "summary": "A specialist guide identifies a large waterfront mansion on Starfish Island as a Vercetti Estate callback. The grounds are reported accessible, but the interior doors are locked; it is not a claimable safehouse. Creators have also filmed what happens if you go there before the story does.",
+      "status": "reported_by_specialist_guides_not_rockstar_confirmed",
+      "verification_scope": "GTA6.house labels the identification as reported and says Rockstar has not confirmed it. ViceCityDB lists the early-visit clips with 2 confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Starfish Island, Vice City",
+      "steps_summary": [
+        "Cross the bridge onto Starfish Island.",
+        "Pass the guardhouse and enter the gated grounds when access is available.",
+        "Look for the cream-coloured waterfront mansion with columns and a courtyard fountain.",
+        "The guide reports that the interior is not accessible."
+      ],
+      "source_ids": [
+        "gta6house_vercetti",
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_niko_hitman_identity",
+      "title": "'The Hitman' voiced by Niko Bellic's actor",
+      "category": "Classic GTA Reference",
+      "summary": "Rockstar's credits list Michael Hollick, the voice of GTA IV's Niko Bellic, as 'The Hitman'. KeenGamer reports an older Niko in two cutscenes in Taking Liberties; ViceCityDB says the game never names him. Only the credit is confirmed.",
+      "status": "disputed",
+      "verification_scope": "Credit confirmed; on-screen identity disputed between sources.",
+      "chapter_hint": 5,
+      "region": "Story scene; exact location not used as a map pin",
+      "steps_summary": [
+        "Play the Chapter 5 mission Taking Liberties."
+      ],
+      "source_ids": [
+        "allthings_past_games",
+        "keengamer_eggs",
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "major",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_wind_chimes_ringtone",
+      "title": "Wind Chimes Phone Ringtone",
+      "category": "GTA V Legacy Reference",
+      "summary": "Guides report that the Wind Chimes ringtone in the phone settings matches Michael De Santa's familiar phone ringtone from GTA V.",
+      "status": "single_or_limited_guide_report",
+      "verification_scope": "A guide-level reference; no Rockstar statement about intended homage was found. Do not state developer intent as fact.",
+      "chapter_hint": null,
+      "region": "Phone > Settings > Ringtone",
+      "steps_summary": [
+        "Open the in-game phone.",
+        "Navigate to Settings, then Ringtone.",
+        "Select or preview Wind Chimes."
+      ],
+      "source_ids": [
+        "allthings_past_games"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_ghost_ship_cursed_knife",
+      "title": "St. Lucia Lighthouse Ghost Ship",
+      "category": "Paranormal Secret / Hidden Reward",
+      "summary": "At night two ghostly keepers argue atop the St. Lucia Lighthouse on Little Hardin Island until one falls. A 1909 photo and a logbook tell their story; following the trail by boat at 1:30 AM leads to a sunken wreck with the Cursed Knife, and the ghost ship can then be seen from the lighthouse.",
+      "status": "community_reproduced_report",
+      "verification_scope": "VGC walkthrough plus ViceCityDB with 3 confirmations. VGC gives the first encounter as after 10 PM.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Little Hardin Island, Leonard County",
+      "steps_summary": [
+        "Visit the lighthouse at night and watch the ghost encounter.",
+        "Read the 1909 photograph and the logbook.",
+        "At 1:30 AM follow the trail by boat to the wreck and take the Cursed Knife.",
+        "Return to the lighthouse and look out for the ghost ship."
+      ],
+      "source_ids": [
+        "vgc_ghost_ship",
+        "vicecitydb_secrets"
+      ],
+      "related_refs": [
+        "weapon_variant_124"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_presidents_bunker_brainwashing",
+      "title": "President's Bunker — Brainwashing Program",
+      "category": "Secret Quest / Puzzle",
+      "summary": "Once the President's bunkers are open, a second button on the bunker door terminal unlocks a room with a chair. Sitting down starts a looping program in a facility you explore in two time periods via the reception clock. Finishing it permanently raises Focus, unlocks a tattoo and leaves the Brainwasher 1922 pistol by the TV.",
+      "status": "community_reproduced_report",
+      "verification_scope": "VGC walkthrough plus ViceCityDB with 2 confirmations. Spoiler-sensitive.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Secret bunker locations; do not add map pins until coordinates are independently checked.",
+      "steps_summary": [
+        "Open the President's bunkers first.",
+        "Use the second button on the door terminal and sit in the chair.",
+        "Switch time periods with the reception clock, answer the red phones and enter the codes.",
+        "Break the loop to claim the rewards."
+      ],
+      "reward_reported": [
+        "Permanent Focus increase",
+        "New tattoo",
+        "Brainwasher 1922 pistol"
+      ],
+      "source_ids": [
+        "vgc_brainwashing",
+        "vicecitydb_secrets"
+      ],
+      "related_refs": [
+        "egg_presidents_bunker_alien_photo",
+        "weapon_variant_023"
+      ],
+      "spoiler_level": "major",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_michael_boat",
+      "title": "Michael's Marquis Boat",
+      "category": "Classic GTA Reference",
+      "summary": "A Marquis matching Michael's yacht from GTA V sits outside Jason's safehouse at the start of the game. Its dashboard GPS shows the Los Santos map.",
+      "status": "community_reproduced_report",
+      "verification_scope": "KeenGamer plus ViceCityDB with 2 confirmations.",
+      "confirmations": 2,
+      "chapter_hint": 1,
+      "region": "Outside Jason's safehouse, Key Lento",
+      "steps_summary": [
+        "Go to Jason's house in Key Lento.",
+        "Check the boat outside and its dashboard GPS."
+      ],
+      "source_ids": [
+        "keengamer_eggs",
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_rival_city_cards",
+      "title": "Liberty City and Los Santos Cards",
+      "category": "Classic GTA Reference",
+      "summary": "Collectible sports cards keep the rival cities present in Leonida.",
+      "status": "single_guide_reported",
+      "verification_scope": "Listed by one guide; not playtested.",
+      "chapter_hint": null,
+      "region": "Key Lento and elsewhere",
+      "steps_summary": [
+        "Look for the Liberty City and Los Santos card sets."
+      ],
+      "source_ids": [
+        "keengamer_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_wade_podcast",
+      "title": "Wade on the Final Act podcast",
+      "category": "Classic GTA Reference",
+      "summary": "The in-game true-crime podcast Final Act revisits the GTA V deaths of Floyd and Debra. Wade names Michael and Franklin and calls the third man his best friend, which players read as Trevor.",
+      "status": "community_reproduced_report",
+      "verification_scope": "KeenGamer plus ViceCityDB with 2 confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Vehicle radio / podcasts",
+      "steps_summary": [
+        "Listen to podcasts while driving in free roam."
+      ],
+      "source_ids": [
+        "keengamer_eggs",
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_eddie_low",
+      "title": "Eddie Low Podcast Episode",
+      "category": "Classic GTA Reference",
+      "summary": "Podcast hosts discuss GTA IV's Eddie Low as a cold case.",
+      "status": "single_guide_reported",
+      "verification_scope": "Listed by one guide; not playtested.",
+      "chapter_hint": null,
+      "region": "In-game podcast",
+      "steps_summary": [
+        "Listen for the true-crime episode."
+      ],
+      "source_ids": [
+        "keengamer_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_lc_memoir",
+      "title": "Lethal by Design: A Liberty City Memoir",
+      "category": "Classic GTA Reference",
+      "summary": "A readable memoir by Jason's back door in Chapter 1 recalls Liberty City crime of the GTA IV era. Other books nod to Red Dead Redemption, including one in Brian's Marina describing the Cairn Lake cabin scene from RDR2.",
+      "status": "community_reproduced_report",
+      "verification_scope": "KeenGamer plus ViceCityDB with 3 confirmations.",
+      "confirmations": 3,
+      "chapter_hint": 1,
+      "region": "Jason's house, Key Lento",
+      "steps_summary": [
+        "Check near Jason's back door in Chapter 1.",
+        "Read Western books in Jacob's Tavern (Millport) and Brian's Marina for the Red Dead nods."
+      ],
+      "source_ids": [
+        "keengamer_eggs",
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_skunk_ape",
+      "title": "Skunk Ape (Bigfoot) Encounter",
+      "category": "Cryptid",
+      "summary": "Bigfoot can be found feeding on a deer in the swamps south of Cottonmouth Lake. Chasing him leads to an effigy that knocks you out; later encounters end in a choice to spare or shoot him. It ties into Kirk's Skunk Ape strand.",
+      "status": "community_reproduced_report",
+      "verification_scope": "KeenGamer plus ViceCityDB with 9 confirmations.",
+      "confirmations": 9,
+      "chapter_hint": null,
+      "region": "Gullet Marsh, south of Cottonmouth Lake (Grassrivers)",
+      "steps_summary": [
+        "Search the dirt-road junctions in Gullet Marsh.",
+        "Follow Kirk's side missions for the full chain."
+      ],
+      "source_ids": [
+        "keengamer_eggs",
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "side_kirk_01"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_vercetti_revolvers",
+      "title": "Vercetti Estate Revolvers (Hawk & Little Morgan)",
+      "category": "Classic GTA Reference",
+      "summary": "Ultimate Edition Hawk & Little Morgan revolvers styled after Tommy's mansion, with palm trees on the grips.",
+      "status": "single_guide_reported",
+      "verification_scope": "Listed by one guide; not playtested.",
+      "chapter_hint": null,
+      "region": "Ultimate Edition",
+      "steps_summary": [
+        "Requires the Ultimate Edition."
+      ],
+      "source_ids": [
+        "keengamer_eggs"
+      ],
+      "related_refs": [
+        "weapon_base_053"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_little_sam",
+      "title": "'Little Sam' cameo",
+      "category": "Rockstar Reference",
+      "summary": "A quiet character called Little Sam appears with Boobie Ike in the Chapter 3 mission Boobie Time. Fans read him as a nod to Rockstar co-founder Sam Houser and to Sam from GTA III. Rockstar has not commented.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": 3,
+      "region": "Story mission: Boobie Time",
+      "steps_summary": [
+        "Play the Chapter 3 mission Boobie Time."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "story",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_literal_easter_egg",
+      "title": "A Literal Easter Egg Nest",
+      "category": "Developer Joke",
+      "summary": "A nest of painted eggs sits at the top of the tallest radio/cell tower in Vice-Dale County. Throw one off and a short cutscene shows it hitting a driver below.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Vice-Dale County",
+      "steps_summary": [
+        "Climb the tallest radio/cell tower in Vice-Dale County.",
+        "Pick up an egg and throw it off the top."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_arthur_morgan_hat",
+      "title": "Arthur Morgan's Hat at a Yard Sale",
+      "category": "Rockstar Reference",
+      "summary": "A yard sale outside a blue house with balloons, south of Moses's auto shop in Port Gellhorn, sells a $35 cowboy hat matching Arthur Morgan's from RDR2. Players report it appears from Chapter 2.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": 2,
+      "region": "Port Gellhorn",
+      "steps_summary": [
+        "From Chapter 2, find the yard sale south of Moses's auto shop.",
+        "Buy the cowboy hat for $35 and wear it."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_day_release_candle_room",
+      "title": "Candle-lit Hotel Room",
+      "category": "Hidden Scene",
+      "summary": "During the hotel section of Day Release, one door along Lucia's hallway opens on a dark, candle-ringed room with a bloodied, tattooed man standing motionless. The mission never explains it.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": 1,
+      "region": "Story mission: Day Release",
+      "steps_summary": [
+        "In Day Release, open each hotel door along the hallway."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "story",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_cool_dog_island",
+      "title": "Cool Dog and Dog Island",
+      "category": "Hidden Encounter",
+      "summary": "Get stranded far out at sea and a goggled dog on a jet ski comes to help. He leads you to an island of dogs where, after a game of fetch, he digs up a wallet worth about $1,218.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Open sea off Leonida",
+      "steps_summary": [
+        "Get stranded far from shore.",
+        "Follow the jet-ski dog to Dog Island and play fetch."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_deep_roots_memorial",
+      "title": "Deep Roots Memorial Sanctuary",
+      "category": "Developer Tribute",
+      "summary": "A memorial wall just north of Hamlet lists people Rockstar developers lost while the game was in development. Two developers have identified family members on it; Rockstar has not commented.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "North of Hamlet",
+      "steps_summary": [
+        "Visit the Deep Roots Memorial Sanctuary north of Hamlet."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_fountain_of_youth",
+      "title": "Fountain of Youth in Capri",
+      "category": "Legend Reference",
+      "summary": "A stone drinking fountain in a Capri park, signed in Spanish as the fountain of eternal youth, boosts Health, Stamina and Focus. Clips point to a temporary buff; one creator calls it permanent.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; permanence disputed.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Capri",
+      "steps_summary": [
+        "Find the stone fountain in a Capri park and drink from it."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_gary_the_gator",
+      "title": "Gary the Gator",
+      "category": "Hidden Encounter",
+      "summary": "Ms. Sharleen's yard sale near Jason's house in Key Lento has a pet alligator in a pink cowboy hat. Petting him tops up Focus, but he is still wild and may bite.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Key Lento",
+      "steps_summary": [
+        "Visit Ms. Sharleen's yard sale near Jason's house.",
+        "Lock on to Gary and pet him."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_sperm_whale",
+      "title": "Giant Sperm Whale",
+      "category": "Underwater Secret",
+      "summary": "Creators show a huge sperm whale deep off the Leonida coast, reachable with scuba gear. The exact spot is not documented in text yet.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; location undocumented.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Deep ocean off Leonida",
+      "steps_summary": [
+        "Equip scuba gear and explore deep water offshore."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_lollipop_girl_mermaid",
+      "title": "GTA IV Lollipop Girl Mermaid",
+      "category": "Classic GTA Reference",
+      "summary": "The sea-themed paint job on Donnie's camper in Key Lento includes a mermaid restyled from the Lollipop Girl on GTA IV's 2008 box art.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Key Lento",
+      "steps_summary": [
+        "Look at the artwork on Donnie's camper."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_alien_dream_quest",
+      "title": "Hidden Alien Storyline",
+      "category": "Secret Quest",
+      "summary": "After the Kelly County UFO abduction, keep sleeping as the abducted character until a dream returns you to the ship. The dream's puzzles point to a real facility; rescuing the alien there grants a permanent boost to max Health, Stamina and Focus. Keypad codes differ between saves, and guides disagree on the facility's location.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; facility location disputed (most guides say South Point Airfield, one says south of Hamlet).",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Kelly County; facility location disputed",
+      "steps_summary": [
+        "Complete the UFO abduction first.",
+        "Sleep at a safehouse as the abducted character until the dream starts.",
+        "Solve the light panel and milk steps, then repeat them at the real facility and carry the alien out."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "egg_ufo_abduction"
+      ],
+      "spoiler_level": "major",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_in_the_tall_grass",
+      "title": "In the Tall Grass Voices",
+      "category": "Pop Culture Reference",
+      "summary": "At night a child's voice calls from the sugar-cane fields north of Belville, circling you and ending in a scream. A nod to the Stephen King and Joe Hill novella; no reward.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "North of Belville",
+      "steps_summary": [
+        "Walk into the cane fields north of Belville at night."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_python_influencer",
+      "title": "Python and the Influencer",
+      "category": "Environmental Story",
+      "summary": "On the Pelican River bank in Mariana County lies a dead Burmese python with a half-swallowed influencer. Her phone nearby plays her last vlog.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Pelican River, Mariana County",
+      "steps_summary": [
+        "Search the Pelican River bank.",
+        "Interact with the phone next to the python."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_it_clown_lift",
+      "title": "Killer Clown Lift (IT nod)",
+      "category": "Pop Culture Reference",
+      "summary": "In the Haymarket building in Ocean Beach, the lift beside an out-of-order one arrives full of balloons. Ride it and the lights die as a clown lunges at you, then vanishes. Scare only; no damage or reward.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Ocean Beach",
+      "steps_summary": [
+        "Enter the Haymarket building and take the balloon-filled lift."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_kraken",
+      "title": "Kraken Sea Monster",
+      "category": "Cryptid",
+      "summary": "A giant kraken can appear at sea. One underwater tour lists three encounters, near a sunken trolley, a boat and a plane. This is separate from the static Kraken Sculpture underwater discovery.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Leonida waters",
+      "steps_summary": [
+        "Dive around sunken wrecks and watch for the kraken."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_merman_photoshoot",
+      "title": "Merman Photoshoot",
+      "category": "Hidden Encounter",
+      "summary": "On a small island beach, a man in a mermaid tail films himself under a sunshade. Walk in front of the camera or knock the tripod over and he drops the act.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Small offshore island",
+      "steps_summary": [
+        "Look for the sunshade and tripod on a small island beach."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_mystery_box_dimension",
+      "title": "Mystery Box Dimension",
+      "category": "Secret Quest",
+      "summary": "A case marked with question marks inside a Lummox County shipping container sends you into a warped dreamscape with a long parkour course ending in a swim. One player reports a permanent stamina boost and a new tattoo design.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; reward reported by one player.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Lummox County",
+      "steps_summary": [
+        "Find the shipping container with the question-mark case and pick it up.",
+        "Complete the platforming course to escape."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_no_flushers",
+      "title": "No Flushers Toilet Conspiracy",
+      "category": "Secret Quest",
+      "summary": "Scanning a NOFLUSHERS QR poster in a public restroom starts a hidden strand: reply TRUTH, meet Dr. Merle at Frank's Waffles, follow his tracker to a sewage plant and flush him. Guides report a permanent max-stamina boost.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Vice City / sewage treatment plant",
+      "steps_summary": [
+        "Scan a No Flushers QR poster in a public toilet with the in-game phone.",
+        "Reply TRUTH and meet Dr. Merle at Frank's Waffles.",
+        "Follow the van route to the sewage plant and finish the sequence."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs",
+        "vicecitydb_secrets"
+      ],
+      "related_refs": [
+        "side_dr_merle_01"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_mount_chiliad_npcs",
+      "title": "NPCs Gossip About Mount Chiliad",
+      "category": "Classic GTA Reference",
+      "summary": "Early in the story, two NPCs in the bar where Jason goes to meet Brian can be overheard discussing the Mount Chiliad mystery from GTA V. Not every player may hear it.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; ambient dialogue may not always play.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Bar next to Donnie's (early story)",
+      "steps_summary": [
+        "Listen to ambient conversations in the bar during the early meeting with Brian."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_pet_sematary",
+      "title": "Pet Sematary-style Pet Cemetery",
+      "category": "Pop Culture Reference",
+      "summary": "A small graveyard of pet headstones in the woods south of Grayson nods to Stephen King's Pet Sematary. Scanning it logs the WAiNK Pet Cemetery Curiosity.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "South of Grayson, Lummox County",
+      "steps_summary": [
+        "Follow odd animal noises in the woods south of Grayson.",
+        "Scan the graves with WAiNK."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_satan_hellscape",
+      "title": "Satan Hellscape Encounter",
+      "category": "Secret Quest",
+      "summary": "At night in Port Gellhorn, two metalhead teens invite you to a woodland bonfire. What they hand you sends you to Hell to fight waves of demons and Satan; you wake on a wooden throne beside the Hellspawn Comshot 12.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar has not commented.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Port Gellhorn (night)",
+      "steps_summary": [
+        "Find the two metalhead teens in Port Gellhorn at night.",
+        "Go with them to the bonfire and survive the Hell sequence."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "weapon_variant_099"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_grassrivers_bunker",
+      "title": "Secret Grassrivers Bunker",
+      "category": "Secret Area",
+      "summary": "A hidden bunker in the Grassrivers swamp opens after visiting a set of map locations in order and working the entrance panels. One full walkthrough ends with a free tank inside.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Grassrivers",
+      "steps_summary": [
+        "Visit the required map locations in order.",
+        "Use the control panels at the bunker entrance."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_marbelle_hotel",
+      "title": "Silent Hill-style Marbelle Hotel",
+      "category": "Pop Culture Reference",
+      "summary": "The boarded-up Marbelle Hotel in southern Crosstown plays like a Silent Hill tribute: mannequins, a room that locks with red writing on the walls, and thick fog on the roof. A number in the writing opens a ground-floor safe; one video shows a luxury watch inside.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Southern Crosstown, Vice City",
+      "steps_summary": [
+        "Explore the Marbelle Hotel and note the number in the wall writing.",
+        "Use it on the ground-floor safe."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_gasoline_bathtub",
+      "title": "Gasoline Bathtub Truck",
+      "category": "Viral Video Reference",
+      "summary": "At some gas stations a man fills a bathtub in his pickup bed with gasoline, argues with the attendant and sprays you if you get close. The truck explodes soon after it leaves.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Gas stations",
+      "steps_summary": [
+        "Watch for the bathtub pickup at gas stations."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_last_of_us_parody",
+      "title": "The Last of Us Parody Box",
+      "category": "Pop Culture Reference",
+      "summary": "The Game Horde store shelf sells We Came Together, a boxed set mocking repeated Last of Us re-releases. The same shelf spoofs Call of Duty, Death Stranding and the Souls games. Prop only.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Game Horde video game store",
+      "steps_summary": [
+        "Browse the JoySystem shelf at Game Horde."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_painted_tunnel",
+      "title": "Painted Tunnel Wall",
+      "category": "Cartoon Reference",
+      "summary": "A mural in Vice City's Decor District looks like a real underpass at speed but is a solid wall, like the Wile E. Coyote gag. Driving into it wrecks your car.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Decor District, Vice City",
+      "steps_summary": [
+        "Find the tunnel mural in the Decor District."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_bikini_girl_trailer1",
+      "title": "Trailer 1 'Bikini Girl'",
+      "category": "Trailer Reference",
+      "summary": "The woman in a bikini from the 2023 trailer, whom many fans took for Lucia, appears at the yacht party in Day Release. Talk to her as Lucia for a wink at the fan theory.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": 1,
+      "region": "Story mission: Day Release",
+      "steps_summary": [
+        "During Day Release, talk to her as Lucia."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "story",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_ufo_flyover_spaceship_house",
+      "title": "UFO Flyover at the Spaceship House",
+      "category": "Alien Mystery",
+      "summary": "Sit in the roof chair of the Spaceship House in Ambrosia late at night and a UFO streaks overhead, knocking out the street lights. Dexerto says it can unlock The Truth Is Out There if it is your first alien contact.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; trophy link single-guide.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Ambrosia",
+      "steps_summary": [
+        "Go to the Spaceship House roof late at night and sit in the chair."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "egg_ufo_abduction"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_area_69_stickers",
+      "title": "'1992 Area 69 Incident' Stickers",
+      "category": "Classic GTA Reference",
+      "summary": "Bumper stickers from San Andreas's Lil' Probe'Inn diner appear on cars, including one about the 1992 Area 69 incident, a nod to CJ's jetpack theft. More cover the Thrillbilly Mud Club.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Leonida / Thrillbilly Mud Club",
+      "steps_summary": [
+        "Check bumper stickers on cars and at the Thrillbilly Mud Club."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_assman_plate",
+      "title": "'ASSMAN' Plate on the Phoenix",
+      "category": "Pop Culture Reference",
+      "summary": "The flame-painted Phoenix that Jason recovers from the police impound early in Chapter 1 carries the ASSMAN vanity plate from Seinfeld.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 3,
+      "chapter_hint": 1,
+      "region": "Police impound (early Chapter 1)",
+      "steps_summary": [
+        "Check the Phoenix's licence plate."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_tenebrae_lux",
+      "title": "Tenebrae Lux In-game Video Game",
+      "category": "Pop Culture Reference",
+      "summary": "A fictional first-person puzzle game playable at Jason's safehouse. Fans read the title as a Clair Obscur: Expedition 33 parody; Rockstar has not said so. A reported secret ending is unreproduced.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; parody reading is the fans'.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Jason's safehouse",
+      "steps_summary": [
+        "Play Tenebrae Lux at the safehouse."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_ninja_turtles_storm_drain",
+      "title": "Ninja Turtles Storm Drain",
+      "category": "Pop Culture Reference",
+      "summary": "At a pumping station on the Tallaloko Dam channels near Millport, glowing green ooze leaks beside four baby turtles, pizza boxes and a rat. The ooze is the WAiNK Curiosity 'Intriguing Substance'.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; not Rockstar-confirmed.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Millport / Tallaloko Dam",
+      "steps_summary": [
+        "Find the pumping station by the sewer access stairs.",
+        "Scan the ooze with WAiNK."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_fast_furious_eclipse",
+      "title": "Brian O'Conner's Green Eclipse",
+      "category": "Pop Culture Reference",
+      "summary": "A green Maibatsu Penumbra FF styled after the Fast and the Furious Eclipse sits in a Vespucci Island villa garage with a HAD YOU plate. You can take it; its trunk hides a snake.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar has not called it a tribute.",
+      "confirmations": 6,
+      "chapter_hint": null,
+      "region": "Vespucci Island",
+      "steps_summary": [
+        "Find the villa garage on Vespucci Island and take the car."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "vehicle_coupes_14"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_christine_car",
+      "title": "Christine, the Killer Car",
+      "category": "Pop Culture Reference",
+      "summary": "A North Leonard County garage hides a drivable 1950s classic styled after Stephen King's Christine. One player says it repairs itself; others have not seen that.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; self-repair claim unconfirmed.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "North Leonard County",
+      "steps_summary": [
+        "Open the garage and drive the car."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_collateral_passenger",
+      "title": "Collateral-style Hostage Passenger",
+      "category": "Pop Culture Reference",
+      "summary": "In a random encounter, a suited man takes the driver hostage and directs you to Harborside Park in Vice Beach, echoing Collateral (2004). Raiding the nearby stash house afterwards brings a two-star wanted level.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar has not commented.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Vice Beach",
+      "steps_summary": [
+        "Trigger the random encounter while driving.",
+        "Follow his directions to Harborside Park."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_dexter_apartment",
+      "title": "Dexter Morgan's Apartment",
+      "category": "Pop Culture Reference",
+      "summary": "A near copy of Dexter's Miami condo stands on Washington Island as Trinity Apartments. The roof holds a kill kit and a Slice of Life-style boat is docked nearby.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar has not called it a reference.",
+      "confirmations": 7,
+      "chapter_hint": null,
+      "region": "Washington Island, Vice City",
+      "steps_summary": [
+        "Visit Trinity Apartments and check the roof."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_dexter_kill_room",
+      "title": "Dexter-style Kill Room",
+      "category": "Pop Culture Reference",
+      "summary": "A garage in South Key Lento is wrapped in plastic sheeting with tools laid out, like Dexter's kill rooms.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar has not commented.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "South Key Lento",
+      "steps_summary": [
+        "Search the plastic-wrapped garage in South Key Lento."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_dom_charger",
+      "title": "Dom Toretto's Charger",
+      "category": "Pop Culture Reference",
+      "summary": "A rusty supercharged muscle car behind a run-down house in Grayson stands in for Dom's Charger. You can take it, repaint it black and keep it.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar has not called it a tribute.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Grayson",
+      "steps_summary": [
+        "Find the car behind the wooden house in Grayson and take it."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_fabien_larouche",
+      "title": "Fabien LaRouche in Body Copy",
+      "category": "Classic GTA Reference",
+      "summary": "A readable Body Copy magazine profiles GTA V's yoga teacher Fabien LaRouche, now teaching seniors at a retirement community in Waning Sands.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Body Copy magazine",
+      "steps_summary": [
+        "Read Body Copy magazine."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_giant_crab",
+      "title": "Giant Crab Ambush",
+      "category": "Meme Reference",
+      "summary": "At an abandoned crab research site north of the Key Lento start area, a huge crab drops from the rafters and pins Jason. Polygon reads it as the 2006 'giant enemy crab' meme.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "North of the Key Lento start area",
+      "steps_summary": [
+        "Search the crab research lab."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_jesse_jetta",
+      "title": "Jesse's Jetta",
+      "category": "Pop Culture Reference",
+      "summary": "A white winged sedan with blue graphics among the street-race rental cars nods to Jesse's Jetta in The Fast and the Furious.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar has not called it a tribute.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Vice City street races",
+      "steps_summary": [
+        "Check the rental cars at street-race meets."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_leon_correo_card",
+      "title": "Leon Correo Football Card",
+      "category": "Sports Reference",
+      "summary": "The Vice City Club de Fútbol card set includes Leon Correo, whom fans read as a Lionel Messi nod. Rockstar has not said who it is based on.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Vice City Club de Fútbol card set",
+      "steps_summary": [
+        "Collect the Vice City Club de Fútbol cards."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_martha_lyle_cabin",
+      "title": "Martha and Lyle's Cabin",
+      "category": "Legend Reference",
+      "summary": "The Outlaw's Cabin near Moreau belonged to Martha and Lyle, a Bonnie-and-Clyde-style couple. A sheriff's plaque outside recalls 1964, and Martha's pistol is still hidden inside.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Near Moreau, Lummox County",
+      "steps_summary": [
+        "Read the plaque outside the Outlaw's Cabin.",
+        "Search inside for Martha's pistol."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "weapon_variant_026"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_rad_dads_flyer",
+      "title": "Rad Dads Redemption Tour Flyer",
+      "category": "Rockstar Reference",
+      "summary": "A noticeboard in Key Lento carries a flyer for a 'Rad Dads Redemption Tour', a play on Red Dead Redemption.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Key Lento",
+      "steps_summary": [
+        "Check the noticeboards in Key Lento."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_red_hulk_kyle",
+      "title": "Red Hulk Parody",
+      "category": "Pop Culture Reference",
+      "summary": "Kyle's Strangers & Freaks strand ends with him mutated into a huge red brute who fights agents and downs a helicopter, echoing the Red Hulk scene in Captain America: Brave New World.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "McKittrick Farm",
+      "steps_summary": [
+        "Complete Kyle's side missions."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "side_kyle_03"
+      ],
+      "spoiler_level": "story",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_scarface_motel",
+      "title": "Scarface Motel Scene",
+      "category": "Pop Culture Reference",
+      "summary": "Around midday at the Ocean Beach beachfront motel, try the first upstairs door and walk back round the front to trigger a Scarface-style ambush. The room afterwards holds cash, drugs and the Little Friend W-10.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Ocean Beach",
+      "steps_summary": [
+        "Visit the motel around midday and try the first upstairs door.",
+        "Walk back to the front to trigger the scene, then search the room."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "weapon_variant_012"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_snapmatic_race_and_chase",
+      "title": "'Before Race and Chase 7' Joke",
+      "category": "Developer Joke",
+      "summary": "A Snapmatic post jokes that a kids' cartoon game came out before 'Race and Chase 7', Rockstar poking fun at the 'we got X before GTA 6' meme.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Snapmatic feed",
+      "steps_summary": [
+        "Scroll the in-game Snapmatic feed."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_super_mario_block",
+      "title": "Super Mario Block",
+      "category": "Video Game Reference",
+      "summary": "An invisible block floats above the Lawton Co. Paper Mill ruins. Hit it from below and it drops a cap with a J for Jason or an L for Lucia.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 5,
+      "chapter_hint": null,
+      "region": "Lawton Co. Paper Mill ruins",
+      "steps_summary": [
+        "Jump into the invisible block from below."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_terminator_2_roses",
+      "title": "Terminator 2 Rose-box Entrance",
+      "category": "Pop Culture Reference",
+      "summary": "In one encounter an enemy walks in with a box of roses and pulls a shotgun from it, copying the T-800's entrance in Terminator 2.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar has not commented.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Encounter with Jason and Lucia",
+      "steps_summary": [
+        "Watch for the rose-box attacker during the encounter."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_sa_2021_house_belville",
+      "title": "The 2021 'GTA 6 House' in Belville",
+      "category": "Rockstar Reference",
+      "summary": "A house photo hidden in GTA: San Andreas Definitive Edition (2021) matches a real house in Belville. Its garage hides a conspiracy den with notes about being unable to leave Leonida.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; Rockstar never said the 2021 photo was intentional.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Belville",
+      "steps_summary": [
+        "Find the matching house in Belville and check the garage."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_tiny_arthur_morgan",
+      "title": "Tiny Arthur Morgan on a Chihuahua",
+      "category": "Rockstar Reference",
+      "summary": "At Frontier Adventure Golf in Waning Sands, a chihuahua carries a cowboy doll matching Arthur Morgan. Studying it adds the Ride 'Em Chihuahua to your animal list.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Waning Sands",
+      "steps_summary": [
+        "Visit Frontier Adventure Golf and study the dog."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_undead_nightmare_painting",
+      "title": "Undead Nightmare Jade Mask Painting",
+      "category": "Rockstar Reference",
+      "summary": "A painter's studio in a Vespucci Island garage shows a woman holding a jade mask, read as a nod to Red Dead Redemption: Undead Nightmare.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "Vespucci Island",
+      "steps_summary": [
+        "Find the open studio garage on Vespucci Island."
+      ],
+      "source_ids": [
+        "vicecitydb_eggs"
+      ],
+      "spoiler_level": "none",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_mandy_secret",
+      "title": "Mandy's Dark Secret",
+      "category": "Mystery",
+      "summary": "Players suspect Mandy, the tenant from Pipework, of hiding something: Jason pulls what looks like a finger from her sink, her car trunk holds rope and a cleaver, and her backyard has a freshly filled hole. The game never explains it.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; interpretation unconfirmed.",
+      "confirmations": 3,
+      "chapter_hint": 1,
+      "region": "Key Lento (Pipework)",
+      "steps_summary": [
+        "During Pipework, look around Mandy's house, car trunk and backyard."
+      ],
+      "source_ids": [
+        "vicecitydb_secrets"
+      ],
+      "spoiler_level": "story",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_rainy_day_fund",
+      "title": "Rainy Day Fund",
+      "category": "Hidden Cash",
+      "summary": "The Chapter 1 fire destroys Jason's floorboard cash, but a $5,000 'Rainy Day Fund' envelope survives in the same lockbox. Lucia can collect it at the start of Chapter 2.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 3,
+      "chapter_hint": 2,
+      "region": "Jason's burned house, Leonida Keys",
+      "steps_summary": [
+        "At the start of Chapter 2, return as Lucia to Jason's burned house.",
+        "Open the lockbox."
+      ],
+      "source_ids": [
+        "vicecitydb_secrets"
+      ],
+      "spoiler_level": "story",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_capri_police_cage",
+      "title": "By Invitation Only: Capri Police Cage",
+      "category": "Secret Mission",
+      "summary": "Get arrested in Capri and the police lock you in a garage cage with other 'troublemakers'. An unmarked breakout follows: recover your gear and the CPD Moreland 850 from a police car trunk and free the prisoners. Widely read as a Hot Fuzz nod.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 5,
+      "chapter_hint": null,
+      "region": "Capri",
+      "steps_summary": [
+        "Get arrested in Capri.",
+        "Break out, take your gear from the police car trunk and free the others."
+      ],
+      "source_ids": [
+        "vicecitydb_secrets"
+      ],
+      "related_refs": [
+        "weapon_variant_063"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_presidents_bunker_alien_photo",
+      "title": "President's Bunker and the Alien Photo",
+      "category": "Secret Quest",
+      "summary": "A conspiracy trail starts with veteran Jose Bermudez at the Friends of Freedom memorial in Downtown Vice City. It leads to a bunker on an island north of Waning Sands, with a photo of a president meeting an alien on Mount Chiliad in 1962, and then to an IAA black site in North Mariana County holding the Cold War 556 and a tank to keep.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 4,
+      "chapter_hint": null,
+      "region": "Downtown Vice City; island north of Waning Sands; North Mariana County",
+      "steps_summary": [
+        "Talk to Jose Bermudez at the Friends of Freedom memorial.",
+        "Use the clues from his apartment to reach the first bunker.",
+        "Follow the safe clue to the IAA black site."
+      ],
+      "source_ids": [
+        "vicecitydb_secrets"
+      ],
+      "related_refs": [
+        "egg_presidents_bunker_brainwashing",
+        "weapon_variant_051"
+      ],
+      "spoiler_level": "major",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_monument_leonidan_supremacy",
+      "title": "Monument of Leonidan Supremacy",
+      "category": "Ongoing Mystery",
+      "summary": "The monument north of Port Gellhorn carries symbols on its four horses. After reading emails from Zanda Burg (in a sunken research facility) and Marcus Fielding (Poppers store, Watson Bay), the symbols give the code 7304, which opens a cabin room on Lake Tallaloko's west shore with cash and the Tallaloko Knife. The mystery is not fully solved.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations; later steps unsolved.",
+      "confirmations": 2,
+      "chapter_hint": null,
+      "region": "North of Port Gellhorn; Lake Tallaloko",
+      "steps_summary": [
+        "Read the Zanda Burg email in a sunken research facility and the Marcus Fielding email in Watson Bay.",
+        "Translate the monument symbols with WAiNK to get 7304.",
+        "Open the upstairs room in the Lake Tallaloko cabin."
+      ],
+      "source_ids": [
+        "vicecitydb_secrets"
+      ],
+      "related_refs": [
+        "weapon_variant_120",
+        "egg_underwater_research_facilities"
+      ],
+      "spoiler_level": "major",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_underwater_research_facilities",
+      "title": "Underwater Research Facilities",
+      "category": "Ongoing Mystery",
+      "summary": "Small research stations sit on the seabed, each marked by a buoy with a hatch. Laptop messages inside discuss extracting a meteorite and a facility that stopped replying. Unexplained so far.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations. Linking the stations to the Burg Facility underwater discoveries is an inference from the names.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Seabed off Leonida",
+      "steps_summary": [
+        "Look for buoys with hatches and solar panels and dive down.",
+        "Read the laptop inside each station."
+      ],
+      "source_ids": [
+        "vicecitydb_secrets"
+      ],
+      "related_refs": [
+        "underwater_01",
+        "underwater_12",
+        "underwater_25",
+        "underwater_30",
+        "underwater_33",
+        "egg_monument_leonidan_supremacy"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_hyde_island_hunt",
+      "title": "Hyde Island Hunt",
+      "category": "Hidden Encounter",
+      "summary": "A woman struggling with a couch in Grayson is a trap: you wake in a container on Hyde Island with an explosive collar and must survive an armoured hunter. Survivors get their gear back, cash and a unique heavy sniper rifle.",
+      "status": "community_confirmed",
+      "verification_scope": "ViceCityDB community confirmations.",
+      "confirmations": 3,
+      "chapter_hint": null,
+      "region": "Grayson; Hyde Island",
+      "steps_summary": [
+        "Help the woman loading a couch in Grayson.",
+        "Survive the hunt and collect your gear at the boathouse."
+      ],
+      "source_ids": [
+        "vicecitydb_secrets"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    },
+    {
+      "id": "egg_ufo_abduction",
+      "title": "UFO Abduction (The Truth Is Out There)",
+      "category": "Alien Mystery",
+      "summary": "A night-time UFO encounter east of Port Gellhorn ends with an abduction and three lost days, unlocking the hidden trophy The Truth Is Out There. Works as Jason or Lucia; the spawn appears to be chance-based.",
+      "status": "solved_community_confirmed",
+      "verification_scope": "ViceCityDB marks it solved with 7 confirmations.",
+      "confirmations": 7,
+      "chapter_hint": null,
+      "region": "East of Port Gellhorn (night)",
+      "steps_summary": [
+        "Roam east of Port Gellhorn at night until the UFO appears."
+      ],
+      "source_ids": [
+        "vicecitydb_secrets"
+      ],
+      "related_refs": [
+        "egg_alien_dream_quest"
+      ],
+      "spoiler_level": "minor",
+      "found_by_user_default": false
+    }
+  ],
+  "editorial_rule": "Community-confirmed means reproduced by players, not officially endorsed by Rockstar. Display source/confidence labels on the card and detail sheet.",
+  "source_count_note": "ViceCityDB lists 77 easter eggs and references plus 38 secrets (as of 2026-11-29). This pack carries 77 curated cards; unconfirmed single-player finds are left out."
+}

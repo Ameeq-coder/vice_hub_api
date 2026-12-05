@@ -1,0 +1,2444 @@
+{
+  "screen_title": "Leonida Map",
+  "map_source_note": "Place names and poster grid squares are indexed by a community map site based on Rockstar's released map poster. These are not GPS coordinates. Collectible pickup pins and exact in-world coordinates are not supplied in this dataset.",
+  "coordinate_system": {
+    "type": "Rockstar map-poster grid reference",
+    "columns": "A-M",
+    "rows": "1-9",
+    "gps_latitude_longitude_available": false,
+    "ui_label": "Map grid square",
+    "example": "F7",
+    "implementation_note": "Render each place marker using its poster grid square/reference only. Do not pass grid squares to map SDKs as latitude/longitude and do not display them as GPS coordinates."
+  },
+  "regions": [
+    {
+      "id": "ambrosia",
+      "name": "Ambrosia",
+      "grid_square": "E6"
+    },
+    {
+      "id": "grassrivers",
+      "name": "Grassrivers",
+      "grid_square": "I5"
+    },
+    {
+      "id": "leonida_keys",
+      "name": "Leonida Keys",
+      "grid_square": "L5"
+    },
+    {
+      "id": "mount_kalaga_national_park",
+      "name": "Mount Kalaga National Park",
+      "grid_square": "C5"
+    },
+    {
+      "id": "port_gellhorn",
+      "name": "Port Gellhorn",
+      "grid_square": "E3"
+    },
+    {
+      "id": "vice_city",
+      "name": "Vice City",
+      "grid_square": "G7"
+    }
+  ],
+  "counties": [
+    {
+      "name": "Kelly County",
+      "grid_square": "F4"
+    },
+    {
+      "name": "Leonard County",
+      "grid_square": "E7"
+    },
+    {
+      "name": "Lummox County",
+      "grid_square": "C5"
+    },
+    {
+      "name": "Mariana County",
+      "grid_square": "J4"
+    },
+    {
+      "name": "Vice-Dale County",
+      "grid_square": "H7"
+    }
+  ],
+  "place_category_counts_reported_by_map_index": {
+    "regions": 6,
+    "counties": 5,
+    "towns": 27,
+    "neighbourhoods": 19,
+    "landmarks": 32,
+    "islands_and_keys": 31,
+    "parks_and_lakes": 13,
+    "bays_and_sounds": 17,
+    "total_named_places": 150
+  },
+  "places": [
+    {
+      "id": "belville",
+      "name": "Belville",
+      "place_type": "towns",
+      "grid_square": "F7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "big_pine",
+      "name": "Big Pine",
+      "place_type": "towns",
+      "grid_square": "I4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "bluegrass",
+      "name": "Bluegrass",
+      "place_type": "towns",
+      "grid_square": "I6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "bonanza",
+      "name": "Bonanza",
+      "place_type": "towns",
+      "grid_square": "B5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "capri",
+      "name": "Capri",
+      "place_type": "towns",
+      "grid_square": "G3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "draper_island",
+      "name": "Draper Island",
+      "place_type": "towns",
+      "grid_square": "D3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "east_lummox_county",
+      "name": "East Lummox County",
+      "place_type": "towns",
+      "grid_square": "C6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "emerald_springs",
+      "name": "Emerald Springs",
+      "place_type": "towns",
+      "grid_square": "F5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "frogswater",
+      "name": "Frogswater",
+      "place_type": "towns",
+      "grid_square": "E4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "gellhorn",
+      "name": "Gellhorn",
+      "place_type": "towns",
+      "grid_square": "F4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "grayson",
+      "name": "Grayson",
+      "place_type": "towns",
+      "grid_square": "C4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "hamlet",
+      "name": "Hamlet",
+      "place_type": "towns",
+      "grid_square": "J6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "key_lento",
+      "name": "Key Lento",
+      "place_type": "towns",
+      "grid_square": "L6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "millport",
+      "name": "Millport",
+      "place_type": "towns",
+      "grid_square": "C7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "moreau",
+      "name": "Moreau",
+      "place_type": "towns",
+      "grid_square": "B5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "north_kelly_county",
+      "name": "North Kelly County",
+      "place_type": "towns",
+      "grid_square": "D5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "north_leonard_county",
+      "name": "North Leonard County",
+      "place_type": "towns",
+      "grid_square": "D6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "pelican_valley",
+      "name": "Pelican Valley",
+      "place_type": "towns",
+      "grid_square": "J5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "south_kelly_county",
+      "name": "South Kelly County",
+      "place_type": "towns",
+      "grid_square": "G4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "south_leonard_county",
+      "name": "South Leonard County",
+      "place_type": "towns",
+      "grid_square": "F6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "south_vice_dale",
+      "name": "South Vice-Dale",
+      "place_type": "towns",
+      "grid_square": "I6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "south_west_lummox_county",
+      "name": "South West Lummox County",
+      "place_type": "towns",
+      "grid_square": "C4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "southwind",
+      "name": "Southwind",
+      "place_type": "towns",
+      "grid_square": "L3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "vice_beach",
+      "name": "Vice Beach",
+      "place_type": "towns",
+      "grid_square": "G8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "waning_sands",
+      "name": "Waning Sands",
+      "place_type": "towns",
+      "grid_square": "E7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "watson_bay",
+      "name": "Watson Bay",
+      "place_type": "towns",
+      "grid_square": "J4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "west_vice_dale_county",
+      "name": "West Vice-Dale County",
+      "place_type": "towns",
+      "grid_square": "G5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "balsero",
+      "name": "Balsero",
+      "place_type": "neighbourhoods",
+      "grid_square": "G6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "bayside",
+      "name": "Bayside",
+      "place_type": "neighbourhoods",
+      "grid_square": "G7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "crosstown",
+      "name": "Crosstown",
+      "place_type": "neighbourhoods",
+      "grid_square": "G7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "decor_district",
+      "name": "Decor District",
+      "place_type": "neighbourhoods",
+      "grid_square": "F7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "downtown",
+      "name": "Downtown",
+      "place_type": "neighbourhoods",
+      "grid_square": "G7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "la_perle",
+      "name": "La Perle",
+      "place_type": "neighbourhoods",
+      "grid_square": "G7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "little_cuba",
+      "name": "Little Cuba",
+      "place_type": "neighbourhoods",
+      "grid_square": "G7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "ocean_beach",
+      "name": "Ocean Beach",
+      "place_type": "neighbourhoods",
+      "grid_square": "G8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "peacock_bay",
+      "name": "Peacock Bay",
+      "place_type": "neighbourhoods",
+      "grid_square": "I7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "peacock_estates",
+      "name": "Peacock Estates",
+      "place_type": "neighbourhoods",
+      "grid_square": "I7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "rockridge",
+      "name": "Rockridge",
+      "place_type": "neighbourhoods",
+      "grid_square": "G6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "sabal_palms",
+      "name": "Sabal Palms",
+      "place_type": "neighbourhoods",
+      "grid_square": "E7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "salton",
+      "name": "Salton",
+      "place_type": "neighbourhoods",
+      "grid_square": "H6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "southside",
+      "name": "Southside",
+      "place_type": "neighbourhoods",
+      "grid_square": "I6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "stockyard",
+      "name": "Stockyard",
+      "place_type": "neighbourhoods",
+      "grid_square": "F7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "tequesta",
+      "name": "Tequesta",
+      "place_type": "neighbourhoods",
+      "grid_square": "H7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "tequesta_retreat",
+      "name": "Tequesta Retreat",
+      "place_type": "neighbourhoods",
+      "grid_square": "H7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "vinewood_beach",
+      "name": "Vinewood Beach",
+      "place_type": "neighbourhoods",
+      "grid_square": "E8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "washington_beach",
+      "name": "Washington Beach",
+      "place_type": "neighbourhoods",
+      "grid_square": "F9",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "allied_crystal",
+      "name": "Allied Crystal",
+      "place_type": "landmarks",
+      "grid_square": "E5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "ambrosia_raceway_park",
+      "name": "Ambrosia Raceway Park",
+      "place_type": "landmarks",
+      "grid_square": "D5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "ambrosia_rodeo_association",
+      "name": "Ambrosia Rodeo Association",
+      "place_type": "landmarks",
+      "grid_square": "E5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "boone_speedway",
+      "name": "Boone Speedway",
+      "place_type": "landmarks",
+      "grid_square": "J5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "breakwater_quarry",
+      "name": "Breakwater Quarry",
+      "place_type": "landmarks",
+      "grid_square": "H4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "cellerica",
+      "name": "Cellerica",
+      "place_type": "landmarks",
+      "grid_square": "F6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "chateau_cellerica",
+      "name": "Chateau Cellerica",
+      "place_type": "landmarks",
+      "grid_square": "E6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "courtland_park",
+      "name": "Courtland Park",
+      "place_type": "landmarks",
+      "grid_square": "I7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "evergreen_mall_of_waning_sands",
+      "name": "Evergreen Mall of Waning Sands",
+      "place_type": "landmarks",
+      "grid_square": "E7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "father_scrumpy_s_red_apple_orchard",
+      "name": "Father Scrumpy's Red Apple Orchard",
+      "place_type": "landmarks",
+      "grid_square": "D4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "fleeca_field",
+      "name": "Fleeca Field",
+      "place_type": "landmarks",
+      "grid_square": "G6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "gellhorn_raceway",
+      "name": "Gellhorn Raceway",
+      "place_type": "landmarks",
+      "grid_square": "F3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "hamlet_correctional_institution",
+      "name": "Hamlet Correctional Institution",
+      "place_type": "landmarks",
+      "grid_square": "I5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "henry_j_edwards_airport",
+      "name": "Henry J Edwards Airport",
+      "place_type": "landmarks",
+      "grid_square": "I4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "howe_dairy",
+      "name": "Howe Dairy",
+      "place_type": "landmarks",
+      "grid_square": "E4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "leaf_links",
+      "name": "Leaf Links",
+      "place_type": "landmarks",
+      "grid_square": "F8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "leonida_state_prison",
+      "name": "Leonida State Prison",
+      "place_type": "landmarks",
+      "grid_square": "F4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "macalister_gold_mine",
+      "name": "MacAlister Gold Mine",
+      "place_type": "landmarks",
+      "grid_square": "B5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "mile_zero_air_station",
+      "name": "Mile Zero Air Station",
+      "place_type": "landmarks",
+      "grid_square": "L3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "mount_hailes_country_club",
+      "name": "Mount Hailes Country Club",
+      "place_type": "landmarks",
+      "grid_square": "D7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "paradise_rv_park",
+      "name": "Paradise RV Park",
+      "place_type": "landmarks",
+      "grid_square": "I5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "port_vice_city",
+      "name": "Port Vice City",
+      "place_type": "landmarks",
+      "grid_square": "H8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "sahara_arena",
+      "name": "Sahara Arena",
+      "place_type": "landmarks",
+      "grid_square": "G7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "sahara_network_data_center",
+      "name": "Sahara Network Data Center",
+      "place_type": "landmarks",
+      "grid_square": "I5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "t_h_power_station",
+      "name": "T.H. Power Station",
+      "place_type": "landmarks",
+      "grid_square": "J6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "tallaloko_lakeside_resort",
+      "name": "Tallaloko Lakeside Resort",
+      "place_type": "landmarks",
+      "grid_square": "C6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "thrillbilly_mud_club",
+      "name": "Thrillbilly Mud Club",
+      "place_type": "landmarks",
+      "grid_square": "D5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "tisha_wocka_flea_market",
+      "name": "Tisha-Wocka Flea Market",
+      "place_type": "landmarks",
+      "grid_square": "G6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "tucker_s_citrus_farms",
+      "name": "Tucker's Citrus Farms",
+      "place_type": "landmarks",
+      "grid_square": "E5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "vice_city_international_airport_vcia",
+      "name": "Vice City International Airport (VCIA)",
+      "place_type": "landmarks",
+      "grid_square": "H6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "vice_city_oceanarium",
+      "name": "Vice City Oceanarium",
+      "place_type": "landmarks",
+      "grid_square": "I7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "wild_hog_airfield",
+      "name": "Wild Hog Airfield",
+      "place_type": "landmarks",
+      "grid_square": "E3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "abismo_key",
+      "name": "Abismo Key",
+      "place_type": "islands_and_keys",
+      "grid_square": "L5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "belpoint",
+      "name": "Belpoint",
+      "place_type": "islands_and_keys",
+      "grid_square": "H2",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "bobcat_key",
+      "name": "Bobcat Key",
+      "place_type": "islands_and_keys",
+      "grid_square": "I3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "casanova_island",
+      "name": "Casanova Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "G8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "catalan_island",
+      "name": "Catalan Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "G7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "catalan_key",
+      "name": "Catalan Key",
+      "place_type": "islands_and_keys",
+      "grid_square": "I7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "corsair_key",
+      "name": "Corsair Key",
+      "place_type": "islands_and_keys",
+      "grid_square": "J7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "crude_islands",
+      "name": "Crude Islands",
+      "place_type": "islands_and_keys",
+      "grid_square": "F2",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "dalton_island",
+      "name": "Dalton Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "H9",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "featherstone_islands",
+      "name": "Featherstone Islands",
+      "place_type": "islands_and_keys",
+      "grid_square": "B4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "frampton_islands",
+      "name": "Frampton Islands",
+      "place_type": "islands_and_keys",
+      "grid_square": "B6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "gloriana_key",
+      "name": "Gloriana Key",
+      "place_type": "islands_and_keys",
+      "grid_square": "I8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "goose_key",
+      "name": "Goose Key",
+      "place_type": "islands_and_keys",
+      "grid_square": "L3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "hyde_island",
+      "name": "Hyde Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "B6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "little_hardin_island",
+      "name": "Little Hardin Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "D8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "maroon_key",
+      "name": "Maroon Key",
+      "place_type": "islands_and_keys",
+      "grid_square": "L5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "oldby_island",
+      "name": "Oldby Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "F8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "penmarch_isle",
+      "name": "Penmarch Isle",
+      "place_type": "islands_and_keys",
+      "grid_square": "F8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "permit_keys",
+      "name": "Permit Keys",
+      "place_type": "islands_and_keys",
+      "grid_square": "L4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "rialto_islands",
+      "name": "Rialto Islands",
+      "place_type": "islands_and_keys",
+      "grid_square": "G8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "riquezas_keys",
+      "name": "Riquezas Keys",
+      "place_type": "islands_and_keys",
+      "grid_square": "L2",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "saint_attaway_islands",
+      "name": "Saint Attaway Islands",
+      "place_type": "islands_and_keys",
+      "grid_square": "B5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "salton_memorial_island",
+      "name": "Salton Memorial Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "G8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "sandbars",
+      "name": "Sandbars",
+      "place_type": "islands_and_keys",
+      "grid_square": "F2",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "shoeless_keys",
+      "name": "Shoeless Keys",
+      "place_type": "islands_and_keys",
+      "grid_square": "K6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "starfish_island",
+      "name": "Starfish Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "G8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "vespucci_island",
+      "name": "Vespucci Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "G8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "washington_island",
+      "name": "Washington Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "F8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "waxman_island",
+      "name": "Waxman Island",
+      "place_type": "islands_and_keys",
+      "grid_square": "G8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "wild_hog_point",
+      "name": "Wild Hog Point",
+      "place_type": "islands_and_keys",
+      "grid_square": "E3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "zephyr_islands",
+      "name": "Zephyr Islands",
+      "place_type": "islands_and_keys",
+      "grid_square": "D3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "buckskin_swamp",
+      "name": "Buckskin Swamp",
+      "place_type": "parks_and_lakes",
+      "grid_square": "G5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "burial_creek",
+      "name": "Burial Creek",
+      "place_type": "parks_and_lakes",
+      "grid_square": "G4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "cottonmouth_lake",
+      "name": "Cottonmouth Lake",
+      "place_type": "parks_and_lakes",
+      "grid_square": "K5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "gullet_marsh",
+      "name": "Gullet Marsh",
+      "place_type": "parks_and_lakes",
+      "grid_square": "J5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "lake_leonida",
+      "name": "Lake Leonida",
+      "place_type": "parks_and_lakes",
+      "grid_square": "D6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "lake_tallaloko",
+      "name": "Lake Tallaloko",
+      "place_type": "parks_and_lakes",
+      "grid_square": "C6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "manifest_canyon",
+      "name": "Manifest Canyon",
+      "place_type": "parks_and_lakes",
+      "grid_square": "D4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "moreau_river",
+      "name": "Moreau River",
+      "place_type": "parks_and_lakes",
+      "grid_square": "B6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "nehrling_river",
+      "name": "Nehrling River",
+      "place_type": "parks_and_lakes",
+      "grid_square": "H4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "pelican_river",
+      "name": "Pelican River",
+      "place_type": "parks_and_lakes",
+      "grid_square": "J5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "richard_barebone_state_park",
+      "name": "Richard Barebone State Park",
+      "place_type": "parks_and_lakes",
+      "grid_square": "D7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "three_toe_lake",
+      "name": "Three Toe Lake",
+      "place_type": "parks_and_lakes",
+      "grid_square": "H5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "tortoise_lake",
+      "name": "Tortoise Lake",
+      "place_type": "parks_and_lakes",
+      "grid_square": "G3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "atlantic_ocean",
+      "name": "Atlantic Ocean",
+      "place_type": "bays_and_sounds",
+      "grid_square": "E9",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "bobcat_bight",
+      "name": "Bobcat Bight",
+      "place_type": "bays_and_sounds",
+      "grid_square": "H3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "borrachero_sound",
+      "name": "Borrachero Sound",
+      "place_type": "bays_and_sounds",
+      "grid_square": "F2",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "capri_sound",
+      "name": "Capri Sound",
+      "place_type": "bays_and_sounds",
+      "grid_square": "G2",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "catalan_bay",
+      "name": "Catalan Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "H8",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "draper_bay",
+      "name": "Draper Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "E3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "gambit_bay",
+      "name": "Gambit Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "K6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "gulf_of_leonida",
+      "name": "Gulf of Leonida",
+      "place_type": "bays_and_sounds",
+      "grid_square": "I1",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "leonida_bay",
+      "name": "Leonida Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "K4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "leonida_straits",
+      "name": "Leonida Straits",
+      "place_type": "bays_and_sounds",
+      "grid_square": "M3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "millport_basin",
+      "name": "Millport Basin",
+      "place_type": "bays_and_sounds",
+      "grid_square": "C7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "okchiloha_bay",
+      "name": "Okchiloha Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "B4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "partridge_bay",
+      "name": "Partridge Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "B6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "peregrine_bay",
+      "name": "Peregrine Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "J6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "san_malo_bay",
+      "name": "San Malo Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "C3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "tola_bay",
+      "name": "Tola Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "I3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "wetman_bay",
+      "name": "Wetman Bay",
+      "place_type": "bays_and_sounds",
+      "grid_square": "J5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "ambrosia",
+      "name": "Ambrosia",
+      "place_type": "regions",
+      "grid_square": "E6",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "grassrivers",
+      "name": "Grassrivers",
+      "place_type": "regions",
+      "grid_square": "I5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "leonida_keys",
+      "name": "Leonida Keys",
+      "place_type": "regions",
+      "grid_square": "L5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "mount_kalaga_national_park",
+      "name": "Mount Kalaga National Park",
+      "place_type": "regions",
+      "grid_square": "C5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "port_gellhorn",
+      "name": "Port Gellhorn",
+      "place_type": "regions",
+      "grid_square": "E3",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "vice_city",
+      "name": "Vice City",
+      "place_type": "regions",
+      "grid_square": "G7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "kelly_county",
+      "name": "Kelly County",
+      "place_type": "counties",
+      "grid_square": "F4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "leonard_county",
+      "name": "Leonard County",
+      "place_type": "counties",
+      "grid_square": "E7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "lummox_county",
+      "name": "Lummox County",
+      "place_type": "counties",
+      "grid_square": "C5",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "mariana_county",
+      "name": "Mariana County",
+      "place_type": "counties",
+      "grid_square": "J4",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    },
+    {
+      "id": "vice_dale_county",
+      "name": "Vice-Dale County",
+      "place_type": "counties",
+      "grid_square": "H7",
+      "source_ids": [
+        "leonidacrews_map"
+      ],
+      "gps_coordinates": null,
+      "coordinate_note": "Poster grid reference only; not GPS coordinates.",
+      "coordinate_type": "poster_grid_square"
+    }
+  ],
+  "filters": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "regions",
+      "label": "Regions"
+    },
+    {
+      "id": "neighbourhoods",
+      "label": "Neighbourhoods"
+    },
+    {
+      "id": "landmarks",
+      "label": "Landmarks"
+    },
+    {
+      "id": "islands_and_keys",
+      "label": "Islands & Keys"
+    },
+    {
+      "id": "collectibles",
+      "label": "Collectibles"
+    },
+    {
+      "id": "easter_eggs",
+      "label": "Easter Eggs"
+    }
+  ],
+  "collectible_pin_status": "No generalized pickup pins are added unless an individual guide provides a named location and verifiable grid/location evidence.",
+  "underwater_discoveries": {
+    "source_reported_total": 33,
+    "required_for_100_percent": 33,
+    "progress_menu_path": "Progress > Collections > Exploration > Points of Interest > Underwater Discoveries",
+    "map_filter_path": "Map > Exploration (magnifying glass) > Underwater Discoveries",
+    "tips": [
+      "Drive a boat to each spot and dive down; scuba gear found on the back of some boats gives enough oxygen.",
+      "After the Chapter 1 mission Island Dreams, a metal detector unlocks for finding doubloons on the sea floor, which can be sold to Kenton Rees."
+    ],
+    "area_note": "area_reported follows the PowerPyx section headings: #1–29 Mariana County, #30–31 Kelly County, #32 Vice-Dale County, #33 Leonard County. Treat the area as a broad grouping, not a pin.",
+    "source_verified_on": "2026-11-30",
+    "items": [
+      {
+        "id": "underwater_01",
+        "number": 1,
+        "name": "Burg Facility 1",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null,
+        "related_refs": [
+          "egg_underwater_research_facilities"
+        ]
+      },
+      {
+        "id": "underwater_02",
+        "number": 2,
+        "name": "Wrecked Galleon",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_03",
+        "number": 3,
+        "name": "Downed Private Jet",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_04",
+        "number": 4,
+        "name": "Coral Farm",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_05",
+        "number": 5,
+        "name": "Nuestra Senora De Las Ética Laxa",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_06",
+        "number": 6,
+        "name": "Nuestra Senora De La Noche",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_07",
+        "number": 7,
+        "name": "Sunken Fishing Vessel",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_08",
+        "number": 8,
+        "name": "Nuestra Senora Lujuriosa",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_09",
+        "number": 9,
+        "name": "Urca De Cinco Torres",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_10",
+        "number": 10,
+        "name": "Wrecked Submarine",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_11",
+        "number": 11,
+        "name": "Urca De Santa Sierra",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_12",
+        "number": 12,
+        "name": "Burg Facility 5",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null,
+        "related_refs": [
+          "egg_underwater_research_facilities"
+        ]
+      },
+      {
+        "id": "underwater_13",
+        "number": 13,
+        "name": "Sunken Passenger Jet",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_14",
+        "number": 14,
+        "name": "Old Shipwreck",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_15",
+        "number": 15,
+        "name": "Submerged Fishing Boat",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_16",
+        "number": 16,
+        "name": "Freighter Wreck",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_17",
+        "number": 17,
+        "name": "Sunken Helicopter",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_18",
+        "number": 18,
+        "name": "Wrecked Sailing Ship",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_19",
+        "number": 19,
+        "name": "Sunken Yacht",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_20",
+        "number": 20,
+        "name": "Sailboat Wreck",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_21",
+        "number": 21,
+        "name": "Sunken Fighter Plane",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_22",
+        "number": 22,
+        "name": "Nuestra Senora Del Ocio",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_23",
+        "number": 23,
+        "name": "Underwater Hotel",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_24",
+        "number": 24,
+        "name": "Trolley Car Reefs",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_25",
+        "number": 25,
+        "name": "Burg Facility 4",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null,
+        "related_refs": [
+          "egg_underwater_research_facilities"
+        ]
+      },
+      {
+        "id": "underwater_26",
+        "number": 26,
+        "name": "Leonida Bay Carcass",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_27",
+        "number": 27,
+        "name": "Bobcat Key Carcass",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_28",
+        "number": 28,
+        "name": "Aquatic Bones",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_29",
+        "number": 29,
+        "name": "Capri Sound Carcass",
+        "area_reported": "Mariana County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_30",
+        "number": 30,
+        "name": "Burg Facility 3",
+        "area_reported": "Kelly County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null,
+        "related_refs": [
+          "egg_underwater_research_facilities"
+        ]
+      },
+      {
+        "id": "underwater_31",
+        "number": 31,
+        "name": "Selfie Circle",
+        "area_reported": "Kelly County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null
+      },
+      {
+        "id": "underwater_32",
+        "number": 32,
+        "name": "Kraken Sculpture",
+        "area_reported": "Vice-Dale County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null,
+        "note": "Listed separately from the kraken sea-monster encounter (egg_kraken)."
+      },
+      {
+        "id": "underwater_33",
+        "number": 33,
+        "name": "Burg Facility 2",
+        "area_reported": "Leonard County",
+        "found_by_user": false,
+        "source_ids": [
+          "powerpyx_underwater",
+          "powerpyx_100"
+        ],
+        "record_status": "guide_listed_not_independently_playtested",
+        "coordinates": null,
+        "related_refs": [
+          "egg_underwater_research_facilities"
+        ]
+      }
+    ],
+    "coordinates_included": false
+  },
+  "1010_murals": {
+    "source_reported_total": 5,
+    "items": [
+      {
+        "id": "mural_1010_01",
+        "name": "Loophole Architecture",
+        "area": "Rockridge, Vice City",
+        "location_hint": "Roof of Parlor Apartments",
+        "reward_set": "1010 Cheetah reward set",
+        "source_ids": [
+          "powerpyx_murals"
+        ],
+        "completion_requirement": "Not required for 100% completion according to the guide",
+        "record_status": "guide_listed_not_independently_playtested",
+        "found_by_user": false
+      },
+      {
+        "id": "mural_1010_02",
+        "name": "Compliance Theater",
+        "area": "Downtown, Vice City",
+        "location_hint": "Rooftop location",
+        "source_ids": [
+          "powerpyx_murals"
+        ],
+        "completion_requirement": "Not required for 100% completion according to the guide",
+        "record_status": "guide_listed_not_independently_playtested",
+        "found_by_user": false
+      },
+      {
+        "id": "mural_1010_03",
+        "name": "Extraction Service",
+        "area": "Downtown, Vice City",
+        "location_hint": "Rooftop location",
+        "source_ids": [
+          "powerpyx_murals"
+        ],
+        "completion_requirement": "Not required for 100% completion according to the guide",
+        "record_status": "guide_listed_not_independently_playtested",
+        "found_by_user": false
+      },
+      {
+        "id": "mural_1010_04",
+        "name": "Privatized Pains Socialized Gains",
+        "area": "Ocean Beach, Vice Beach",
+        "location_hint": "Sidewalk by Effluvia Bar / parking garage",
+        "source_ids": [
+          "powerpyx_murals"
+        ],
+        "completion_requirement": "Not required for 100% completion according to the guide",
+        "record_status": "guide_listed_not_independently_playtested",
+        "found_by_user": false
+      },
+      {
+        "id": "mural_1010_05",
+        "name": "You Signed the Terms & Conditions",
+        "area": "Crosstown, Vice City",
+        "location_hint": "Near Crosstown Mule City Line stop; guide notes the painted train must be stopped",
+        "source_ids": [
+          "powerpyx_murals"
+        ],
+        "completion_requirement": "Not required for 100% completion according to the guide",
+        "record_status": "guide_listed_not_independently_playtested",
+        "found_by_user": false
+      }
+    ],
+    "coordinates_included": false
+  },
+  "source_ids": [
+    "gtabase_map",
+    "leonidacrews_map",
+    "powerpyx_underwater",
+    "powerpyx_murals"
+  ]
+}

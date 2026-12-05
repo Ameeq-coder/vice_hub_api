@@ -1,0 +1,201 @@
+{
+  "screen_title": "Jason & Lucia Relationship Guide",
+  "source_summary": "Four guides describe a four-level relationship meter. They disagree on the level-2 name and on what a weak relationship does. Actions are guide or player observations, each tagged with its evidence.",
+  "levels": [
+    {
+      "id": "running_on_empty",
+      "level": 1,
+      "name": "Running on Empty",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship",
+        "vgc_relationship",
+        "keengamer_relationship"
+      ]
+    },
+    {
+      "id": "level_2",
+      "level": 2,
+      "preferred_name_for_display": "Not So Hot",
+      "alternate_name": "Partners in Crime",
+      "naming_discrepancy": {
+        "gtabase": "Not So Hot",
+        "keengamer": "Not So Hot",
+        "pc_gamer": "Partners in Crime",
+        "vgc": "Partners in Crime"
+      },
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship",
+        "vgc_relationship",
+        "keengamer_relationship"
+      ]
+    },
+    {
+      "id": "crazy_in_love",
+      "level": 3,
+      "name": "Crazy in Love",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship",
+        "vgc_relationship",
+        "keengamer_relationship"
+      ]
+    },
+    {
+      "id": "hot_together",
+      "level": 4,
+      "name": "Hot Together",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship",
+        "vgc_relationship",
+        "keengamer_relationship"
+      ]
+    }
+  ],
+  "how_to_check": [
+    {
+      "method": "Jason & Lucia menu",
+      "input": "Touch-pad / View button (guide-reported; controls may vary by platform)"
+    },
+    {
+      "method": "HUD quick check",
+      "input": "Hold Right (guide-reported; controls may vary by platform)"
+    }
+  ],
+  "positive_actions": [
+    {
+      "id": "greet_partner",
+      "label": "Greet your partner when you meet",
+      "evidence": "cross_reported",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship"
+      ]
+    },
+    {
+      "id": "buy_drink_or_food",
+      "label": "Buy or hand your partner food or a drink",
+      "evidence": "cross_reported",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship"
+      ]
+    },
+    {
+      "id": "hold_hands",
+      "label": "Hold hands while walking",
+      "evidence": "cross_reported",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship"
+      ]
+    },
+    {
+      "id": "answer_messages",
+      "label": "Answer calls and messages; check in by text",
+      "evidence": "cross_reported",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship"
+      ]
+    },
+    {
+      "id": "shared_activities",
+      "label": "Go out together and do shared activities (e.g. minigolf, scuba diving, dancing, hanging out at a bar)",
+      "evidence": "cross_reported",
+      "source_ids": [
+        "pcgamer_relationship",
+        "keengamer_relationship"
+      ]
+    },
+    {
+      "id": "open_world_time",
+      "label": "Spend open-world time together outside story missions; KeenGamer calls this the fastest way to raise the bond",
+      "evidence": "keengamer_reported",
+      "source_ids": [
+        "keengamer_relationship"
+      ]
+    },
+    {
+      "id": "joint_crimes",
+      "label": "Complete robberies or joint crimes successfully",
+      "evidence": "cross_reported",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship",
+        "keengamer_relationship"
+      ]
+    },
+    {
+      "id": "switch_characters",
+      "label": "Spend time as both Jason and Lucia; do not leave all relationship actions to one character",
+      "evidence": "pc_gamer_reports_rockstar_guidance",
+      "source_ids": [
+        "pcgamer_relationship",
+        "gtabase_relationship"
+      ]
+    },
+    {
+      "id": "repair_jason_home",
+      "label": "Repair Jason's house early in the story",
+      "evidence": "gtabase_reports_missable_activity",
+      "source_ids": [
+        "gtabase_relationship"
+      ]
+    }
+  ],
+  "negative_actions": [
+    {
+      "id": "ignore_partner",
+      "label": "Ignore your partner for a prolonged period; VGC says the pair become distant if the level is not maintained",
+      "evidence": "cross_reported",
+      "source_ids": [
+        "gtabase_relationship",
+        "pcgamer_relationship",
+        "vgc_relationship"
+      ]
+    },
+    {
+      "id": "hit_partner_vehicle",
+      "label": "Hit your partner with your vehicle",
+      "evidence": "pc_gamer_playthrough_reported",
+      "source_ids": [
+        "pcgamer_relationship"
+      ]
+    },
+    {
+      "id": "failed_joint_mission",
+      "label": "Fail a joint mission",
+      "evidence": "pc_gamer_playthrough_reported",
+      "source_ids": [
+        "pcgamer_relationship"
+      ]
+    },
+    {
+      "id": "disagreed_mission_choice",
+      "label": "Choose mission actions your partner disagrees with",
+      "evidence": "pc_gamer_playthrough_reported",
+      "source_ids": [
+        "pcgamer_relationship"
+      ]
+    }
+  ],
+  "breakup_question": {
+    "status": "disputed",
+    "gtabase": "Says Jason and Lucia can apparently break up.",
+    "keengamer": "Says they cannot split up for good: the meter bottoms out at Running on Empty and they stay partners in crime.",
+    "vgc": "Says they become distant if the level is not maintained.",
+    "pc_gamer": "Did not test weak-relationship effects."
+  },
+  "story_outcome_effect": "DISPUTED: GTABase states that the top level is needed for the best ending and that a very low relationship may lead to a breakup or different endings. KeenGamer says the pair cannot break up for good. PC Gamer's author did not test weak-relationship effects. Keep this marked disputed until tested in game.",
+  "chapter_locking": "Do not invent chapter-specific relationship unlocks. Add chapter tags only where a guide establishes them.",
+  "audit_status": "four_guides_with_level_2_label_breakup_and_ending_disputes",
+  "source_ids": [
+    "gtabase_relationship",
+    "pcgamer_relationship",
+    "vgc_relationship",
+    "keengamer_relationship"
+  ]
+}

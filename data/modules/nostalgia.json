@@ -1,0 +1,221 @@
+{
+  "screen_title": "Back to 2002",
+  "subtitle": "Vice City, then & now",
+  "tabs": [
+    {
+      "id": "locations",
+      "label": "Locations"
+    },
+    {
+      "id": "memories",
+      "label": "Memories"
+    },
+    {
+      "id": "return",
+      "label": "Return"
+    }
+  ],
+  "locations": [
+    {
+      "id": "nost_ocean_view_hotel",
+      "name": "Ocean View Hotel",
+      "classic_game": "Grand Theft Auto: Vice City",
+      "classic_year": 2002,
+      "classic_role": "Tommy Vercetti's first safehouse in the 2002 game.",
+      "gta6_role": "A hotel on Shore Drive, Ocean Beach, Vice Beach. Its rooftop bar is associated with the In The Beginning… trophy activity.",
+      "then_now_comparison": {
+        "then": "Recognisable Vice City hotel and Tommy's first safehouse.",
+        "now": "Returning hotel landmark and rooftop cocktail/trophy activity in GTA VI."
+      },
+      "region": "Vice City / Ocean Beach",
+      "grid_square": "G8",
+      "map_coordinate_source": "community map grid; not GPS",
+      "status": "location_and_trophy_guide_reported",
+      "source_ids": [
+        "rockstar_vc",
+        "vct_ocean_view",
+        "mobalytics_ocean_view"
+      ]
+    },
+    {
+      "id": "nost_malibu_club",
+      "name": "Malibu Club",
+      "classic_game": "Grand Theft Auto: Vice City",
+      "classic_year": 2002,
+      "classic_role": "Iconic nightclub in Tommy Vercetti's Vice City story.",
+      "gta6_role": "A low-poly, PS2-style Club Malibu, with Kent Paul, is reached through the LPL substation portal Easter egg. It is not a normal, freely accessible nightclub on the open-world map.",
+      "then_now_comparison": {
+        "then": "A major nightclub in the 2002 Vice City game.",
+        "now": "Secret retro portal experience tied to the Tommy Vercetti Easter egg."
+      },
+      "region": "Portal sequence; entry at Reactor 2, T.H. Power Station",
+      "status": "multi_guide_reported_secret_experience",
+      "source_ids": [
+        "rockstar_vc",
+        "gtaboom_tommy",
+        "vice_tommy",
+        "vgc_tommy",
+        "vicecitydb_eggs"
+      ]
+    },
+    {
+      "id": "nost_vercetti_estate",
+      "name": "Vercetti Estate / Starfish Island Mansion",
+      "classic_game": "Grand Theft Auto: Vice City",
+      "classic_year": 2002,
+      "classic_role": "Tommy Vercetti's waterfront mansion on Starfish Island.",
+      "gta6_role": "A specialist guide identifies a waterfront mansion on Starfish Island as the estate callback. Grounds are reportedly accessible, but doors are locked and it is not a claimable safehouse.",
+      "then_now_comparison": {
+        "then": "Tommy's mansion and story location in the 2002 game.",
+        "now": "Reported exterior landmark callback; not an enterable property."
+      },
+      "region": "Starfish Island, Vice City",
+      "grid_square": "G8",
+      "status": "reported_by_specialist_guide_not_rockstar_confirmed",
+      "source_ids": [
+        "rockstar_vc",
+        "gta6house_vercetti",
+        "vicecitydb_eggs"
+      ]
+    },
+    {
+      "id": "nost_ocean_beach",
+      "name": "Ocean Beach",
+      "classic_game": "Grand Theft Auto: Vice City",
+      "classic_year": 2002,
+      "classic_role": "A beach district of the 2002 city.",
+      "gta6_role": "Returns with shops and brands, near the Vintage Vice City Pack garage.",
+      "then_now_comparison": {
+        "then": "A beach district of the 2002 city.",
+        "now": "Returns with shops and brands, near the Vintage Vice City Pack garage."
+      },
+      "region": "Ocean Beach",
+      "status": "guide_reported",
+      "source_ids": [
+        "allgtaworld_vc"
+      ]
+    },
+    {
+      "id": "nost_washington_beach",
+      "name": "Washington Beach",
+      "classic_game": "Grand Theft Auto: Vice City",
+      "classic_year": 2002,
+      "classic_role": "The other beach district of the 2002 city.",
+      "gta6_role": "Docking spot for the Ultimate Edition boat.",
+      "then_now_comparison": {
+        "then": "The other beach district of the 2002 city.",
+        "now": "Docking spot for the Ultimate Edition boat."
+      },
+      "region": "Washington Beach",
+      "status": "guide_reported",
+      "source_ids": [
+        "allgtaworld_vc"
+      ]
+    },
+    {
+      "id": "nost_leaf_links",
+      "name": "Leaf Links",
+      "classic_game": "Grand Theft Auto: Vice City",
+      "classic_year": 2002,
+      "classic_role": "The golf club of the 2002 city.",
+      "gta6_role": "One of two full golf courses, with a golf challenge.",
+      "then_now_comparison": {
+        "then": "The golf club of the 2002 city.",
+        "now": "One of two full golf courses, with a golf challenge."
+      },
+      "region": "Vice Beach",
+      "status": "guide_reported",
+      "source_ids": [
+        "allgtaworld_vc"
+      ]
+    }
+  ],
+  "return_experiences": [
+    {
+      "id": "return_tommy_malibu_portal",
+      "title": "Return to the Malibu Club",
+      "description": "Solve the 12-substation LIFEISPASSINGMEBY puzzle, then enter the portal at Reactor 2 of the T.H. Power Station (19:00–06:00) for a PS2-style Club Malibu and Tommy's shirt and motorcycle.",
+      "source_ids": [
+        "gtaboom_tommy",
+        "vice_tommy",
+        "vgc_tommy",
+        "vicecitydb_eggs"
+      ],
+      "related_refs": [
+        "egg_tommy_malibu_portal"
+      ],
+      "status": "multi_guide_reported_and_community_reproduced",
+      "spoiler_level": "minor"
+    }
+  ],
+  "memories_timeline": [
+    {
+      "id": "gta_vice_city",
+      "title": "Grand Theft Auto: Vice City",
+      "original_release_date": "2002-10-27",
+      "year": 2002,
+      "legacy_tags": [
+        "Tommy Vercetti",
+        "Ocean View Hotel",
+        "Malibu Club"
+      ],
+      "source_ids": [
+        "rockstar_vc"
+      ]
+    },
+    {
+      "id": "gta_san_andreas",
+      "title": "Grand Theft Auto: San Andreas",
+      "original_release_date": "2004-10-26",
+      "year": 2004,
+      "legacy_tags": [
+        "CJ",
+        "San Andreas world references"
+      ],
+      "source_ids": [
+        "rockstar_sa"
+      ]
+    },
+    {
+      "id": "gta_iv",
+      "title": "Grand Theft Auto IV",
+      "original_release_date": "2008-04-29",
+      "year": 2008,
+      "legacy_tags": [
+        "Niko Bellic",
+        "Liberty City"
+      ],
+      "source_ids": [
+        "rockstar_gta4"
+      ]
+    },
+    {
+      "id": "gta_v",
+      "title": "Grand Theft Auto V",
+      "original_release_date": "2013-09-17",
+      "year": 2013,
+      "legacy_tags": [
+        "Michael",
+        "Franklin",
+        "Trevor",
+        "Los Santos"
+      ],
+      "source_ids": [
+        "rockstar_gta5"
+      ]
+    },
+    {
+      "id": "gta_vi",
+      "title": "Grand Theft Auto VI",
+      "release_year": 2026,
+      "setting": "Leonida",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "source_ids": [
+        "rockstar_gta6"
+      ]
+    }
+  ]
+}

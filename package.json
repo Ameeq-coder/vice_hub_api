@@ -1,0 +1,15 @@
+{
+  "name": "vicehub-api",
+  "version": "1.0.0",
+  "description": "VICE HUB GTA VI companion dataset — divided modules REST API + offline-first client",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "split": "node split-data.js",
+    "verify": "node verify-data.js",
+    "endpoints": "node verify-endpoints.js"
+  },
+  "keywords": ["vicehub", "gta6", "api", "offline", "modules"],
+  "license": "MIT"
+}

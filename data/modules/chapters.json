@@ -1,0 +1,3023 @@
+{
+  "screen_id": "chapters",
+  "story_chapter_count": 5,
+  "main_story_mission_total_by_selected_source_method": 91,
+  "walkthrough_entry_total": 120,
+  "count_method": "91 story missions per ViceCityDB (which aggregates Dexerto, PC Gamer, GTABase, IGN, Eurogamer and VGC). The PowerPyx walkthrough splits some objectives into their own entries; those are kept with in_91_story_list=false and type=story_task. Sort the 91-mission view by story_order_91. Not an official Rockstar total.",
+  "chapter_modes": [
+    {
+      "id": "my_chapters",
+      "label": "My chapters"
+    },
+    {
+      "id": "all_chapters",
+      "label": "All chapters"
+    }
+  ],
+  "current_chapter_default": null,
+  "progress_default_percent": 0,
+  "chapter_list": [
+    {
+      "id": "chapter_1",
+      "number": 1,
+      "title": "Just Like Paradise",
+      "main_mission_count_source_method": "ViceCityDB 91-mission list (story_order_91); extra PowerPyx steps typed story_task; optional entries separate",
+      "story_missions_in_91_list": 22,
+      "walkthrough_entries": 26,
+      "missions": [
+        {
+          "id": "chapter_1_mission_01",
+          "order": 1,
+          "title": "Prologue",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 1,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_02",
+          "order": 2,
+          "title": "Gone Fishing",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 2,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Optional trailer cash during the escape cannot be collected later."
+        },
+        {
+          "id": "chapter_1_mission_03",
+          "order": 3,
+          "title": "Gear Up",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 3,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_04",
+          "order": 4,
+          "title": "Lab Fees",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 5,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_05",
+          "order": 5,
+          "title": "Just a Scratch",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 4,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_06",
+          "order": 6,
+          "title": "Unwanted Attention",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 6,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_07",
+          "order": 7,
+          "title": "Pipework",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 7,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "The cigar box thrown outside is optional and can be left behind."
+        },
+        {
+          "id": "chapter_1_mission_08",
+          "order": 8,
+          "title": "Hey Arnold!",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 8,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Sparing Arnold is reported as the only way to get a later $10,000 bonus; there is no mission replay."
+        },
+        {
+          "id": "chapter_1_mission_09",
+          "order": 9,
+          "title": "Island Dreams",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 9,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Whether Dobbs survives is decided here."
+        },
+        {
+          "id": "chapter_1_mission_10",
+          "order": 10,
+          "title": "Feng Shui",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 10,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_11",
+          "order": 11,
+          "title": "Coming Home",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 11,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Do the optional release errands (necklace, groceries, flowers, haircut, clothes) before picking Lucia up."
+        },
+        {
+          "id": "chapter_1_mission_12",
+          "order": 12,
+          "title": "Clean Up After Donnie",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 13,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_13",
+          "order": 13,
+          "title": "Buck Me",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 12,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_14",
+          "order": 14,
+          "title": "Down to Earth",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 14,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_15",
+          "order": 15,
+          "title": "Deposit Cash Into BuckMe",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_16",
+          "order": 16,
+          "title": "Save for the Future",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_17",
+          "order": 17,
+          "title": "Day Release",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 16,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "The optional yacht document photo for Cal is only available during this mission."
+        },
+        {
+          "id": "chapter_1_mission_18",
+          "order": 18,
+          "title": "Clear Skies",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 15,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_19",
+          "order": 19,
+          "title": "Building a Life",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_20",
+          "order": 20,
+          "title": "Swamped",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 17,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Donnie's trailer stops buying narcotics after this mission."
+        },
+        {
+          "id": "chapter_1_mission_21",
+          "order": 21,
+          "title": "Don Gone",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 18,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "title_spoiler_sensitive": true,
+          "missable_note": "Take Donnie's unique H&L .38 from the car trunk before destroying the car."
+        },
+        {
+          "id": "chapter_1_mission_22",
+          "order": 22,
+          "title": "Donnie's Lost Drugs",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_mission_23",
+          "order": 23,
+          "title": "Recalibration",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 19,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Finish Key Lento business as Jason (Shirley's errands, cash stash, savings deposits) before Tourist Trap."
+        },
+        {
+          "id": "chapter_1_mission_24",
+          "order": 24,
+          "title": "Tourist Trap",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 20,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Point of no return: the Key Lento house, its stash and pocket cash are lost after this run of missions."
+        },
+        {
+          "id": "chapter_1_mission_25",
+          "order": 25,
+          "title": "Home Sweet Home",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 21,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Jason's floor stash is lost here. Andy's jacket is only offered if you escape with her (single source)."
+        },
+        {
+          "id": "chapter_1_mission_26",
+          "order": 26,
+          "title": "Discharge Time",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 22,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        }
+      ],
+      "optional_missions": [
+        {
+          "id": "chapter_1_optional_01",
+          "order": 1,
+          "title": "Get Shirley's Rum",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_shirley_01"
+        },
+        {
+          "id": "chapter_1_optional_02",
+          "order": 2,
+          "title": "Steal the Scooter",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_shirley_02"
+        },
+        {
+          "id": "chapter_1_optional_03",
+          "order": 3,
+          "title": "Pick Up Groceries & Drop Off Groceries",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_optional_04",
+          "order": 4,
+          "title": "Buy Flowers",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_optional_05",
+          "order": 5,
+          "title": "Buy Lucia a Necklace",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_optional_06",
+          "order": 6,
+          "title": "Get The Chop",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_optional_07",
+          "order": 7,
+          "title": "Get Lucia's Clothes",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_optional_08",
+          "order": 8,
+          "title": "Find the Lost Drugs",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_1_optional_09",
+          "order": 9,
+          "title": "Clock Out",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        }
+      ],
+      "ui_status_default": "not_started",
+      "progress_default_percent": 0,
+      "spoiler_visibility": "show_only_if_user_current_chapter_or_older_unless_user_reveals",
+      "chapter_content_refs": {
+        "missions": [
+          "chapter_1_mission_01",
+          "chapter_1_mission_02",
+          "chapter_1_mission_03",
+          "chapter_1_mission_04",
+          "chapter_1_mission_05",
+          "chapter_1_mission_06",
+          "chapter_1_mission_07",
+          "chapter_1_mission_08",
+          "chapter_1_mission_09",
+          "chapter_1_mission_10",
+          "chapter_1_mission_11",
+          "chapter_1_mission_12",
+          "chapter_1_mission_13",
+          "chapter_1_mission_14",
+          "chapter_1_mission_15",
+          "chapter_1_mission_16",
+          "chapter_1_mission_17",
+          "chapter_1_mission_18",
+          "chapter_1_mission_19",
+          "chapter_1_mission_20",
+          "chapter_1_mission_21",
+          "chapter_1_mission_22",
+          "chapter_1_mission_23",
+          "chapter_1_mission_24",
+          "chapter_1_mission_25",
+          "chapter_1_mission_26"
+        ],
+        "weapons": [
+          "weapon_variant_041"
+        ],
+        "vehicles": [],
+        "collectibles": [],
+        "locations": [],
+        "easter_eggs": [
+          "egg_dolores_snake",
+          "egg_michael_boat",
+          "egg_lc_memoir",
+          "egg_assman_plate",
+          "egg_mandy_secret",
+          "egg_day_release_candle_room",
+          "egg_bikini_girl_trailer1"
+        ]
+      },
+      "chapter_specific_non_mission_unlocks": "not_assigned_without_a_source_that_states_the_unlock_chapter",
+      "source_ids": [
+        "vicecitydb_missions",
+        "powerpyx_walkthrough",
+        "vct_missions"
+      ],
+      "audit_status": "guide_corroborated_not_official_rockstar_mission_export",
+      "chapter_detail_empty_states": {
+        "weapons": null,
+        "vehicles": "No data yet",
+        "collectibles": "No data yet",
+        "locations": "No data yet",
+        "easter_eggs": null
+      }
+    },
+    {
+      "id": "chapter_2",
+      "number": 2,
+      "title": "Paradise Lost",
+      "main_mission_count_source_method": "ViceCityDB 91-mission list (story_order_91); extra PowerPyx steps typed story_task; optional entries separate",
+      "story_missions_in_91_list": 11,
+      "walkthrough_entries": 18,
+      "missions": [
+        {
+          "id": "chapter_2_mission_01",
+          "order": 1,
+          "title": "What's in the Bag?",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 23,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_02",
+          "order": 2,
+          "title": "Take Care of Jason",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_03",
+          "order": 3,
+          "title": "Overnight Charges",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_04",
+          "order": 4,
+          "title": "Just Moved In",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 25,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_05",
+          "order": 5,
+          "title": "Girls' Trip",
+          "alt_titles": [
+            "Girl's Trip"
+          ],
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 26,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_06",
+          "order": 6,
+          "title": "Moses",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 27,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_07",
+          "order": 7,
+          "title": "New Look",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_08",
+          "order": 8,
+          "title": "How Do I Look?",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_09",
+          "order": 9,
+          "title": "Painkiller Supplier",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_10",
+          "order": 10,
+          "title": "Ambulance Chaser",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 24,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Must be done before Slam Dunk or it disappears."
+        },
+        {
+          "id": "chapter_2_mission_11",
+          "order": 11,
+          "title": "Behind on Payments",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_12",
+          "order": 12,
+          "title": "Slam Dunk",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 29,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_13",
+          "order": 13,
+          "title": "Daily Driver",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 28,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_14",
+          "order": 14,
+          "title": "Breakfast Run",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 30,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_15",
+          "order": 15,
+          "title": "Coffee Break",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 31,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_16",
+          "order": 16,
+          "title": "Prepare for Vice City",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_17",
+          "order": 17,
+          "title": "Afternoon Delight",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 32,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_mission_18",
+          "order": 18,
+          "title": "Checking Out",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 33,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Finish the Port Gellhorn motel storyline and Moses's jobs before this mission."
+        }
+      ],
+      "optional_missions": [
+        {
+          "id": "chapter_2_optional_01",
+          "order": 1,
+          "title": "Pick Up A Gun",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_optional_02",
+          "order": 2,
+          "title": "Check Out McKittrick Farm",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_kyle_01"
+        },
+        {
+          "id": "chapter_2_optional_03",
+          "order": 3,
+          "title": "Collect Chemicals for Kyle",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_kyle_02"
+        },
+        {
+          "id": "chapter_2_optional_04",
+          "order": 4,
+          "title": "Thrillbillies",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_billy_01"
+        },
+        {
+          "id": "chapter_2_optional_05",
+          "order": 5,
+          "title": "Twist Wrist, Smash, Grab",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_billy_02"
+        },
+        {
+          "id": "chapter_2_optional_06",
+          "order": 6,
+          "title": "Hit Avery Pawn",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_optional_07",
+          "order": 7,
+          "title": "Hit Kingpin Bowling",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_optional_08",
+          "order": 8,
+          "title": "Impounded Vehicle",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_2_optional_09",
+          "order": 9,
+          "title": "Veteran Hunted",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_bret_01"
+        }
+      ],
+      "ui_status_default": "not_started",
+      "progress_default_percent": 0,
+      "spoiler_visibility": "show_only_if_user_current_chapter_or_older_unless_user_reveals",
+      "chapter_content_refs": {
+        "missions": [
+          "chapter_2_mission_01",
+          "chapter_2_mission_02",
+          "chapter_2_mission_03",
+          "chapter_2_mission_04",
+          "chapter_2_mission_05",
+          "chapter_2_mission_06",
+          "chapter_2_mission_07",
+          "chapter_2_mission_08",
+          "chapter_2_mission_09",
+          "chapter_2_mission_10",
+          "chapter_2_mission_11",
+          "chapter_2_mission_12",
+          "chapter_2_mission_13",
+          "chapter_2_mission_14",
+          "chapter_2_mission_15",
+          "chapter_2_mission_16",
+          "chapter_2_mission_17",
+          "chapter_2_mission_18"
+        ],
+        "weapons": [],
+        "vehicles": [],
+        "collectibles": [],
+        "locations": [],
+        "easter_eggs": [
+          "egg_arthur_morgan_hat",
+          "egg_rainy_day_fund"
+        ]
+      },
+      "chapter_specific_non_mission_unlocks": "not_assigned_without_a_source_that_states_the_unlock_chapter",
+      "source_ids": [
+        "vicecitydb_missions",
+        "powerpyx_walkthrough",
+        "vct_missions"
+      ],
+      "audit_status": "guide_corroborated_not_official_rockstar_mission_export",
+      "chapter_detail_empty_states": {
+        "weapons": "No data yet",
+        "vehicles": "No data yet",
+        "collectibles": "No data yet",
+        "locations": "No data yet",
+        "easter_eggs": null
+      }
+    },
+    {
+      "id": "chapter_3",
+      "number": 3,
+      "title": "Tits, Ass, Drug Money",
+      "title_alt": [
+        "Tits Ass Drug Money"
+      ],
+      "main_mission_count_source_method": "ViceCityDB 91-mission list (story_order_91); extra PowerPyx steps typed story_task; optional entries separate",
+      "story_missions_in_91_list": 26,
+      "walkthrough_entries": 32,
+      "missions": [
+        {
+          "id": "chapter_3_mission_01",
+          "order": 1,
+          "title": "Welcome to Vice City",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 34,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_02",
+          "order": 2,
+          "title": "Dealer's Choice",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 35,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_03",
+          "order": 3,
+          "title": "Dubious Provenance",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 37,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "If you refuse Halifax and never make the follow-up call, the rest of the job is lost once Chapter 3 ends."
+        },
+        {
+          "id": "chapter_3_mission_04",
+          "order": 4,
+          "title": "Mami Knows Best",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 38,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_05",
+          "order": 5,
+          "title": "Here, Kitty Kitty",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 41,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_06",
+          "order": 6,
+          "title": "Send Money to Lorena",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_07",
+          "order": 7,
+          "title": "Encrypted Hard Drive",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_08",
+          "order": 8,
+          "title": "Boobie Time",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 44,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_09",
+          "order": 9,
+          "title": "Meet the Heders",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 36,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "The optional container with about $600 must be grabbed before the main container is hauled away."
+        },
+        {
+          "id": "chapter_3_mission_10",
+          "order": 10,
+          "title": "Yasmani's Jewelry Jobs",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_yasmani_01"
+        },
+        {
+          "id": "chapter_3_mission_11",
+          "order": 11,
+          "title": "Car Service",
+          "alt_titles": [
+            "Car Services"
+          ],
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 42,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_12",
+          "order": 12,
+          "title": "Send More Money to Lorena",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_13",
+          "order": 13,
+          "title": "Top Billing",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 43,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_14",
+          "order": 14,
+          "title": "First Impressions",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 45,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_15",
+          "order": 15,
+          "title": "Crosstown Traffic",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 47,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_16",
+          "order": 16,
+          "title": "Credit Check",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 48,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_17",
+          "order": 17,
+          "title": "Clonin' Keys, Makin' GS",
+          "alt_titles": [
+            "Steal the Zorrusso for Randy"
+          ],
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 49,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_18",
+          "order": 18,
+          "title": "Ride Or Die",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 52,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_19",
+          "order": 19,
+          "title": "Raul's Next Job",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_20",
+          "order": 20,
+          "title": "Sinfrontera National Bank",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 50,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_21",
+          "order": 21,
+          "title": "Security Expert",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 51,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_22",
+          "order": 22,
+          "title": "Caught Slipping",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 46,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_23",
+          "order": 23,
+          "title": "Heist Planning",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_24",
+          "order": 24,
+          "title": "Company Property",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 53,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Crates lost in the truck chase cannot be recovered and reduce the explosives available in Hidden Charges."
+        },
+        {
+          "id": "chapter_3_mission_25",
+          "order": 25,
+          "title": "Safe Word",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 55,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_26",
+          "order": 26,
+          "title": "The Missing Link",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 54,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Monty's unique pistol in the photo room is easy to miss."
+        },
+        {
+          "id": "chapter_3_mission_27",
+          "order": 27,
+          "title": "Cooties",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 56,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_28",
+          "order": 28,
+          "title": "Hidden Charges",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 58,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Towers left unrigged because of lost crates shorten the heist timer."
+        },
+        {
+          "id": "chapter_3_mission_29",
+          "order": 29,
+          "title": "Bricked Up",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 57,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "The red bag of bricks can only be taken from the first room during the raid."
+        },
+        {
+          "id": "chapter_3_mission_30",
+          "order": 30,
+          "title": "South Leonida Real Estate",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 39,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_31",
+          "order": 31,
+          "title": "The Cartel Heist",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 59,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_mission_32",
+          "order": 32,
+          "title": "Tyrone",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 40,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "vicecitydb_missions"
+          ],
+          "audit_status": "listed_by_91_mission_sources_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "note": "PowerPyx folds this into Here, Kitty Kitty (objective 'Speak with Tyrone'); ViceCityDB, WikiGTAVI and GTA Scoop list it separately. Use story_order_91 for its position."
+        }
+      ],
+      "optional_missions": [
+        {
+          "id": "chapter_3_optional_01",
+          "order": 1,
+          "title": "Get Your Wheels",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_3_optional_02",
+          "order": 2,
+          "title": "Join a Street Race",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_yago_01"
+        },
+        {
+          "id": "chapter_3_optional_03",
+          "order": 3,
+          "title": "Buddy?",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_kyle_03",
+          "chapter_conflict": "The side_kyle strand is tagged Chapter 2."
+        },
+        {
+          "id": "chapter_3_optional_04",
+          "order": 4,
+          "title": "Bumper to Bumper",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_yago_02"
+        },
+        {
+          "id": "chapter_3_optional_05",
+          "order": 5,
+          "title": "Race Against Yago",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_yago_03"
+        },
+        {
+          "id": "chapter_3_optional_06",
+          "order": 6,
+          "title": "Mall Rats",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_billy_03",
+          "chapter_conflict": "The side_billy strand is tagged Chapter 2."
+        },
+        {
+          "id": "chapter_3_optional_07",
+          "order": 7,
+          "title": "Brother To Brother",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_yago_04"
+        }
+      ],
+      "ui_status_default": "not_started",
+      "progress_default_percent": 0,
+      "spoiler_visibility": "show_only_if_user_current_chapter_or_older_unless_user_reveals",
+      "chapter_content_refs": {
+        "missions": [
+          "chapter_3_mission_01",
+          "chapter_3_mission_02",
+          "chapter_3_mission_03",
+          "chapter_3_mission_04",
+          "chapter_3_mission_05",
+          "chapter_3_mission_06",
+          "chapter_3_mission_07",
+          "chapter_3_mission_08",
+          "chapter_3_mission_09",
+          "chapter_3_mission_10",
+          "chapter_3_mission_11",
+          "chapter_3_mission_12",
+          "chapter_3_mission_13",
+          "chapter_3_mission_14",
+          "chapter_3_mission_15",
+          "chapter_3_mission_16",
+          "chapter_3_mission_17",
+          "chapter_3_mission_18",
+          "chapter_3_mission_19",
+          "chapter_3_mission_20",
+          "chapter_3_mission_21",
+          "chapter_3_mission_22",
+          "chapter_3_mission_23",
+          "chapter_3_mission_24",
+          "chapter_3_mission_25",
+          "chapter_3_mission_26",
+          "chapter_3_mission_27",
+          "chapter_3_mission_28",
+          "chapter_3_mission_29",
+          "chapter_3_mission_30",
+          "chapter_3_mission_31",
+          "chapter_3_mission_32"
+        ],
+        "weapons": [
+          "weapon_variant_028",
+          "weapon_variant_129"
+        ],
+        "vehicles": [],
+        "collectibles": [],
+        "locations": [],
+        "easter_eggs": [
+          "egg_little_sam"
+        ]
+      },
+      "chapter_specific_non_mission_unlocks": "not_assigned_without_a_source_that_states_the_unlock_chapter",
+      "source_ids": [
+        "vicecitydb_missions",
+        "powerpyx_walkthrough",
+        "vct_missions"
+      ],
+      "audit_status": "guide_corroborated_not_official_rockstar_mission_export",
+      "chapter_detail_empty_states": {
+        "weapons": null,
+        "vehicles": "No data yet",
+        "collectibles": "No data yet",
+        "locations": "No data yet",
+        "easter_eggs": null
+      }
+    },
+    {
+      "id": "chapter_4",
+      "number": 4,
+      "title": "Vice City, Baby",
+      "main_mission_count_source_method": "ViceCityDB 91-mission list (story_order_91); extra PowerPyx steps typed story_task; optional entries separate",
+      "story_missions_in_91_list": 25,
+      "walkthrough_entries": 34,
+      "missions": [
+        {
+          "id": "chapter_4_mission_01",
+          "order": 1,
+          "title": "Ocean Beach",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 60,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_02",
+          "order": 2,
+          "title": "Another Life",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 61,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_03",
+          "order": 3,
+          "title": "Pool Day",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_04",
+          "order": 4,
+          "title": "Company Cars",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 62,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_05",
+          "order": 5,
+          "title": "Lawyer Up",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 63,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_06",
+          "order": 6,
+          "title": "Heavy Lifting",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 65,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_07",
+          "order": 7,
+          "title": "Party Hard",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 64,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_08",
+          "order": 8,
+          "title": "Pay Abe's Fee",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_09",
+          "order": 9,
+          "title": "Photo/Shoot",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 66,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_10",
+          "order": 10,
+          "title": "Making Gainz",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 67,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "One-time steroid choice in the montage; sources disagree on whether it has a lasting effect."
+        },
+        {
+          "id": "chapter_4_mission_11",
+          "order": 11,
+          "title": "Blood Sweat and Gear",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_12",
+          "order": 12,
+          "title": "Too Much Baggage",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 72,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_13",
+          "order": 13,
+          "title": "Watch It",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 68,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_14",
+          "order": 14,
+          "title": "Amateur Hour",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 70,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_15",
+          "order": 15,
+          "title": "Call Nate",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_16",
+          "order": 16,
+          "title": "Cash Injections",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 69,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_17",
+          "order": 17,
+          "title": "Dirty Work",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 71,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_18",
+          "order": 18,
+          "title": "Nate Will Be in Touch",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_19",
+          "order": 19,
+          "title": "Adventures in Babysitting",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 73,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_20",
+          "order": 20,
+          "title": "Rafa's Kidnapping",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_21",
+          "order": 21,
+          "title": "Fresh Evidence",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 74,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_22",
+          "order": 22,
+          "title": "Child's Play",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 76,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_23",
+          "order": 23,
+          "title": "Power Play",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 75,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "One of Felipe's side jobs is reported to disappear once this mission starts."
+        },
+        {
+          "id": "chapter_4_mission_24",
+          "order": 24,
+          "title": "Close Surveillance",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 78,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_25",
+          "order": 25,
+          "title": "Delivery Method",
+          "type": "main_story",
+          "playable_character": "Jason",
+          "in_91_story_list": true,
+          "story_order_91": 79,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_26",
+          "order": 26,
+          "title": "Team Building",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 80,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_27",
+          "order": 27,
+          "title": "Fully Catered",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 81,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_28",
+          "order": 28,
+          "title": "Heist Plans in Place",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_29",
+          "order": 29,
+          "title": "Headliners",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 77,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_30",
+          "order": 30,
+          "title": "VCIA Takedown",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 82,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Finish timed side jobs and Chapter 4 side tasks first; some close afterwards."
+        },
+        {
+          "id": "chapter_4_mission_31",
+          "order": 31,
+          "title": "Tie Up Loose Ends",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_32",
+          "order": 32,
+          "title": "Call Valentina Back",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_33",
+          "order": 33,
+          "title": "Sunset",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 83,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_mission_34",
+          "order": 34,
+          "title": "Starting From Zero",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 84,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "title_spoiler_sensitive": true
+        }
+      ],
+      "optional_missions": [
+        {
+          "id": "chapter_4_optional_01",
+          "order": 1,
+          "title": "It's A Date!",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_optional_02",
+          "order": 2,
+          "title": "Bad Driver!",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_optional_03",
+          "order": 3,
+          "title": "Attend Eddie Acosta's Party",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_eddie_acosta_01"
+        },
+        {
+          "id": "chapter_4_optional_04",
+          "order": 4,
+          "title": "Dre'Quan's Gift",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_4_optional_05",
+          "order": 5,
+          "title": "This is a Free Call From…",
+          "alt_titles": [
+            "Pick Up Shayna"
+          ],
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_shayna_01"
+        },
+        {
+          "id": "chapter_4_optional_06",
+          "order": 6,
+          "title": "That's Where The Money Is…",
+          "type": "optional",
+          "playable_character": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "duplicate_of": "side_yasmani_06"
+        }
+      ],
+      "ui_status_default": "not_started",
+      "progress_default_percent": 0,
+      "spoiler_visibility": "show_only_if_user_current_chapter_or_older_unless_user_reveals",
+      "chapter_content_refs": {
+        "missions": [
+          "chapter_4_mission_01",
+          "chapter_4_mission_02",
+          "chapter_4_mission_03",
+          "chapter_4_mission_04",
+          "chapter_4_mission_05",
+          "chapter_4_mission_06",
+          "chapter_4_mission_07",
+          "chapter_4_mission_08",
+          "chapter_4_mission_09",
+          "chapter_4_mission_10",
+          "chapter_4_mission_11",
+          "chapter_4_mission_12",
+          "chapter_4_mission_13",
+          "chapter_4_mission_14",
+          "chapter_4_mission_15",
+          "chapter_4_mission_16",
+          "chapter_4_mission_17",
+          "chapter_4_mission_18",
+          "chapter_4_mission_19",
+          "chapter_4_mission_20",
+          "chapter_4_mission_21",
+          "chapter_4_mission_22",
+          "chapter_4_mission_23",
+          "chapter_4_mission_24",
+          "chapter_4_mission_25",
+          "chapter_4_mission_26",
+          "chapter_4_mission_27",
+          "chapter_4_mission_28",
+          "chapter_4_mission_29",
+          "chapter_4_mission_30",
+          "chapter_4_mission_31",
+          "chapter_4_mission_32",
+          "chapter_4_mission_33",
+          "chapter_4_mission_34"
+        ],
+        "weapons": [],
+        "vehicles": [],
+        "collectibles": [],
+        "locations": [],
+        "easter_eggs": []
+      },
+      "chapter_specific_non_mission_unlocks": "not_assigned_without_a_source_that_states_the_unlock_chapter",
+      "source_ids": [
+        "vicecitydb_missions",
+        "powerpyx_walkthrough",
+        "vct_missions"
+      ],
+      "audit_status": "guide_corroborated_not_official_rockstar_mission_export",
+      "chapter_detail_empty_states": {
+        "weapons": "No data yet",
+        "vehicles": "No data yet",
+        "collectibles": "No data yet",
+        "locations": "No data yet",
+        "easter_eggs": "No data yet"
+      }
+    },
+    {
+      "id": "chapter_5",
+      "number": 5,
+      "title": "Top of the World, Ma",
+      "main_mission_count_source_method": "ViceCityDB 91-mission list (story_order_91); extra PowerPyx steps typed story_task; no optional entries listed",
+      "story_missions_in_91_list": 7,
+      "walkthrough_entries": 10,
+      "count_note": "Output Lag's Chapter 5 walkthrough counts 8 missions; ViceCityDB counts 7.",
+      "missions": [
+        {
+          "id": "chapter_5_mission_01",
+          "order": 1,
+          "title": "Bird in the Hand",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 85,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_5_mission_02",
+          "order": 2,
+          "title": "Taking Liberties",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 86,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_5_mission_03",
+          "order": 3,
+          "title": "Doggie Bag",
+          "type": "main_story",
+          "playable_character": "Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 88,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_5_mission_04",
+          "order": 4,
+          "title": "VC Baby",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 87,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "The extra hospital scenes only play if you help Mattia; keep a manual save before the choice to see both."
+        },
+        {
+          "id": "chapter_5_mission_05",
+          "order": 5,
+          "title": "Operation Savage Glory",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 89,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_5_mission_06",
+          "order": 6,
+          "title": "Honest Abe",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_5_mission_07",
+          "order": 7,
+          "title": "Unfinished Business",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter"
+        },
+        {
+          "id": "chapter_5_mission_08",
+          "order": 8,
+          "title": "Pay Abe's Fee",
+          "type": "story_task",
+          "playable_character": null,
+          "in_91_story_list": false,
+          "story_order_91": null,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough"
+          ],
+          "audit_status": "listed_by_walkthrough_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "note": "Separate PowerPyx entry from the Chapter 4 step with the same title."
+        },
+        {
+          "id": "chapter_5_mission_09",
+          "order": 9,
+          "title": "Protective Custody",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 90,
+          "spoiler_level": "story",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "missable_note": "Guides advise moving money from checking into family savings before this mission."
+        },
+        {
+          "id": "chapter_5_mission_10",
+          "order": 10,
+          "title": "The End of the Road",
+          "type": "main_story",
+          "playable_character": "Jason & Lucia",
+          "in_91_story_list": true,
+          "story_order_91": 91,
+          "spoiler_level": "major",
+          "completion_status_default": "not_started",
+          "source_ids": [
+            "powerpyx_walkthrough",
+            "vicecitydb_missions"
+          ],
+          "audit_status": "cross_listed_not_playtested",
+          "spoiler_warning": true,
+          "title_visibility": "visible_after_user_reaches_chapter",
+          "title_spoiler_sensitive": true,
+          "missable_note": "The ending depends on choices and stats across the story; keep a manual save from before this mission."
+        }
+      ],
+      "optional_missions": [],
+      "ui_status_default": "not_started",
+      "progress_default_percent": 0,
+      "spoiler_visibility": "show_only_if_user_current_chapter_or_older_unless_user_reveals",
+      "chapter_content_refs": {
+        "missions": [
+          "chapter_5_mission_01",
+          "chapter_5_mission_02",
+          "chapter_5_mission_03",
+          "chapter_5_mission_04",
+          "chapter_5_mission_05",
+          "chapter_5_mission_06",
+          "chapter_5_mission_07",
+          "chapter_5_mission_08",
+          "chapter_5_mission_09",
+          "chapter_5_mission_10"
+        ],
+        "weapons": [],
+        "vehicles": [],
+        "collectibles": [],
+        "locations": [],
+        "easter_eggs": [
+          "egg_niko_hitman_identity"
+        ]
+      },
+      "chapter_specific_non_mission_unlocks": "not_assigned_without_a_source_that_states_the_unlock_chapter",
+      "source_ids": [
+        "vicecitydb_missions",
+        "powerpyx_walkthrough",
+        "vct_missions"
+      ],
+      "audit_status": "guide_corroborated_not_official_rockstar_mission_export",
+      "chapter_detail_empty_states": {
+        "weapons": "No data yet",
+        "vehicles": "No data yet",
+        "collectibles": "No data yet",
+        "locations": "No data yet",
+        "easter_eggs": null
+      }
+    }
+  ],
+  "chapter_detail_tabs": [
+    "Missions",
+    "Weapons",
+    "Vehicles",
+    "Collectibles",
+    "Locations",
+    "Easter Eggs"
+  ],
+  "chapter_filter_policy": "Assign weapons, vehicles, collectibles, locations and Easter eggs to a chapter only when a source explicitly states the unlock/access chapter. Otherwise leave chapter_hint null.",
+  "spoiler_policy": "Blur future chapter titles and detail by default. Let the user reveal manually. Titles marked title_spoiler_sensitive stay hidden until the user reaches that mission.",
+  "chapter_detail_empty_state_text": "No data yet",
+  "chapter_data_assignment_rule": "Populate a chapter tab only when a source explicitly identifies that item as accessible/unlocked in that chapter. Do not infer chapter availability from map region or story context.",
+  "easter_egg_chapter_hint_rule": "Easter eggs with a numeric chapter_hint may appear in that chapter. Eggs without a chapter_hint remain in the global Discover list only."
+}

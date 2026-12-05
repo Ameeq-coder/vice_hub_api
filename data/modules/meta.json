@@ -1,0 +1,977 @@
+{
+  "metadata": {
+    "app_name": "VICE HUB",
+    "dataset_title": "GTA VI Companion — V1 researched content pack",
+    "schema_version": "1.2.0",
+    "generated_on": "2026-11-29",
+    "last_researched_on": "2026-11-30",
+    "design_reference_file": "vice-hub-v2.html",
+    "intended_client": "Native Android app (Kotlin, XML layouts)",
+    "data_scope": "Source-audited starter dataset for the actual VICE HUB prototype screens. It is not a complete game dump or a fully in-game-tested database.",
+    "content_policy": "Original short summaries and structured factual fields with source links. Large third-party catalogues are not reproduced wholesale.",
+    "platform_status": {
+      "supported_as_listed_by_rockstar": [
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "pc": {
+        "status": "not_listed_on_rockstar_official_gta_vi_page_as_of_2026-11-29",
+        "app_ui": "show as coming later / unavailable; do not label as officially announced"
+      }
+    },
+    "excluded_from_this_dataset": [
+      "all cheat-code content"
+    ],
+    "updated_on": "2026-11-30",
+    "dataset_version": "1.8-vicecitydb-crosscheck",
+    "contains_cheat_codes": false,
+    "crosscheck_sources": [
+      "vicecitydb_missions",
+      "vicecitydb_weapons",
+      "vicecitydb_eggs",
+      "vicecitydb_secrets",
+      "powerpyx_all_weapons",
+      "powerpyx_underwater",
+      "gtabase_relationship",
+      "pcgamer_relationship",
+      "vgc_relationship",
+      "keengamer_relationship",
+      "keengamer_eggs",
+      "gtaboom_tommy"
+    ],
+    "changelog_1_8": [
+      "Missions: in_91_story_list, story_order_91, playable characters and missable notes added from the ViceCityDB 91-mission list; 'Tyrone' added; extra PowerPyx steps typed story_task.",
+      "Optional chapter missions linked to their side-mission records with duplicate_of.",
+      "Weapons: BZI Vatra and Hauners H-AT used as display names; Mossy Mediator prefix conflict flagged; location hints for 11 unique variants; sourced chapter refs for 3.",
+      "Vehicles: model years restored in Muscle and Pickups, which removes false duplicates; 8 Progress-menu slots that PowerPyx lists as unknown added as placeholders so class totals match 277.",
+      "Underwater discoveries: areas checked against PowerPyx; tracking path and tips added.",
+      "Easter eggs: the original 17 cards updated where sources differed and 60 confirmed community finds added (77 cards).",
+      "Relationship guide rebuilt from GTABase, PC Gamer, VGC and KeenGamer.",
+      "Side missions: Wyman strand added from PowerPyx."
+    ]
+  },
+  "verification_legend": {
+    "official_primary": "Published by Rockstar or an official platform source.",
+    "cross_reported": "Reported by at least two relevant independent guides/publications; not necessarily tested by VICE HUB.",
+    "guide_reported": "Found in a specialist guide; VICE HUB has not independently tested it.",
+    "community_reproduced": "A community research index records reproduction/confirmations by players; not Rockstar official confirmation.",
+    "single_source_report": "One relevant guide/publication reports it.",
+    "disputed": "Sources disagree or interpretation is unsettled.",
+    "not_available": "The source material inspected does not provide enough evidence to publish the field.",
+    "unidentified_in_source": "The source lists the slot but has not identified its name."
+  },
+  "sources": [
+    {
+      "id": "rockstar_gta6",
+      "title": "Rockstar Games — Grand Theft Auto VI",
+      "url": "https://www.rockstargames.com/VI",
+      "publisher": "Rockstar Games",
+      "source_type": "official_primary",
+      "supports": [
+        "game_identity",
+        "official_platforms",
+        "official_story_premise"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "Official GTA VI page. At the time checked it lists PlayStation 5 and Xbox Series X|S. No PC platform is listed on this page."
+    },
+    {
+      "id": "rockstar_vc",
+      "title": "Rockstar Games — Grand Theft Auto: Vice City",
+      "url": "https://www.rockstargames.com/games/ViceCity/",
+      "publisher": "Rockstar Games",
+      "source_type": "official_primary",
+      "supports": [
+        "classic_game_identity",
+        "classic_release_date"
+      ],
+      "accessed_on": "2026-11-29",
+      "release_date": "2002-10-27"
+    },
+    {
+      "id": "rockstar_sa",
+      "title": "Rockstar Games — Grand Theft Auto: San Andreas",
+      "url": "https://www.rockstargames.com/games/sanandreas",
+      "publisher": "Rockstar Games",
+      "source_type": "official_primary",
+      "supports": [
+        "classic_game_identity",
+        "classic_release_date"
+      ],
+      "accessed_on": "2026-11-29",
+      "release_date": "2004-10-26"
+    },
+    {
+      "id": "rockstar_gta4",
+      "title": "Rockstar Games — Grand Theft Auto IV",
+      "url": "https://www.rockstargames.com/games/iv",
+      "publisher": "Rockstar Games",
+      "source_type": "official_primary",
+      "supports": [
+        "classic_game_identity",
+        "classic_release_date",
+        "niko_bellic_character"
+      ],
+      "accessed_on": "2026-11-29",
+      "release_date": "2008-04-29"
+    },
+    {
+      "id": "rockstar_gta5",
+      "title": "Rockstar Newswire — Grand Theft Auto V is Coming 9/17/2013",
+      "url": "https://www.rockstargames.com/newswire/article/ak14o88385oo81/grand-theft-auto-v-is-coming-9172013.html",
+      "publisher": "Rockstar Games",
+      "source_type": "official_primary",
+      "supports": [
+        "gta_v_original_release_date"
+      ],
+      "accessed_on": "2026-11-29",
+      "release_date": "2013-09-17"
+    },
+    {
+      "id": "vct_missions",
+      "title": "VICE CITY TRACKER — GTA 6 Mission List",
+      "url": "https://www.vicecitytracker.com/missions",
+      "publisher": "VICE CITY TRACKER",
+      "source_type": "specialist_guide",
+      "supports": [
+        "chapter_names",
+        "91_main_mission_titles",
+        "optional_chapter_missions",
+        "character_specific_mission_tags",
+        "side_mission_strands"
+      ],
+      "accessed_on": "2026-11-29",
+      "last_cross_checked_by_publisher": "2026-11-24",
+      "notes": "Uses a 91-main-mission count across five chapters. Optional missions are separated. This is the selected UI count methodology, not a Rockstar-published official total."
+    },
+    {
+      "id": "vicecitydb_missions",
+      "title": "ViceCityDB — GTA 6 Missions: All 91 in Order",
+      "url": "https://vicecitydb.org/missions",
+      "publisher": "ViceCityDB",
+      "source_type": "community_research_index",
+      "supports": [
+        "91_story_missions_in_order",
+        "playable_character_per_mission",
+        "missable_notes",
+        "tyrone_mission"
+      ],
+      "accessed_on": "2026-11-30",
+      "last_updated": "2026-11-29",
+      "notes": "Aggregates Dexerto, PC Gamer, GAMES.GG, GTABase, IGN, Eurogamer, VGC and others; marks 26 missions with missables and hides three spoiler titles."
+    },
+    {
+      "id": "powerpyx_walkthrough",
+      "title": "PowerPyx — GTA 6 Full Walkthrough / All Missions",
+      "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+      "publisher": "PowerPyx",
+      "source_type": "specialist_walkthrough",
+      "supports": [
+        "mission_walkthrough_reference",
+        "mission_order_cross_check"
+      ],
+      "accessed_on": "2026-11-30",
+      "notes": "119 walkthrough entries; splits some objectives into their own entries, which this dataset types as story_task."
+    },
+    {
+      "id": "gtabase_map",
+      "title": "GTABase — GTA 6 Interactive Map",
+      "url": "https://www.gtabase.com/gta-6/map/",
+      "publisher": "GTABase",
+      "source_type": "specialist_database",
+      "supports": [
+        "interactive_map_reference",
+        "map_categories",
+        "map_location_discovery"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "A third-party interactive map. Its location catalogue is not reproduced in bulk in this file."
+    },
+    {
+      "id": "leonidacrews_map",
+      "title": "Leonida Crews — Map of Leonida (place names and grid references)",
+      "url": "https://www.leonidacrews.com/map",
+      "publisher": "Leonida Crews",
+      "source_type": "community_map_index_based_on_official_poster",
+      "supports": [
+        "six_named_map_regions",
+        "five_counties",
+        "150_named_places",
+        "rockstar_poster_grid_references"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "Community-maintained name/grid index based on Rockstar's released Leonida map poster. Grid squares are poster references, not latitude/longitude. The site says collectible pins are not included unless confirmed."
+    },
+    {
+      "id": "gtabase_weapons",
+      "title": "GTABase — GTA 6 Weapons Database",
+      "url": "https://www.gtabase.com/gta-6/weapons/",
+      "publisher": "GTABase",
+      "source_type": "specialist_database",
+      "supports": [
+        "weapon_count_observation",
+        "weapon_names_and_classes_sample"
+      ],
+      "accessed_on": "2026-11-29",
+      "reported_entry_count": 207,
+      "notes": "GTABase reports 207 entries in November 2026. Its page expressly prohibits copying, scraping or republishing all or a substantial part of its database."
+    },
+    {
+      "id": "vicecitydb_weapons",
+      "title": "ViceCityDB — GTA 6 Weapons",
+      "url": "https://vicecitydb.org/weapons",
+      "publisher": "ViceCityDB",
+      "source_type": "community_research_index",
+      "supports": [
+        "weapon_spelling_cross_check",
+        "weapon_count_observation"
+      ],
+      "accessed_on": "2026-11-30",
+      "reported_entry_count": 95,
+      "notes": "Used for the BZI Vatra and Hauners H-AT spellings."
+    },
+    {
+      "id": "powerpyx_progress",
+      "title": "PowerPyx — GTA 6 Collectible Guide / Progress Database",
+      "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+      "publisher": "PowerPyx",
+      "source_type": "specialist_progress_database",
+      "supports": [
+        "196_weapon_and_variant_catalogue_count_observation",
+        "progress_database_categories"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "Used only for a provider count observation and progress-category context; the JSON does not reproduce its full database."
+    },
+    {
+      "id": "powerpyx_100",
+      "title": "PowerPyx — GTA 6 100% Completion Checklist",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "publisher": "PowerPyx",
+      "source_type": "specialist_completion_guide",
+      "supports": [
+        "100_percent_completion_targets",
+        "collectible_totals_and_requirements",
+        "completion_progress_categories"
+      ],
+      "accessed_on": "2026-11-29",
+      "published_on": "2026-11-18",
+      "notes": "Provides totals and completion thresholds. These are guide-reported requirements, not an official Rockstar data export."
+    },
+    {
+      "id": "powerpyx_underwater",
+      "title": "PowerPyx — GTA 6 All Underwater Discoveries Locations",
+      "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+      "publisher": "PowerPyx",
+      "source_type": "specialist_collectible_guide",
+      "supports": [
+        "33_underwater_discovery_names_and_areas",
+        "progress_menu_path",
+        "scuba_and_metal_detector_tips"
+      ],
+      "accessed_on": "2026-11-30",
+      "published_on": "2026-11-25"
+    },
+    {
+      "id": "powerpyx_murals",
+      "title": "PowerPyx — GTA 6 All 1010 Mural Locations",
+      "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+      "publisher": "PowerPyx",
+      "source_type": "specialist_collectible_guide",
+      "supports": [
+        "five_1010_murals",
+        "mural_unlock_and_reward_guide"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "The guide says the mural set is a bonus collectible and is not required for 100% completion."
+    },
+    {
+      "id": "gtabase_vehicles",
+      "title": "GTABase — GTA 6 Vehicles Database",
+      "url": "https://www.gtabase.com/gta-6/vehicles/",
+      "publisher": "GTABase",
+      "source_type": "specialist_database",
+      "supports": [
+        "vehicle_count_observation",
+        "vehicle_names_and_classes_sample"
+      ],
+      "accessed_on": "2026-11-29",
+      "reported_entry_count": 599,
+      "reported_standout_variants": 281,
+      "notes": "GTABase reports 599 total database entries including standout variants. The database page prohibits copying/scraping or republishing all or a substantial part, so only representative examples and aggregate count notes are included."
+    },
+    {
+      "id": "gtabase_relationship",
+      "title": "GTABase — GTA 6 Jason and Lucia Relationship System Explained",
+      "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+      "publisher": "GTABase",
+      "source_type": "specialist_guide",
+      "supports": [
+        "relationship_levels",
+        "relationship_actions",
+        "relationship_level_check_method",
+        "level_two_name_variant",
+        "breakup_claim"
+      ],
+      "accessed_on": "2026-11-30",
+      "last_updated": "2026-11-24"
+    },
+    {
+      "id": "pcgamer_relationship",
+      "title": "PC Gamer — GTA 6 Romance Guide: Jason and Lucia's Relationship",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
+      "publisher": "PC Gamer",
+      "source_type": "games_press_guide",
+      "supports": [
+        "relationship_levels",
+        "relationship_positive_actions",
+        "relationship_negative_actions",
+        "relationship_effect_uncertainty",
+        "level_two_name_variant",
+        "play_both_characters"
+      ],
+      "accessed_on": "2026-11-30",
+      "published_on": "2026-11-18",
+      "notes": "Author reports personal playthrough observations; the guide explicitly says weak-relationship effects were not tested."
+    },
+    {
+      "id": "vgc_relationship",
+      "title": "VGC — GTA 6 Jason & Lucia Relationship Levels Explained",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+      "publisher": "Video Games Chronicle",
+      "source_type": "games_press_guide",
+      "supports": [
+        "relationship_levels",
+        "level_two_name_variant",
+        "neglect_effect"
+      ],
+      "accessed_on": "2026-11-30",
+      "published_on": "2026-11-19"
+    },
+    {
+      "id": "keengamer_relationship",
+      "title": "KeenGamer — GTA 6 Relationship Guide: How to Raise Jason and Lucia's Bond",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/",
+      "publisher": "KeenGamer",
+      "source_type": "specialist_guide",
+      "supports": [
+        "relationship_levels",
+        "level_two_name_variant",
+        "open_world_time_actions",
+        "no_permanent_breakup_claim"
+      ],
+      "accessed_on": "2026-11-30",
+      "published_on": "2026-11-19"
+    },
+    {
+      "id": "gtaboom_tommy",
+      "title": "GTA BOOM — How to Get Tommy Vercetti's Shirt and Bike in GTA 6",
+      "url": "https://www.gtaboom.com/how-to-get-tommy-vercettis-shirt-and-bike-in-gta-6-3313/",
+      "publisher": "GTA BOOM",
+      "source_type": "specialist_walkthrough",
+      "supports": [
+        "tommy_malibu_portal_easter_egg",
+        "lpl_substation_sequence",
+        "reward_report"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "Detailed guide with in-game screenshots. Gives the Badger R&D Radio Tower start, the LIFEISPASSINGMEBY substation order, the U-235 REACTOR2 19-06 text, the reset-on-fast-travel warning and the Angel motorcycle name."
+    },
+    {
+      "id": "vice_tommy",
+      "title": "VICE — How to Unlock Tommy Vercetti's Shirt in GTA 6",
+      "url": "https://www.vice.com/en/article/gta-6-tommy-vercetti-shirt-vice-city-easter-egg/",
+      "publisher": "VICE",
+      "source_type": "games_culture_reporting",
+      "supports": [
+        "tommy_malibu_portal_easter_egg",
+        "substation_sequence",
+        "retro_malibu_experience"
+      ],
+      "accessed_on": "2026-11-29"
+    },
+    {
+      "id": "vgc_tommy",
+      "title": "Video Games Chronicle — GTA 6 Tommy Vercetti Easter Egg",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+      "publisher": "Video Games Chronicle",
+      "source_type": "games_press_reporting",
+      "supports": [
+        "tommy_malibu_portal_cross_report"
+      ],
+      "accessed_on": "2026-11-29",
+      "published_on": "2026-11-24",
+      "notes": "Direct walkthrough of the 12-substation retro Vice City Easter egg and the reported Tommy-themed shirt/motorcycle reward."
+    },
+    {
+      "id": "vicecitydb_eggs",
+      "title": "ViceCityDB — GTA 6 Easter Eggs: 77 Secrets & References",
+      "url": "https://vicecitydb.org/easter-eggs",
+      "publisher": "ViceCityDB",
+      "source_type": "community_research_index",
+      "supports": [
+        "community_reproduced_easter_egg_status",
+        "confirmation_counts",
+        "dolores_snake",
+        "domestobot",
+        "fatal_incursion_plaque",
+        "niko_hitman_ambiguity",
+        "other_references"
+      ],
+      "accessed_on": "2026-11-30",
+      "last_updated": "2026-11-29",
+      "notes": "40 easter eggs and 37 references. Its editorial policy defines Confirmed as reproduced by other players. That is community confirmation, not Rockstar confirmation."
+    },
+    {
+      "id": "vicecitydb_secrets",
+      "title": "ViceCityDB — GTA 6 Secrets: 38 Mysteries, Glitches & Records",
+      "url": "https://vicecitydb.org/secrets",
+      "publisher": "ViceCityDB",
+      "source_type": "community_research_index",
+      "supports": [
+        "mysteries",
+        "secret_quests",
+        "unique_weapon_locations",
+        "confirmation_counts"
+      ],
+      "accessed_on": "2026-11-30",
+      "last_updated": "2026-11-29",
+      "notes": "29 mysteries, 6 glitches and 3 records. Glitches and records are not carried in this dataset."
+    },
+    {
+      "id": "vct_ocean_view",
+      "title": "VICE CITY TRACKER — Ocean View Hotel Location Guide",
+      "url": "https://www.vicecitytracker.com/landmarks/ocean-view-hotel",
+      "publisher": "VICE CITY TRACKER",
+      "source_type": "specialist_location_guide",
+      "supports": [
+        "ocean_view_hotel_location",
+        "ocean_view_trophy_activity",
+        "map_grid_reference"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "The site says the rooftop bar hosts the In The Beginning… trophy activity and notes that location positions are based on its community map."
+    },
+    {
+      "id": "mobalytics_ocean_view",
+      "title": "Mobalytics — In The Beginning Trophy Walkthrough",
+      "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-in-the-beginning-trophy",
+      "publisher": "Mobalytics",
+      "source_type": "specialist_trophy_guide",
+      "supports": [
+        "ocean_view_hotel_rooftop_trophy_steps"
+      ],
+      "accessed_on": "2026-11-29",
+      "published_on": "2026-11-22"
+    },
+    {
+      "id": "gta6house_vercetti",
+      "title": "GTA6.house — How to Find the Vercetti Estate in GTA 6",
+      "url": "https://gta6.house/guides/gta-6-vercetti-estate-starfish-island-location",
+      "publisher": "GTA6.house",
+      "source_type": "specialist_location_guide",
+      "supports": [
+        "vercetti_estate_star_fish_island_exterior_report",
+        "locked_interior_report"
+      ],
+      "accessed_on": "2026-11-29",
+      "published_on": "2026-11-22",
+      "notes": "The publisher labels this as reported, not Rockstar-confirmed. It says the grounds can be visited but doors are locked."
+    },
+    {
+      "id": "vgc_ghost_ship",
+      "title": "VGC — GTA 6 Cursed Knife and Ghost Ship Easter Egg Walkthrough",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/",
+      "publisher": "Video Games Chronicle",
+      "source_type": "games_press_walkthrough",
+      "supports": [
+        "little_hardin_lighthouse_ghost_encounter",
+        "cursed_knife_location",
+        "ghost_ship_sighting"
+      ],
+      "accessed_on": "2026-11-29",
+      "published_on": "2026-11-27"
+    },
+    {
+      "id": "vgc_brainwashing",
+      "title": "VGC — GTA 6 Brainwashing Questline Walkthrough",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/",
+      "publisher": "Video Games Chronicle",
+      "source_type": "games_press_walkthrough",
+      "supports": [
+        "presidents_bunker_brainwashing_puzzle",
+        "permanent_focus_reward",
+        "secret_quest"
+      ],
+      "accessed_on": "2026-11-29",
+      "published_on": "2026-11-28"
+    },
+    {
+      "id": "allthings_past_games",
+      "title": "AllThingsHow — GTA 6 Easter Eggs That Reference Past GTA Games",
+      "url": "https://allthings.how/gta-6-easter-eggs-past-games/",
+      "publisher": "AllThingsHow",
+      "source_type": "specialist_guide",
+      "supports": [
+        "past_game_references",
+        "wind_chimes_ringtone_report",
+        "madd_dogg_news_app_report",
+        "niko_hitman_interpretation"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "Used as a report of player-facing references; not treated as official confirmation of authorial intent."
+    },
+    {
+      "id": "powerpyx_all_weapons",
+      "title": "PowerPyx — GTA 6 All Weapons",
+      "url": "https://www.powerpyx.com/gta-6-all-weapons",
+      "publisher": "PowerPyx",
+      "source_type": "specialist_weapon_checklist",
+      "supports": [
+        "53_guns",
+        "9_melee",
+        "4_explosives",
+        "130_unique_variants",
+        "196_progress_database_count"
+      ],
+      "accessed_on": "2026-11-29",
+      "published_on": "2026-11-26",
+      "notes": "Used for the 66 standard weapon titles and the 196 Progress Database grouping. PowerPyx states 50 of 66 standard weapons are needed for 100% completion."
+    },
+    {
+      "id": "wikigtavi_unique_variants",
+      "title": "WikiGTAVI — GTA 6 Unique Weapon Variants",
+      "url": "https://www.wikigtavi.com/weapons/unique-variants",
+      "publisher": "WikiGTAVI",
+      "source_type": "specialist_unique_variant_index",
+      "supports": [
+        "130_named_unique_weapon_variants",
+        "variant_to_base_weapon_relationship",
+        "variant_categories"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "Used for variant display names, categories and parent/base weapon relationships. Records are source-listed, not independently playtested by VICE HUB."
+    },
+    {
+      "id": "leonida_waypoint_weapons",
+      "title": "Leonida Waypoint — GTA VI Weapons Index",
+      "url": "https://leonidawaypoint.com/database/weapons",
+      "publisher": "Leonida Waypoint",
+      "source_type": "cross_referenced_weapon_index",
+      "supports": [
+        "alternate_weapon_count",
+        "source_disagreement_and_verification_method"
+      ],
+      "accessed_on": "2026-11-29",
+      "last_verified": "2026-11-24",
+      "notes": "Shows count differences and distinguishes cross-checked entries from single-source entries."
+    },
+    {
+      "id": "gtascoop_vehicles",
+      "title": "GTA Scoop — GTA 6 Vehicles Database",
+      "url": "https://gtascoop.com/wiki/vehicles/",
+      "publisher": "GTA Scoop",
+      "source_type": "specialist_vehicle_database",
+      "supports": [
+        "368_named_vehicle_index",
+        "349_confirmed_and_19_leak_status_observation",
+        "vehicle_classes"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "Count includes database entries classified by the publisher as confirmed or leak. Its total is not the same as the game Progress Database."
+    },
+    {
+      "id": "gtascoop_standouts",
+      "title": "GTA Scoop — GTA 6 Standout Vehicles",
+      "url": "https://gtascoop.com/wiki/vehicles/standouts/",
+      "publisher": "GTA Scoop",
+      "source_type": "specialist_standout_vehicle_database",
+      "supports": [
+        "standout_vehicle_sets_and_counts"
+      ],
+      "accessed_on": "2026-11-29",
+      "notes": "Current page reports 271 standout vehicles in 25 sets; other providers report different totals."
+    },
+    {
+      "id": "gtarookie_vehicles",
+      "title": "GTA Rookie — GTA 6 Vehicles: All 218 With Stats",
+      "url": "https://gtarookie.com/gta-6/vehicles/",
+      "publisher": "GTA Rookie",
+      "source_type": "in_game_scan_vehicle_log",
+      "supports": [
+        "218_scanned_vehicle_records",
+        "in_game_vehicle_stat_capture_method"
+      ],
+      "accessed_on": "2026-11-29",
+      "last_updated": "2026-11-28",
+      "notes": "The publisher says its records come from in-game WAiNK app scans and reports 218 of 476 vehicle slots logged at the time; not a complete catalogue."
+    },
+    {
+      "id": "gta6bible_vehicles",
+      "title": "GTA6Bible — Vehicles Database",
+      "url": "https://gta6bible.com/vehicles/",
+      "publisher": "GTA6Bible",
+      "source_type": "specialist_vehicle_database",
+      "supports": [
+        "576_total_filter_count",
+        "281_standout_count",
+        "277_base_scan_target",
+        "vehicle_classes_and_manufacturers"
+      ],
+      "accessed_on": "2026-11-29",
+      "last_updated": "2026-11-26",
+      "notes": "Page count/filter totals differ from other catalogues; use as a separate provider observation, not an official Rockstar total."
+    },
+    {
+      "id": "wikigtavi_weapon_categories",
+      "title": "GTA 6 guns by category (WikiGTAVI)",
+      "url": "https://www.wikigtavi.com/weapons/guns",
+      "publisher": "WikiGTAVI",
+      "accessed_on": "2026-11-29"
+    },
+    {
+      "id": "powerpyx_vehicles_muscle",
+      "title": "GTA 6 Muscle list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-muscle-cars/",
+      "accessed_on": "2026-11-30",
+      "notes": "26 entries in Progress-menu order; several names carry model years."
+    },
+    {
+      "id": "powerpyx_vehicles_pickups",
+      "title": "GTA 6 Pickups list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-pickups-pickup-trucks/",
+      "accessed_on": "2026-11-30",
+      "notes": "17 entries; includes both Vapid Reclaimer and ’70 Vapid Reclaimer."
+    },
+    {
+      "id": "powerpyx_vehicles_supercars",
+      "title": "GTA 6 Supercars list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-supercars/"
+    },
+    {
+      "id": "powerpyx_vehicles_aircraft",
+      "title": "GTA 6 Aircraft list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-aircraft/"
+    },
+    {
+      "id": "powerpyx_vehicles_trucks",
+      "title": "GTA 6 Trucks list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-service-trucks/"
+    },
+    {
+      "id": "powerpyx_vehicles_industrial",
+      "title": "GTA 6 Industrial list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-industrial-vehicles/"
+    },
+    {
+      "id": "powerpyx_side_missions",
+      "title": "GTA 6 side missions (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+      "accessed_on": "2026-11-30",
+      "notes": "Wyman's Find Cars for Wyman added to the PowerPyx list by 2026-11-30."
+    },
+    {
+      "id": "powerpyx_vehicles_coupes",
+      "title": "GTA 6 Coupes list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-coupes/"
+    },
+    {
+      "id": "powerpyx_vehicles_offroad",
+      "title": "GTA 6 Off-Road list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-off-road-vehicles/"
+    },
+    {
+      "id": "powerpyx_vehicles_sedans",
+      "title": "GTA 6 Sedans list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-sedans/"
+    },
+    {
+      "id": "powerpyx_vehicles_sports",
+      "title": "GTA 6 Sports list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-sports-cars/",
+      "accessed_on": "2026-11-30",
+      "notes": "13 slots; slot 13 shown as unknown."
+    },
+    {
+      "id": "powerpyx_vehicles_suvs",
+      "title": "GTA 6 SUVs list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-suvs/",
+      "accessed_on": "2026-11-30",
+      "notes": "23 slots; slot 23 shown as unknown."
+    },
+    {
+      "id": "powerpyx_vehicles_vans",
+      "title": "GTA 6 Vans list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-vans/"
+    },
+    {
+      "id": "powerpyx_vehicles_bikes",
+      "title": "GTA 6 Bikes list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+    },
+    {
+      "id": "powerpyx_vehicles_watercraft",
+      "title": "GTA 6 Watercraft list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+      "accessed_on": "2026-11-30",
+      "notes": "28 slots; slot 7 shown as unknown."
+    },
+    {
+      "id": "powerpyx_vehicles_utility",
+      "title": "GTA 6 Utility list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-utility-vehicles/",
+      "accessed_on": "2026-11-30",
+      "notes": "9 slots; slot 4 shown as unknown."
+    },
+    {
+      "id": "powerpyx_vehicles_emergency",
+      "title": "GTA 6 Emergency list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-emergency-vehicles/",
+      "accessed_on": "2026-11-30",
+      "notes": "7 slots; slot 2 shown as unknown."
+    },
+    {
+      "id": "powerpyx_vehicles_military",
+      "title": "GTA 6 Military list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-military-vehicles/",
+      "accessed_on": "2026-11-30",
+      "notes": "8 slots; slots 7 and 8 shown as unknown."
+    },
+    {
+      "id": "powerpyx_vehicles_transport",
+      "title": "GTA 6 Transport list (PowerPyx)",
+      "url": "https://www.powerpyx.com/gta-6-all-transport-vehicles/",
+      "accessed_on": "2026-11-30",
+      "notes": "6 slots; slot 1 shown as unknown."
+    },
+    {
+      "id": "keengamer_eggs",
+      "title": "GTA series easter eggs in GTA 6 (KeenGamer)",
+      "url": "https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/",
+      "accessed_on": "2026-11-29"
+    },
+    {
+      "id": "allgtaworld_vc",
+      "title": "GTA 6 Vice City references (AllGTAWorld)",
+      "url": "https://allgtaworld.com/guides/gta-6-vice-city-references"
+    }
+  ],
+  "audit_report": {
+    "audit_date": "2026-11-30",
+    "previous_audit_date": "2026-11-29",
+    "overall_status": "researched_source_audited_starter_dataset_not_fully_in_game_verified",
+    "record_counts": {
+      "chapters": 5,
+      "main_missions": 120,
+      "story_missions_in_91_list": 91,
+      "story_task_entries": 29,
+      "optional_chapter_missions": 31,
+      "completion_requirements": 34,
+      "underwater_discoveries": 33,
+      "1010_murals": 5,
+      "named_map_places": 150,
+      "easter_egg_and_reference_cards": 77,
+      "nostalgia_locations": 6,
+      "timeline_games": 5,
+      "weapon_records": 196,
+      "vehicle_records": 277,
+      "vehicle_named_records": 269,
+      "vehicle_unidentified_slots": 8,
+      "side_mission_strands": 24,
+      "side_missions": 68
+    },
+    "source_domains_used": [
+      "allgtaworld.com",
+      "allthings.how",
+      "gta6.house",
+      "gta6bible.com",
+      "gtabase.com",
+      "gtaboom.com",
+      "gtarookie.com",
+      "gtascoop.com",
+      "keengamer.com",
+      "leonidacrews.com",
+      "leonidawaypoint.com",
+      "mobalytics.gg",
+      "pcgamer.com",
+      "powerpyx.com",
+      "rockstargames.com",
+      "vice.com",
+      "vicecitydb.org",
+      "vicecitytracker.com",
+      "videogameschronicle.com",
+      "wikigtavi.com"
+    ],
+    "verified_findings": [
+      {
+        "topic": "platforms",
+        "result": "Rockstar's GTA VI page lists PS5 and Xbox Series X|S; PC is not listed as of audit date.",
+        "level": "official_primary",
+        "source_ids": [
+          "rockstar_gta6"
+        ]
+      },
+      {
+        "topic": "missions",
+        "result": "ViceCityDB lists 91 story missions with playable character and missable notes. The PowerPyx walkthrough has 119 entries; adding Tyrone (listed separately by ViceCityDB) gives 120 records, of which 29 are walkthrough steps outside the 91 list. Output Lag counts 8 Chapter 5 missions against ViceCityDB's 7.",
+        "level": "multi_source_with_count_method_differences",
+        "source_ids": [
+          "vicecitydb_missions",
+          "powerpyx_walkthrough"
+        ]
+      },
+      {
+        "topic": "weapons",
+        "result": "196 weapon records included using the PowerPyx grouping; GTABase, Leonida Waypoint and ViceCityDB report other totals. BZI Vatra and Hauners H-AT are used as display names; PowerPyx spellings kept as alt names.",
+        "level": "provider_count_discrepancy",
+        "source_ids": [
+          "powerpyx_all_weapons",
+          "gtabase_weapons",
+          "leonida_waypoint_weapons",
+          "vicecitydb_weapons"
+        ]
+      },
+      {
+        "topic": "vehicles",
+        "result": "PowerPyx class pages list 277 base-model slots; 8 are shown as unknown. Muscle and Pickup names now carry model years, which removes the false duplicates (Coquette, Stanier, Dominator, Reclaimer). GTABase reports 599 entries including standouts; keep provider counting methods separate.",
+        "level": "guide_listed",
+        "source_ids": [
+          "powerpyx_vehicles_muscle",
+          "powerpyx_vehicles_pickups",
+          "powerpyx_vehicles_sports",
+          "powerpyx_vehicles_suvs",
+          "powerpyx_vehicles_watercraft",
+          "powerpyx_vehicles_utility",
+          "powerpyx_vehicles_emergency",
+          "powerpyx_vehicles_military",
+          "powerpyx_vehicles_transport",
+          "gtabase_vehicles"
+        ]
+      },
+      {
+        "topic": "underwater_discoveries",
+        "result": "Names and areas match the PowerPyx page: #1–29 Mariana County, #30–31 Kelly County, #32 Vice-Dale County, #33 Leonard County.",
+        "level": "guide_listed",
+        "source_ids": [
+          "powerpyx_underwater"
+        ]
+      },
+      {
+        "topic": "completion_tracker",
+        "result": "PowerPyx checklist thresholds are separated from total catalogue counts. Examples: 15/18 meditation sessions, 100/125 flamingos, 33/33 underwater discoveries, 200/277 base vehicles, 50/66 standard-issue weapons, 100/255 animals.",
+        "level": "specialist_completion_guide",
+        "source_ids": [
+          "powerpyx_100"
+        ]
+      },
+      {
+        "topic": "map",
+        "result": "150 named places are indexed: six regions, five counties, 27 towns, 19 neighbourhoods, 32 landmarks, 31 islands/keys, 13 parks/lakes and 17 bays/sounds. Grid squares are not GPS coordinates.",
+        "level": "community_map_index_based_on_rockstar_poster",
+        "source_ids": [
+          "leonidacrews_map"
+        ]
+      },
+      {
+        "topic": "relationship",
+        "result": "Four levels are supported by all four guides. Level 2 is Not So Hot (GTABase, KeenGamer) or Partners in Crime (PC Gamer, VGC). Breakup and ending effects are disputed: GTABase says a breakup is possible; KeenGamer says not for good; PC Gamer did not test.",
+        "level": "multi_guide_with_discrepancies",
+        "source_ids": [
+          "gtabase_relationship",
+          "pcgamer_relationship",
+          "vgc_relationship",
+          "keengamer_relationship"
+        ]
+      },
+      {
+        "topic": "tommy_portal",
+        "result": "The LIFEISPASSINGMEBY substation puzzle and Club Malibu portal are covered by multiple guides and ViceCityDB (4 confirmations). The earlier Chapter 3 hint had no source and was removed. GTA BOOM names the motorcycle Angel; not hard-coded as fact.",
+        "level": "cross_reported_community_reproduced",
+        "source_ids": [
+          "gtaboom_tommy",
+          "vice_tommy",
+          "vgc_tommy",
+          "vicecitydb_eggs"
+        ]
+      },
+      {
+        "topic": "easter_eggs",
+        "result": "77 cards: the 17 originals updated where sources differed, plus 60 confirmed finds from the ViceCityDB easter-egg and secrets indexes. Unconfirmed single-player finds were left out.",
+        "level": "community_reproduced",
+        "source_ids": [
+          "vicecitydb_eggs",
+          "vicecitydb_secrets"
+        ]
+      },
+      {
+        "topic": "ocean_view_hotel",
+        "result": "The Ocean View Hotel location and rooftop In The Beginning… trophy activity are described by multiple guides.",
+        "level": "cross_reported",
+        "source_ids": [
+          "vct_ocean_view",
+          "mobalytics_ocean_view"
+        ]
+      },
+      {
+        "topic": "vercetti_estate",
+        "result": "Specialist guide reports an exterior callback on Starfish Island and locked interior; Rockstar has not confirmed the identification in the inspected guide.",
+        "level": "reported_not_officially_confirmed",
+        "source_ids": [
+          "gta6house_vercetti",
+          "vicecitydb_eggs"
+        ]
+      }
+    ],
+    "known_gaps": [
+      "The map contains named place grid references only; GPS coordinates, geospatial polygons and map tiles are not included.",
+      "Underwater discoveries and 1010 mural lists have guide-reported names but no GPS coordinates in this JSON.",
+      "8 base-model vehicle slots are unnamed in every source checked; standout vehicles are not imported.",
+      "Jason/Lucia relationship: level-2 name, breakup and ending effects remain disputed.",
+      "Melee weapon naming differs between PowerPyx and GTABase/ViceCityDB; check in game.",
+      "Wortham Mossy Mediator has a maker prefix that conflicts with its Hawk & Little parent; check in game.",
+      "Chapter 5 mission count is 7 (ViceCityDB) or 8 (Output Lag).",
+      "Weapons, vehicles and missions are source-listed, not playtested by VICE HUB.",
+      "Vehicle, collectible and location chapter refs are still empty.",
+      "V1 HTML still needs dedicated Relationship Guide, Interactive Map and Completion Tracker screens."
+    ],
+    "legal_and_editorial_notes": [
+      "Do not scrape or republish all/substantial GTABase weapon or vehicle catalogue records; use the source links and original summaries.",
+      "Use original descriptions and obtain licensed game artwork/screenshots before publishing.",
+      "Do not display unconfirmed community interpretations as official lore.",
+      "Each content item should retain its source_ids and a last_reviewed date in the production CMS."
+    ],
+    "catalogue_update_2026_11_29": {
+      "corrected_on": "2026-11-30",
+      "weapons": {
+        "included": 196,
+        "composition": {
+          "standard_guns": 53,
+          "melee": 9,
+          "explosives": 4,
+          "unique_variants": 130
+        },
+        "basis": "PowerPyx Progress Database grouping plus WikiGTAVI named variant index",
+        "status": "complete_for_that_counting_method_not_independently_playtested"
+      },
+      "vehicles": {
+        "included": 277,
+        "named": 269,
+        "unidentified_placeholders": 8,
+        "status": "base_models_complete_per_powerpyx_slots",
+        "note": "The earlier 'included: 0' entry was wrong; base-model records were present."
+      },
+      "chapter_refs": {
+        "weapons": 3,
+        "vehicles": 0,
+        "collectibles": 0,
+        "locations": 0,
+        "easter_eggs": "only chapter_hint matches populated",
+        "empty_state": "No data yet"
+      },
+      "map": {
+        "coordinate_type": "poster_grid_square",
+        "gps_coordinates_included": false
+      }
+    }
+  }
+}
