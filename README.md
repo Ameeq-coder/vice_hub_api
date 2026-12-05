@@ -80,17 +80,25 @@ GET /api/search?q=Lucia
 
 ```
 vicehub-api/
-├── data/
-│   ├── source/vicehub.json        # original dataset (copy)
-│   ├── modules/*.json             # 9 divided domain modules
-│   └── versions/manifest.json     # version + per-module sha256 manifest
-├── server/server.js               # zero-dependency REST API
-├── client/
-│   ├── index.html                 # offline-first UI
+├── api/
+│   └── index.js              # Vercel serverless function (handles /api/*)
+├── public/                   # Static client (served by Vercel)
+│   ├── index.html
 │   ├── style.css
-│   ├── app.js                     # IndexedDB cache + sync client
-│   └── ui.js                      # DOM controller
-├── split-data.js                  # data splitter
+│   ├── app.js
+│   └── ui.js
+├── server/
+│   └── server.js             # Local dev server (Node built-in http)
+├── data/
+│   ├── source/vicehub.json   # original dataset
+│   ├── modules/*.json        # 9 divided domain modules
+│   └── versions/manifest.json
+├── vercel.json               # Vercel configuration
+├── package.json              # npm scripts + vercel config
+├── split-data.js             # data splitter
+├── verify-data.js            # data integrity verifier
+├── verify-endpoints.js       # endpoint health checker
+├── API_DOCUMENTATION.md      # full API reference
 └── README.md
 ```
 
@@ -99,3 +107,45 @@ vicehub-api/
 - The API uses only Node built-in modules (`http`, `fs`, `path`, `crypto`), so there are no `node_modules` and nothing to install — ideal for offline/air-gapped deployment.
 - CORS is enabled (`Access-Control-Allow-Origin: *`) so the client can run from any origin/file.
 - Dataset version (from `vicehub.json` metadata): `1.8-vicecitydb-crosscheck`
+
+## Deploy on Vercel
+
+### Option A: Vercel Dashboard (recommended)
+
+1. Push this project to a GitHub repository.
+2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import your repo.
+3. Vercel auto-detects `@vercel/node` from `api/index.js` and `vercel.json`.
+4. Click **Deploy**. Your API will be live at `https://your-project.vercel.app`.
+
+### Option B: Vercel CLI
+
+```bash
+# Install Vercel CLI
+npm install -g vercel
+
+# Login
+vercel login
+
+# Deploy
+vercel
+
+# For production
+vercel --prod
+```
+
+### How it works on Vercel
+
+- **`api/index.js`** is a Vercel serverless function. It handles every request to `/api/*` (version, modules, search, offline download, etc.).
+- **`public/`** contains the static client (HTML/CSS/JS), served automatically by Vercel.
+- **`vercel.json`** routes `/api/*` to the serverless function and everything else to static files.
+- **Stateless:** The serverless function reads module JSON files from `data/modules/` on each request, so there is no in-memory cache (required for serverless).
+
+### Local development (without Vercel)
+
+```bash
+npm start
+# Server runs at http://localhost:3000
+```
+
+Both `server/server.js` (local) and `api/index.js` (Vercel) expose the exact same API endpoints.
+

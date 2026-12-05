@@ -8,8 +8,12 @@
     "dev": "node server/server.js",
     "split": "node split-data.js",
     "verify": "node verify-data.js",
-    "endpoints": "node verify-endpoints.js"
+    "endpoints": "node verify-endpoints.js",
+    "vercel-build": "echo 'Vercel build: no build step required (serverless functions + static files)'"
   },
   "keywords": ["vicehub", "gta6", "api", "offline", "modules"],
-  "license": "MIT"
+  "license": "MIT",
+  "vercel": {
+    "version": 2
+  }
 }

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VICE HUB — Offline-First API Client</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="brand">VICE HUB</div>
+  <div class="meta" id="meta">Loading&hellip;</div>
+  <div class="status" id="status-indicator">checking&hellip;</div>
+  <button id="btn-sync" class="btn">Sync / Update</button>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="modules">Modules</button>
+  <button class="tab" data-tab="search">Search</button>
+  <button class="tab" data-tab="about">About / Update</button>
+</nav>
+
+<main class="wrap">
+
+  <!-- Modules view -->
+  <section id="view-modules" class="view active">
+    <div class="toolbar">
+      <input type="text" id="mod-filter" placeholder="Filter modules&hellip;">
+      <span class="badge" id="mod-count">0 modules</span>
+    </div>
+    <div class="card-grid" id="module-list"></div>
+  </section>
+
+  <!-- Search view -->
+  <section id="view-search" class="view hidden">
+    <div class="toolbar">
+      <input type="text" id="search-q" placeholder="Search missions, weapons, places, easter eggs&hellip;">
+      <button id="btn-search" class="btn">Search</button>
+    </div>
+    <div id="search-results"></div>
+  </section>
+
+  <!-- About / update view -->
+  <section id="view-about" class="view hidden">
+    <h2>Dataset &amp; Update Info</h2>
+    <div class="info-grid" id="about-info"></div>
+    <div class="note">
+      <strong>Why divide the data?</strong> Each domain (chapters, catalogue, map,
+      discover, &hellip;) is a separate module. The app loads only what it needs,
+      so even a large dataset stays fast and works offline.
+    </div>
+    <div class="note">
+      <strong>Update / upgrade benefit:</strong> The server publishes a version
+      manifest with a sha256 per module. The client downloads <em>only the modules
+      that changed</em> instead of the whole file, so upgrades are small and fast.
+    </div>
+  </section>
+
+</main>
+
+<footer class="bar">
+  <span id="footer-text">VICE HUB API &bull; offline-first &bull; versioned modules</span>
+</footer>
+
+<!-- Item detail modal -->
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <button id="btn-close" class="btn-close">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
