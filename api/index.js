@@ -186,6 +186,26 @@ module.exports = async (req, res) => {
   const tail = pathname.slice(base.length).replace(/\/+$/, '');
   const parts = tail ? tail.split('/').filter(Boolean) : [];
 
+  // /api/ (root API) -> health/info
+  if (parts.length === 0) {
+    return sendJson(res, 200, {
+      name: 'VICE HUB API',
+      version: loadManifest() ? loadManifest().dataset_version : null,
+      status: 'online',
+      platform: 'vercel',
+      endpoints: [
+        'GET /api/version',
+        'GET /api/modules',
+        'GET /api/endpoints',
+        'GET /api/:module',
+        'GET /api/:module/:id',
+        'GET /api/search?q=',
+        'GET /api/offline/manifest',
+        'GET /api/offline/:module',
+      ],
+    });
+  }
+
   // /api/version
   if (parts[0] === 'version' && parts.length === 1) {
     const m = loadManifest();
